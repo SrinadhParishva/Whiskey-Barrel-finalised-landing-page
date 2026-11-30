@@ -123,6 +123,7 @@
   <!-- Ultra-Fast Local Lucide Icons & App Script -->
   <script src="assets/lucide.min.js" defer></script>
   <script src="script.js" defer></script>
+  <script src="connect.js?v=1" defer></script>
 </head>
 
 <body class="overflow-x-hidden bg-background text-foreground font-body">
@@ -627,7 +628,7 @@
                 Rare vintages. Limited releases. Handpicked by our sommeliers for the truly discerning.
               </p>
               <div class="home-card-btn-container">
-                <a href="category.html?category=WINE" class="home-card-btn">
+                <a href="category.html?category=BEYOND_THE_CLASSICS" class="home-card-btn">
                   Explore Collection
                 </a>
               </div>
@@ -801,33 +802,47 @@
         </div>
       </div>
 
-      <!-- Bottom Map & Directions Card -->
+      <!-- Bottom Map & Directions Card + Scan to Connect QR Card -->
       <div class="visit-map-section">
-        <div data-reveal="scale" data-delay="150" class="visit-map-card">
-          <!-- Left Map Graphic -->
-          <div class="visit-map-visual">
-            <img src="assets/visit-dark-map.webp"
-              alt="Interactive Store Map for Whiskey Barrel - 12205 Shawnee Mission Parkway, Shawnee, Kansas"
-              class="visit-map-bg-img" width="800" height="500" loading="lazy" decoding="async">
-            <div class="visit-map-overlay-pin">
-              <svg class="visit-map-pin-svg" viewBox="0 0 24 24" fill="#d4a86a">
-                <path
-                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
-              </svg>
-              <span class="visit-map-pin-label">Shawnee Mission PKWY</span>
+        <div class="visit-map-qr-layout">
+          <div data-reveal="scale" data-delay="150" class="visit-map-card">
+            <!-- Left Map Graphic -->
+            <div class="visit-map-visual">
+              <img src="assets/visit-dark-map.webp"
+                alt="Interactive Store Map for Whiskey Barrel - 12205 Shawnee Mission Parkway, Shawnee, Kansas"
+                class="visit-map-bg-img" width="800" height="500" loading="lazy" decoding="async">
+              <div class="visit-map-overlay-pin">
+                <svg class="visit-map-pin-svg" viewBox="0 0 24 24" fill="#d4a86a">
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                </svg>
+                <span class="visit-map-pin-label">Shawnee Mission PKWY</span>
+              </div>
+            </div>
+
+            <!-- Right Directions Panel -->
+            <div class="visit-map-directions-panel">
+              <h4 class="visit-map-directions-title">GET DIRECTIONS</h4>
+              <p class="visit-map-directions-sub">Find us easily and plan your visit.</p>
+              <a href="https://maps.google.com/?q=12205+Shawnee+Mission+PKWY+Shawnee+KS+66216" target="_blank"
+                rel="noopener noreferrer" class="visit-btn-map-open">
+                <span>OPEN IN MAPS</span>
+                <span class="hero-btn-arrow">→</span>
+              </a>
             </div>
           </div>
 
-          <!-- Right Directions Panel -->
-          <div class="visit-map-directions-panel">
-            <h4 class="visit-map-directions-title">GET DIRECTIONS</h4>
-            <p class="visit-map-directions-sub">Find us easily and plan your visit.</p>
-            <a href="https://maps.google.com/?q=12205+Shawnee+Mission+PKWY+Shawnee+KS+66216" target="_blank"
-              rel="noopener noreferrer" class="visit-btn-map-open">
-              <span>OPEN IN MAPS</span>
-              <span class="hero-btn-arrow">→</span>
-            </a>
-          </div>
+          <!-- Beside Map: Scan to Connect QR Code Card -->
+          <a href="connect.html" data-reveal="scale" data-delay="220" class="home-qr-card" aria-label="Scan or click to open Whiskey Barrel Digital Connect page">
+            <div class="home-qr-frame">
+              <img id="home-qr-img" class="home-qr-img" src="assets/wb-connect-qr.webp" alt="QR code to Whiskey Barrel Connect page" width="96" height="96" loading="lazy" decoding="async">
+            </div>
+            <div class="home-qr-meta">
+              <span class="home-qr-title">SCAN TO CONNECT</span>
+              <span class="home-qr-sub">One scan. Every connection.</span>
+              <span class="home-qr-link">ALL PLATFORMS &rarr;</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>

@@ -12,6 +12,7 @@ export default defineConfig({
         experience: resolve(__dirname, 'experience.html'),
         product: resolve(__dirname, 'product.html'),
         visit: resolve(__dirname, 'visit.html'),
+        connect: resolve(__dirname, 'connect.html'),
       },
     },
   },
@@ -25,6 +26,8 @@ export default defineConfig({
         // Copy root scripts and metadata to dist
         const rootFilesToCopy = [
           'script.js',
+          'connect.js',
+          'connect.css',
           'robots.txt',
           'sitemap.xml',
           'llms.txt',

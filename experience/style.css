@@ -105,15 +105,15 @@ button {
   min-width: 660px;
   max-width: 1300px;
   height: 100%;
-  background-image: url('assets/hero_storefront_night.jpg');
+  background-image: url('assets/hero_storefront_night.webp');
   background-image: url('assets/hero_storefront_night.webp');
   background-image: -webkit-image-set(
     url('assets/hero_storefront_night.webp') 1x,
-    url('assets/hero_storefront_night.jpg') 1x
+    url('assets/hero_storefront_night.webp') 1x
   );
   background-image: image-set(
     url('assets/hero_storefront_night.webp') type('image/webp'),
-    url('assets/hero_storefront_night.jpg') type('image/jpeg')
+    url('assets/hero_storefront_night.webp') type('image/webp')
   );
   background-size: cover;
   background-position: center 28%;

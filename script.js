@@ -174,7 +174,7 @@ async function storefrontApiRequest(query, variables = {}) {
   }
 }
 
-// Uploaded & Curated 72 Products for Whiskey Category
+// Uploaded & Curated 119 Products for Whiskey Category
 const WHISKEY_PRODUCTS = [
   {
     node: {
@@ -1426,10 +1426,910 @@ const WHISKEY_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/whiskey-wild-turkey-american-honey-750ml.webp", altText: "Wild Turkey American Honey Liqueur 750ml bottle with a rocks glass on ice" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey72", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  // Batch 4 Uploaded Whiskeys
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-73",
+      title: "Brother's Bond Straight Bourbon Whiskey - 750 mL",
+      handle: "brothers-bond-straight-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌽 Straight Bourbon Whiskey",
+      type: "🥃 Straight Bourbon Whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Brother's Bond Hand Selected Batch Straight Bourbon Whiskey, distilled and crafted in the tradition of great bourbon. 750 mL at 40% ALC/VOL (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "44.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-brothers-bond-straight-bourbon-750ml.webp", altText: "Brother's Bond Straight Bourbon Whiskey 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey73", title: "750ml Bottle", price: { amount: "44.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-74",
+      title: "Broken Barrel Small Batch Kentucky Straight Bourbon - 750 mL",
+      handle: "broken-barrel-small-batch-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌽 Kentucky Straight Bourbon & Malted Barley",
+      type: "🥃 Small Batch Straight Bourbon",
+      badges: [{ label: "95 PROOF", score: "47.5% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Broken Barrel Small Batch Kentucky Straight Bourbon Whiskey finished with broken barrel staves. 750 mL bottled at 95 Proof (47.5% ALC/VOL).",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-broken-barrel-small-batch-bourbon-750ml.webp", altText: "Broken Barrel Small Batch Kentucky Straight Bourbon 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey74", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-75",
+      title: "Breckenridge Whiskey Port Cask Finish - 750 mL",
+      handle: "breckenridge-port-cask-finish-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Blend of Whiskeys Finished in Port Casks",
+      type: "🥃 Port Cask Finished Whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Breckenridge Colorado Whiskey Port Cask Finish, a blend of whiskeys aged for a minimum of 3 years in new American oak and finished in Port casks. 750 mL at 45% ALC/VOL.",
+      priceRange: { minVariantPrice: { amount: "56.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-breckenridge-port-cask-finish-750ml.webp", altText: "Breckenridge Whiskey Port Cask Finish 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey75", title: "750ml Bottle", price: { amount: "56.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-76",
+      title: "Buchanan's DeLuxe 12 Year Blended Scotch Whisky - 750 mL",
+      handle: "buchanans-deluxe-12-year-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Aged 12 Years Scotch Whisky",
+      type: "🥃 Blended Scotch Whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Buchanan's DeLuxe Aged 12 Years Blended Scotch Whisky, distilled, blended, and bottled in Scotland by James Buchanan & Co. 750 mL at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-buchanans-deluxe-12yr-scotch-750ml.webp", altText: "Buchanan's DeLuxe 12 Year Blended Scotch Whisky 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey76", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-77",
+      title: "Brother's Bond American Blended Rye Whiskey - 750 mL",
+      handle: "brothers-bond-american-blended-rye-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Four Grain • 77% Rye",
+      type: "🥃 American Blended Rye Whiskey",
+      badges: [{ label: "95 PROOF", score: "47.5% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Brother's Bond American Blended Rye Whiskey crafted from a four-grain mash with 77% rye. 750 mL bottled at 47.5% ALC/VOL (95 Proof).",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-brothers-bond-blended-rye-750ml.webp", altText: "Brother's Bond American Blended Rye Whiskey 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey77", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-78",
+      title: "Breckenridge Whiskey PX Cask Finish - 750 mL",
+      handle: "breckenridge-px-cask-finish-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Whiskey Finished in Sherry Casks",
+      type: "🥃 Sherry Cask Finished Whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Breckenridge Colorado Whiskey PX Cask Finish, aged for a minimum of three years in charred new American oak barrels and finished in sherry casks. 750 mL at 45% ALC/VOL.",
+      priceRange: { minVariantPrice: { amount: "56.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-breckenridge-px-cask-finish-750ml.webp", altText: "Breckenridge Whiskey PX Cask Finish 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey78", title: "750ml Bottle", price: { amount: "56.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-79",
+      title: "Brother's Bond Original Cask Strength Bourbon - 750 mL",
+      handle: "brothers-bond-original-cask-strength-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌽 Uncut & Unfiltered Straight Bourbon",
+      type: "🥃 Cask Strength Bourbon",
+      badges: [{ label: "115.1 PROOF", score: "57.55% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Brother's Bond Original Cask Strength Straight Bourbon Whiskey, uncut and unfiltered. 750 mL bottled at 57.8% ALC/VOL (115.6 Proof).",
+      priceRange: { minVariantPrice: { amount: "84.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-brothers-bond-cask-strength-750ml.webp", altText: "Brother's Bond Original Cask Strength Straight Bourbon Whiskey 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey79", title: "750ml Bottle", price: { amount: "84.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  }
+  ,
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-80",
+      title: "Bunnahabhain 12 Year Islay Single Malt Scotch Whisky - 750 mL",
+      handle: "bunnahabhain-12-year-islay-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (Islay)",
+      composition: "🌾 Natural Colour • Non-Chill Filtered",
+      type: "🥃 Islay Single Malt Scotch",
+      badges: [{ label: "92.6 PROOF", score: "46.3% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bunnahabhain 12 Year Islay Single Malt Scotch Whisky, small batch distilled in Scotland. Notes of dried fruits, toasted nuts, vanilla, and the coast. Natural colour and non-chill filtered. 750 mL at 46.3% alc./vol.",
+      priceRange: { minVariantPrice: { amount: "80.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bunnahabhain-12yr-scotch-750ml.webp", altText: "Bunnahabhain 12 Year Islay Single Malt Scotch Whisky 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey80", title: "750ml Bottle", price: { amount: "80.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-81",
+      title: "Buchanan's Master Blended Scotch Whisky - 750 mL",
+      handle: "buchanans-master-blended-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Master Blender Keith Law Selection",
+      type: "🥃 Blended Scotch Whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Buchanan's Master Blended Scotch Whisky, distilled, blended, and bottled in Scotland by James Buchanan & Co. Personal selection of Master Blender Keith Law. 750 mL at 40% Alc/Vol (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-buchanans-master-scotch-750ml.webp", altText: "Buchanan's Master Blended Scotch Whisky 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey81", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-82",
+      title: "Bulleit Bourbon Frontier Whiskey - 1.75 L",
+      handle: "bulleit-bourbon-frontier-whiskey-175l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 High-Rye Mashbill & Limestone-Filtered Water",
+      type: "🥃 Kentucky Straight Bourbon",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bulleit Bourbon Frontier Whiskey, Kentucky Straight Bourbon Whiskey made using a high-rye mashbill and pure Kentucky limestone-filtered water. 1.75 L bottled at 45% ALC BY VOL (90 Proof).",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bulleit-bourbon-175l.webp", altText: "Bulleit Bourbon Frontier Whiskey 1.75L bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey82", title: "1.75L Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-83",
+      title: "Bulleit 95 Rye Frontier Whiskey - 375 mL",
+      handle: "bulleit-95-rye-frontier-whiskey-375ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 95% Rye Mash",
+      type: "🥃 Straight American Rye Whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bulleit 95 Rye Frontier Whiskey, Straight American Rye Whiskey made using a 95% rye mash. 375 mL bottled at 45% ALC BY VOL (90 Proof).",
+      priceRange: { minVariantPrice: { amount: "20.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bulleit-95-rye-375ml.webp", altText: "Bulleit 95 Rye Frontier Whiskey 375ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey83", title: "375ml Bottle", price: { amount: "20.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-84",
+      title: "Bulleit 95 Rye Frontier Whiskey - 1.75 L",
+      handle: "bulleit-95-rye-frontier-whiskey-175l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 95% Rye Mash",
+      type: "🥃 Straight American Rye Whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bulleit 95 Rye Frontier Whiskey, Straight American Rye Whiskey made using a 95% rye mash. 1.75 L bottled at 45% ALC BY VOL (90 Proof).",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bulleit-95-rye-175l.webp", altText: "Bulleit 95 Rye Frontier Whiskey 1.75L bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey84", title: "1.75L Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-85",
+      title: "Bulleit Bourbon Frontier Whiskey - 375 mL",
+      handle: "bulleit-bourbon-frontier-whiskey-375ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 Kentucky Straight Bourbon Whiskey",
+      type: "🥃 Kentucky Straight Bourbon",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bulleit Bourbon Frontier Whiskey, Kentucky Straight Bourbon Whiskey. 375 mL bottled at 45% alc/vol.",
+      priceRange: { minVariantPrice: { amount: "20.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bulleit-bourbon-375ml.webp", altText: "Bulleit Bourbon Frontier Whiskey 375ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey85", title: "375ml Bottle", price: { amount: "20.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-86",
+      title: "Bulleit Bourbon Frontier Whiskey - 750 mL",
+      handle: "bulleit-bourbon-frontier-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 High-Rye Mashbill & Limestone-Filtered Water",
+      type: "🥃 Kentucky Straight Bourbon",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bulleit Bourbon Frontier Whiskey, Kentucky Straight Bourbon Whiskey made using a high-rye mashbill and pure Kentucky limestone-filtered water. 750 mL bottled at 45% ALC BY VOL (90 Proof).",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bulleit-bourbon-750ml.webp", altText: "Bulleit Bourbon Frontier Whiskey 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey86", title: "750ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  }
+  ,
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-87",
+      title: "Canadian Club Classic 12 Year Blended Canadian Whisky - 1.75 L",
+      handle: "canadian-club-classic-12-year-175l",
+      category: "WHISKEY",
+      country: "🇨🇦 Canada",
+      composition: "🌾 Blended Canadian Whisky • Aged 12 Years",
+      type: "🥃 Blended Canadian Whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Canadian Club Classic Aged 12 Years Blended Canadian Whisky (Est. 1858). Smooth and refined character. 1.75 L at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-canadian-club-12yr-175l.webp", altText: "Canadian Club Classic 12 Year Blended Canadian Whisky 1.75L bottle with rocks glass on ice" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey87", title: "1.75L Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-88",
+      title: "Canadian Club Reserve 9 Year Blended Canadian Whisky - 1.75 L",
+      handle: "canadian-club-reserve-9-year-175l",
+      category: "WHISKEY",
+      country: "🇨🇦 Canada",
+      composition: "🌾 Blended Canadian Whisky • Aged 9 Years",
+      type: "🥃 Blended Canadian Whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Canadian Club Reserve Ultra Aged 9 Years Blended Canadian Whisky (Est. 1858), aged 9 years for a balanced spice and oak finish. 1.75 L at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "32.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-canadian-club-reserve-9yr-175l.webp", altText: "Canadian Club Reserve 9 Year Blended Canadian Whisky 1.75L bottle with rocks glass on ice" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey88", title: "1.75L Bottle", price: { amount: "32.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-89",
+      title: "Canadian Club Reserve 9 Year Blended Canadian Whisky - 750 mL",
+      handle: "canadian-club-reserve-9-year-750ml",
+      category: "WHISKEY",
+      country: "🇨🇦 Canada",
+      composition: "🌾 Blended Canadian Whisky • Aged 9 Years",
+      type: "🥃 Blended Canadian Whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Canadian Club Reserve Aged 9 Years Blended Canadian Whisky (Est. 1858), aged 9 years for a balanced spice and oak finish. 750 mL at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "17.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-canadian-club-reserve-9yr-750ml.webp", altText: "Canadian Club Reserve 9 Year Blended Canadian Whisky 750ml bottle with rocks glass on ice" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey89", title: "750ml Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-90",
+      title: "Canadian Mist Blended Canadian Whisky - 1.75 L",
+      handle: "canadian-mist-canadian-whisky-175l",
+      category: "WHISKEY",
+      country: "🇨🇦 Canada",
+      composition: "🌾 Canadian Whisky with Natural Flavors",
+      type: "🥃 Blended Canadian Whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Canadian Mist Canadian Whisky with natural flavors, a blend known for its mellow character and smooth taste. 1.75 L at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "18.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-canadian-mist-175l.webp", altText: "Canadian Mist Blended Canadian Whisky 1.75L bottle with rocks glass on ice" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey90", title: "1.75L Bottle", price: { amount: "18.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-91",
+      title: "Canadian Club Classic 12 Year Blended Canadian Whisky - 750 mL",
+      handle: "canadian-club-classic-12-year-750ml",
+      category: "WHISKEY",
+      country: "🇨🇦 Canada",
+      composition: "🌾 Blended Canadian Whisky • Aged 12 Years",
+      type: "🥃 Blended Canadian Whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Canadian Club Classic Aged 12 Years Blended Canadian Whisky (Est. 1858), aged 12 years for superior character with rich toffee and oak notes. 750 mL at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "23.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-canadian-club-12yr-750ml.webp", altText: "Canadian Club Classic 12 Year Blended Canadian Whisky 750ml bottle with rocks glass on ice" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey91", title: "750ml Bottle", price: { amount: "23.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-92",
+      title: "Puncher's Chance Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "punchers-chance-kentucky-straight-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 Kentucky Straight Bourbon Whiskey",
+      type: "🥃 Kentucky Straight Bourbon",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Puncher's Chance Kentucky Straight Bourbon Whiskey. 750 mL bottled at 45% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-punchers-chance-bourbon-750ml.webp", altText: "Puncher's Chance Kentucky Straight Bourbon Whiskey 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey92", title: "750ml Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-93",
+      title: "Isaac Bowman Port Barrel Finished Straight Bourbon Whiskey - 750 mL",
+      handle: "isaac-bowman-port-barrel-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Virginia)",
+      composition: "🌽 Small Batch • Copper Distilled • Port Barrel Finished",
+      type: "🥃 Straight Bourbon Whiskey",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Isaac Bowman Pioneer Spirit Straight Bourbon Whiskey (A. Smith Bowman), small batch and copper distilled in Virginia, finished in port barrels. 750 mL bottled at 46% ALC/VOL (92 Proof).",
+      priceRange: { minVariantPrice: { amount: "43.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-isaac-bowman-port-barrel-750ml.webp", altText: "Isaac Bowman Port Barrel Finished Straight Bourbon Whiskey 750ml bottle with rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey93", title: "750ml Bottle", price: { amount: "43.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  }
+  ,
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-94",
+      title: "Bird Dog Blackberry Flavored Whiskey - 750 mL",
+      handle: "bird-dog-blackberry-flavored-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🫐 Blackberry Flavored Whiskey",
+      type: "🥃 Flavored Whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bird Dog Blackberry Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bird-dog-blackberry-750ml.webp", altText: "Bird Dog Blackberry Flavored Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey94", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-95",
+      title: "Bird Dog Peach Flavored Whiskey - 750 mL",
+      handle: "bird-dog-peach-flavored-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍑 Peach Flavored Whiskey",
+      type: "🥃 Flavored Whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bird Dog Peach Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bird-dog-peach-750ml.webp", altText: "Bird Dog Peach Flavored Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey95", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-96",
+      title: "Bird Dog Peanut Butter Flavored Whiskey - 750 mL",
+      handle: "bird-dog-peanut-butter-flavored-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🥜 Peanut Butter Flavored Whiskey",
+      type: "🥃 Flavored Whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bird Dog Peanut Butter Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bird-dog-peanut-butter-750ml.webp", altText: "Bird Dog Peanut Butter Flavored Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey96", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-97",
+      title: "Bird Dog Strawberry Flavored Whiskey - 750 mL",
+      handle: "bird-dog-strawberry-flavored-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍓 Strawberry Flavored Whiskey",
+      type: "🥃 Flavored Whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bird Dog Strawberry Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bird-dog-strawberry-750ml.webp", altText: "Bird Dog Strawberry Flavored Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey97", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-98",
+      title: "Black Maple Hill Oregon Straight Bourbon Whiskey - 750 mL",
+      handle: "black-maple-hill-oregon-straight-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Oregon)",
+      composition: "🌽 Premium Small Batch • Aged in Select White Oak Casks",
+      type: "🥃 Oregon Straight Bourbon Whiskey",
+      badges: [{ label: "95 PROOF", score: "47.5% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Black Maple Hill Limited Edition Oregon Straight Bourbon Whiskey, handmade premium small batch whiskey aged in select white oak casks. 750 mL at 47.5% alc. by vol. (95 Proof).",
+      priceRange: { minVariantPrice: { amount: "84.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-black-maple-hill-bourbon-750ml.webp", altText: "Black Maple Hill Oregon Straight Bourbon Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey98", title: "750ml Bottle", price: { amount: "84.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-99",
+      title: "Black Maple Hill Oregon Straight Rye Whiskey - 750 mL",
+      handle: "black-maple-hill-oregon-straight-rye-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Oregon)",
+      composition: "🌾 Premium Small Batch • Aged in Select White Oak Casks",
+      type: "🥃 Oregon Straight Rye Whiskey",
+      badges: [{ label: "95 PROOF", score: "47.5% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Black Maple Hill Limited Edition Oregon Straight Rye Whiskey, handmade premium small batch whiskey aged in select white oak casks. 750 mL at 47.5% alc. by vol. (95 Proof).",
+      priceRange: { minVariantPrice: { amount: "84.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-black-maple-hill-rye-750ml.webp", altText: "Black Maple Hill Oregon Straight Rye Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey99", title: "750ml Bottle", price: { amount: "84.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-100",
+      title: "Black Velvet Original Blended Canadian Whisky - 1.75 L",
+      handle: "black-velvet-blended-canadian-whisky-175l",
+      category: "WHISKEY",
+      country: "🇨🇦 Canada",
+      composition: "🌾 Blended Canadian Whisky",
+      type: "🥃 Blended Canadian Whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Black Velvet Original Imported Blended Canadian Whisky, blended at birth for whisky smooth as velvet. 1.75 L bottled at 40% ALC BY VOL (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "17.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-black-velvet-canadian-175l.webp", altText: "Black Velvet Blended Canadian Whisky 1.75L bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey100", title: "1.75L Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  }
+  ,
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-101",
+      title: "Blue Note Unfiltered Straight Rye Whiskey - 750 mL",
+      handle: "blue-note-unfiltered-straight-rye-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Unfiltered • Small Batch Straight Rye Whiskey",
+      type: "🥃 Straight Rye Whiskey",
+      badges: [{ label: "93 PROOF", score: "46.5% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Blue Note Unfiltered Small Batch Straight Rye Whiskey by B.R. Distilling Company. 750 mL bottled at 46.5% ALC./VOL. (93 Proof).",
+      priceRange: { minVariantPrice: { amount: "36.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-blue-note-rye-750ml.webp", altText: "Blue Note Unfiltered Straight Rye Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey101", title: "750ml Bottle", price: { amount: "36.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-102",
+      title: "Black Velvet Reserve 8 Year Blended Canadian Whisky - 1.75 L",
+      handle: "black-velvet-reserve-8-year-canadian-whisky",
+      category: "WHISKEY",
+      country: "🇨🇦 Canada",
+      composition: "🌾 Barrel-Aged in Oak • Aged 8 Years",
+      type: "🥃 Blended Canadian Whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Black Velvet Reserve Imported Blended Canadian Whisky (Est. 1951), barrel-aged in oak for 8 years. Bottled at 40% ALC. BY VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "28.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-black-velvet-reserve-8yr.webp", altText: "Black Velvet Reserve 8 Year Blended Canadian Whisky bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey102", title: "1.75L Bottle", price: { amount: "28.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-103",
+      title: "Blue Note Juke Joint Unfiltered Straight Bourbon Whiskey - 750 mL",
+      handle: "blue-note-juke-joint-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Tennessee)",
+      composition: "🌽 Unfiltered • Crafted in Memphis",
+      type: "🥃 Straight Bourbon Whiskey",
+      badges: [{ label: "93 PROOF", score: "46.5% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Blue Note Juke Joint Unfiltered Straight Bourbon Whiskey crafted in Memphis by B.R. Distilling Company. 750 mL bottled at 46.5% ALC./VOL. (93 Proof).",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-blue-note-juke-joint-750ml.webp", altText: "Blue Note Juke Joint Unfiltered Straight Bourbon Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey103", title: "750ml Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-104",
+      title: "Boondocks 8 Year Old Port Barrel Finished Straight Bourbon Whiskey - 750 mL",
+      handle: "boondocks-8-year-port-barrel-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 8 Year Old Straight Bourbon • Finished in Port Barrels",
+      type: "🥃 Straight Bourbon Whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Boondocks 8 Year Old Straight Bourbon Whiskey from Bardstown, Kentucky, finished in port barrels by Master Distiller David E. Scheurich. 750 mL bottled at 45% alc./vol. (90 Proof).",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-boondocks-8yr-port-barrel-750ml.webp", altText: "Boondocks 8 Year Old Port Barrel Finished Straight Bourbon Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey104", title: "750ml Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-105",
+      title: "Blue Run Emerald Kentucky Straight Rye Whiskey - 750 mL",
+      handle: "blue-run-emerald-rye-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌾 Kentucky Straight Rye Whiskey",
+      type: "🥃 Kentucky Straight Rye Whiskey",
+      badges: [{ label: "116.7 PROOF", score: "58.35% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Blue Run Emerald Kentucky Straight Rye Whiskey by Blue Run Spirits. 750 mL bottled at 57.35% ALC/VOL (114.7 Proof).",
+      priceRange: { minVariantPrice: { amount: "109.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-blue-run-emerald-rye-750ml.webp", altText: "Blue Run Emerald Kentucky Straight Rye Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey105", title: "750ml Bottle", price: { amount: "109.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-106",
+      title: "Blackened x Wes Henderson Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "blackened-wes-henderson-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 Cask Strength • Finished in White Port Wine Casks",
+      type: "🥃 Cask Strength Bourbon",
+      badges: [{ label: "116.2 PROOF", score: "58.1% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Blackened x Wes Henderson Master of Whiskey Series Limited Edition Kentucky Straight Bourbon Whiskey, Louisville, finished in white port wine casks. 750 mL at Cask Strength 58.1% ALC/VOL (116.2 Proof).",
+      priceRange: { minVariantPrice: { amount: "104.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-blackened-wes-henderson-bourbon-750ml.webp", altText: "Blackened x Wes Henderson Kentucky Straight Bourbon Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey106", title: "750ml Bottle", price: { amount: "104.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-107",
+      title: "Bowman Brothers Small Batch Virginia Straight Bourbon Whiskey - 750 mL",
+      handle: "bowman-brothers-small-batch-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Virginia)",
+      composition: "🌽 Small Batch • Copper Distilled",
+      type: "🥃 Straight Bourbon Whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bowman Brothers Pioneer Spirit Small Batch Virginia Straight Bourbon Whiskey (A. Smith Bowman), small batch and copper distilled in Virginia. 750 mL bottled at 45% ALC/VOL (90 Proof).",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bowman-brothers-small-batch-750ml.webp", altText: "Bowman Brothers Small Batch Virginia Straight Bourbon Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey107", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  }
+  ,
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-108",
+      title: "Bowmore 15 Year Old Darkest Islay Single Malt Scotch Whisky - 750 mL",
+      handle: "bowmore-15-year-darkest-islay-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (Islay)",
+      composition: "🌾 Sherry Cask Finished • Aged 15 Years",
+      type: "🥃 Islay Single Malt Scotch",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bowmore Darkest Aged 15 Years Islay Single Malt Scotch Whisky (Estd. 1779), finished in sherry casks and distilled & bottled in Scotland. 750 mL at 43% alc./vol.",
+      priceRange: { minVariantPrice: { amount: "129.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bowmore-15yr-darkest-750ml.webp", altText: "Bowmore 15 Year Old Darkest Islay Single Malt Scotch Whisky 750ml bottle with rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey108", title: "750ml Bottle", price: { amount: "129.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-109",
+      title: "McAfee's Benchmark Old No. 8 Kentucky Straight Bourbon Whiskey - 50 mL",
+      handle: "benchmark-old-no-8-bourbon-50ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 Kentucky Straight Bourbon Whiskey",
+      type: "🥃 Kentucky Straight Bourbon",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "McAfee's Benchmark Old No. 8 Brand Kentucky Straight Bourbon Whiskey, distilled, aged & bottled by Buffalo Trace Distillery, Frankfort, KY. 50 mL at 40% ALC BY VOL (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "0.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-benchmark-old-no-8-50ml.webp", altText: "McAfee's Benchmark Old No. 8 Kentucky Straight Bourbon Whiskey 50ml bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey109", title: "50ml Bottle", price: { amount: "0.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-110",
+      title: "Basil Hayden Kentucky Straight Bourbon Whiskey - 1.75 L",
+      handle: "basil-hayden-kentucky-straight-bourbon-175l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 Small Batch Kentucky Straight Bourbon",
+      type: "🥃 Kentucky Straight Bourbon",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Basil Hayden Small Batch Kentucky Straight Bourbon Whiskey artfully aged by The James B. Beam Distilling Co., Clermont and Frankfort, Kentucky. 1.75 L at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "85.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-basil-hayden-175l.webp", altText: "Basil Hayden Kentucky Straight Bourbon Whiskey 1.75L bottle with rocks glass on ice" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey110", title: "1.75L Bottle", price: { amount: "85.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-111",
+      title: "McAfee's Benchmark Old No. 8 Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "benchmark-old-no-8-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 Kentucky Sour Mash Straight Bourbon",
+      type: "🥃 Kentucky Straight Bourbon",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "McAfee's Benchmark Old No. 8 Brand Kentucky Sour Mash Straight Bourbon Whiskey, distilled, aged & bottled by Buffalo Trace Distillery, Frankfort, KY. 750 mL at 40% ALC BY VOL (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-benchmark-old-no-8-750ml.webp", altText: "McAfee's Benchmark Old No. 8 Kentucky Straight Bourbon Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey111", title: "750ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-112",
+      title: "Bradshaw Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "bradshaw-kentucky-straight-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌽 Kentucky Straight Bourbon Whiskey",
+      type: "🥃 Kentucky Straight Bourbon",
+      badges: [{ label: "103.8 PROOF", score: "51.9% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bradshaw Kentucky Straight Bourbon Whiskey crafted in the heart of Kentucky bourbon country. 750 mL bottled at 51.9% ALC. BY VOL. (103.8 Proof).",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bradshaw-bourbon-750ml.webp", altText: "Bradshaw Kentucky Straight Bourbon Whiskey 750ml bottle with crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey112", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-113",
+      title: "Benriach The Original Ten Speyside Single Malt Scotch Whisky - 750 mL",
+      handle: "benriach-the-original-ten-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (Speyside)",
+      composition: "🌾 Three Cask Matured (Bourbon, Sherry & Virgin Oak)",
+      type: "🥃 Speyside Single Malt Scotch",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Benriach The Original Ten Speyside Single Malt Scotch Whisky, three cask matured for 10 years in bourbon, sherry, and virgin oak casks. Distilled and bottled in Scotland. 750 mL at 43% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-benriach-original-ten-750ml.webp", altText: "Benriach The Original Ten Speyside Single Malt Scotch Whisky 750ml bottle with Glencairn glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey113", title: "750ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-114",
+      title: "Benriach The Smoky Twelve Speyside Single Malt Scotch Whisky - 750 mL",
+      handle: "benriach-the-smoky-twelve-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (Speyside)",
+      composition: "🌾 Three Cask Matured (Bourbon, Sherry & Marsala Wine)",
+      type: "🥃 Speyside Single Malt Scotch",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Benriach The Smoky Twelve Speyside Single Malt Scotch Whisky, three cask matured for 12 years in bourbon, sherry, and Marsala wine casks. Distilled and bottled in Scotland. 750 mL at 46% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-benriach-smoky-twelve-750ml.webp", altText: "Benriach The Smoky Twelve Speyside Single Malt Scotch Whisky 750ml bottle with Glencairn glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey114", title: "750ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  }
+  ,
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-115",
+      title: "Benriach The Twelve Speyside Single Malt Scotch Whisky - 750 mL",
+      handle: "benriach-the-twelve-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (Speyside)",
+      composition: "🌾 Three Cask Matured (Bourbon, Sherry & Port Wood)",
+      type: "🥃 Speyside Single Malt Scotch",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Benriach The Twelve Speyside Single Malt Scotch Whisky, three cask matured for 12 years in bourbon, sherry, and port wood casks. Distilled and bottled in Scotland. 750 mL at 46% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-benriach-the-twelve-750ml.webp", altText: "Benriach The Twelve Speyside Single Malt Scotch Whisky 750ml bottle with Glencairn glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey115", title: "750ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-116",
+      title: "Bird Dog Apple Flavored Whiskey - 750 mL",
+      handle: "bird-dog-apple-flavored-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍎 Apple Flavored Whiskey",
+      type: "🥃 Flavored Whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bird Dog Apple Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bird-dog-apple-750ml.webp", altText: "Bird Dog Apple Flavored Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey116", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-117",
+      title: "Bib & Tucker Aged 6 Years Small Batch Bourbon Whiskey - 750 mL",
+      handle: "bib-and-tucker-6-year-bourbon",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌽 Small Batch Bourbon • Aged 6 Years",
+      type: "🥃 Small Batch Bourbon Whiskey",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bib & Tucker Small Batch Bourbon Whiskey aged 6 years. Bottled at 46% ALC. BY VOL. (92 Proof).",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bib-and-tucker-6yr.webp", altText: "Bib & Tucker Aged 6 Years Small Batch Bourbon Whiskey bottle with Glencairn glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey117", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-118",
+      title: "Bernheim Original 7 Years Aged Kentucky Straight Wheat Whiskey - 750 mL",
+      handle: "bernheim-original-7-year-wheat-whiskey",
+      category: "WHISKEY",
+      country: "🇺🇸 United States (Kentucky)",
+      composition: "🌾 7 Years Aged • Small Batch Straight Wheat Whiskey",
+      type: "🥃 Kentucky Straight Wheat Whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bernheim Original Small Batch Kentucky Straight Wheat Whiskey aged 7 years. Bottled at 45% ALC./VOL. (90 Proof).",
+      priceRange: { minVariantPrice: { amount: "36.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bernheim-original-7yr-wheat.webp", altText: "Bernheim Original 7 Years Aged Kentucky Straight Wheat Whiskey bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey118", title: "750ml Bottle", price: { amount: "36.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-119",
+      title: "Bird Dog Black Cherry Flavored Whiskey - 750 mL",
+      handle: "bird-dog-black-cherry-flavored-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍒 Black Cherry Flavored Whiskey",
+      type: "🥃 Flavored Whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bird Dog Black Cherry Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-bird-dog-black-cherry-750ml.webp", altText: "Bird Dog Black Cherry Flavored Whiskey 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey119", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
-// Uploaded & Curated 8 Products for Rum Category
+// Uploaded & Curated 14 Products for Rum Category
 const RUM_PRODUCTS = [
   {
     node: {
@@ -1570,6 +2470,121 @@ const RUM_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "11.99", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/rum-angostura-aromatic-bitters-4oz.webp", altText: "Bottle of Angostura Aromatic Bitters 4 fl oz (118ml) with an Old Fashioned cocktail glass on ice" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum8", title: "4 fl oz Bottle", price: { amount: "11.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  // Batch 4 Uploaded Rums
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-9",
+      title: "Blackheart Premium Spiced Rum - 1.75 L",
+      handle: "blackheart-premium-spiced-rum",
+      category: "RUM",
+      country: "",
+      composition: "🥃 Rum with Spice & Natural Flavors",
+      type: "🍹 Spiced Rum",
+      badges: [{ label: "93 PROOF", score: "46.5% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Blackheart Premium Spiced Rum crafted with spice, caramel color, and other natural flavors at 93 proof (46.5% ALC./VOL.).",
+      priceRange: { minVariantPrice: { amount: "18.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-blackheart-spiced.webp", altText: "Blackheart Premium Spiced Rum 93 Proof bottle with a rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum9", title: "1.75L Bottle", price: { amount: "18.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-10",
+      title: "Bumbu XO Handcrafted Rum - 375 mL",
+      handle: "bumbu-xo-rum",
+      category: "RUM",
+      country: "",
+      composition: "🥃 Handcrafted Small Batch Rum",
+      type: "🍹 Dark Aged Rum",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bumbu Rum Co. XO small-batch handcrafted rum presented in a signature matte black bottle.",
+      priceRange: { minVariantPrice: { amount: "25.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-bumbu-xo.webp", altText: "Bumbu XO Handcrafted Small Batch Rum matte black bottle with a crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum10", title: "375ml Bottle", price: { amount: "25.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-11",
+      title: "Blue Chair Bay Banana Rum Cream - 375 mL",
+      handle: "blue-chair-bay-banana-rum-cream-375ml",
+      category: "RUM",
+      country: "🏝️ Caribbean",
+      composition: "🍌 Caribbean Rum, Real Cream & Banana Flavors",
+      type: "🍹 Banana Rum Cream",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Blue Chair Bay Premium Blend Banana Rum Cream crafted with Caribbean rum, real cream, and caramelized banana flavors. 375 mL at 15% Alc/Vol.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-blue-chair-bay-banana-cream-375ml.webp", altText: "Blue Chair Bay Banana Rum Cream 375ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum11", title: "375ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-12",
+      title: "Blue Chair Bay Coconut Spiced Rum Cream - 750 mL",
+      handle: "blue-chair-bay-coconut-spiced-rum-cream-750ml",
+      category: "RUM",
+      country: "🏝️ Caribbean",
+      composition: "🥥 Caribbean Rum, Cream & Coconut Spice",
+      type: "🍹 Coconut Spiced Rum Cream",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Blue Chair Bay Premium Blend Coconut Spiced Rum Cream in a 750 mL bottle at 15% Alc/Vol.",
+      priceRange: { minVariantPrice: { amount: "23.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-blue-chair-bay-coconut-spiced-cream-750ml.webp", altText: "Blue Chair Bay Coconut Spiced Rum Cream 750ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum12", title: "750ml Bottle", price: { amount: "23.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-13",
+      title: "Brugal Añejo Superior Dominican Rum - 750 mL",
+      handle: "brugal-anejo-superior-rum-750ml",
+      category: "RUM",
+      country: "🇩🇴 Dominican Republic",
+      composition: "🥃 Aged Sugarcane Rum",
+      type: "🍹 Añejo Dominican Rum",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Brugal Añejo Superior Ron Dominicano distilled, aged, and bottled by Brugal & Co., S.A. in Puerto Plata, Dominican Republic. 750 mL at 40% alc./vol.",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-brugal-anejo-superior-750ml.webp", altText: "Brugal Anejo Superior Dominican Rum 750ml netted bottle with a crystal rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum13", title: "750ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-14",
+      title: "Blackheart Premium Spiced Rum - 50 mL",
+      handle: "blackheart-premium-spiced-rum-50ml",
+      category: "RUM",
+      country: "",
+      composition: "🥃 Imported Rum with Spice & Natural Flavors",
+      type: "🍹 Spiced Rum",
+      badges: [{ label: "93 PROOF", score: "46.5% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Blackheart Premium Spiced Rum 50 mL miniature bottle, imported rum with spice, caramel, and other natural flavors at 93 proof (46.5% ALC./VOL.).",
+      priceRange: { minVariantPrice: { amount: "0.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-blackheart-spiced-50ml.webp", altText: "Blackheart Premium Spiced Rum 93 Proof 50ml miniature bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum14", title: "50ml Bottle", price: { amount: "0.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
@@ -1908,7 +2923,7 @@ const BEER_PRODUCTS = [
   }
 ];
 
-// Uploaded & Curated 25 Products for Vodka Category
+// Uploaded & Curated 32 Products for Vodka Category
 const VODKA_PRODUCTS = [
   {
     node: {
@@ -2348,6 +3363,140 @@ const VODKA_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "0.99", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/vodka-99-strawberries-50ml.webp", altText: "99 Brand Strawberries 99 Proof Liqueur 50ml bottle with a shot glass" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka25", title: "50ml Bottle", price: { amount: "0.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  // Batch 4 Uploaded Vodkas
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-26",
+      title: "Burnett's Blue Raspberry Flavored Vodka - 750 mL",
+      handle: "burnetts-blue-raspberry-flavored-vodka",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🌾 Vodka & Natural Blue Raspberry Flavor",
+      type: "🍸 Blue Raspberry Flavored Vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Burnett's Blue Raspberry Flavored Vodka bottled at 35% ALC/VOL (70 Proof) with sweet, vibrant blue raspberry character.",
+      priceRange: { minVariantPrice: { amount: "7.41", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-burnetts-blue-raspberry.webp", altText: "Burnett's Blue Raspberry Flavored Vodka bottle with a blue shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka26", title: "750ml Bottle", price: { amount: "7.41", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-27",
+      title: "Behind Bars Vodka - 1.75 L",
+      handle: "behind-bars-vodka",
+      category: "VODKA",
+      country: "",
+      composition: "🌾 Distilled Grain Spirit & Pure Water",
+      type: "🍸 Classic Vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Behind Bars Vodka presented in a clean clear bottle, ready for cocktails or chilled pours.",
+      priceRange: { minVariantPrice: { amount: "11.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-behind-bars.webp", altText: "Behind Bars Vodka bottle with a crystal shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka27", title: "1.75L Bottle", price: { amount: "11.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-28",
+      title: "Burnett's Cherry Flavored Vodka - 750 mL",
+      handle: "burnetts-cherry-flavored-vodka",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🍒 Vodka & Natural Cherry Flavor",
+      type: "🍸 Cherry Flavored Vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Burnett's Cherry Flavored Vodka bottled at 35% ALC/VOL (70 Proof), delivering crisp, juicy cherry aroma and smooth finish.",
+      priceRange: { minVariantPrice: { amount: "7.41", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-burnetts-cherry.webp", altText: "Burnett's Cherry Flavored Vodka bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka28", title: "750ml Bottle", price: { amount: "7.41", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-29",
+      title: "Burnett's Strawberry Banana Vodka - 750 mL",
+      handle: "burnetts-strawberry-banana-vodka",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🍓 Vodka Infused with Natural Flavors",
+      type: "🍸 Strawberry Banana Vodka",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Sir Robert Burnett's Strawberry Banana Vodka infused with natural flavors, made in America and bottled at 30% ALC/VOL (60 Proof).",
+      priceRange: { minVariantPrice: { amount: "7.41", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-burnetts-strawberry-banana.webp", altText: "Burnett's Strawberry Banana Vodka bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka29", title: "750ml Bottle", price: { amount: "7.41", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-30",
+      title: "Barton Charcoal Filtered Premium Vodka - 375 mL",
+      handle: "barton-charcoal-filtered-premium-vodka-375ml",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🌾 Charcoal Filtered Vodka with Natural Flavor",
+      type: "🍸 Charcoal Filtered Vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Barton Charcoal Filtered Premium Vodka with natural flavor, bottled by Barton Distilling Company in Owensboro, KY. 375 mL at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "3.29", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-barton-premium-375ml.webp", altText: "Barton Charcoal Filtered Premium Vodka 375ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka30", title: "375ml Bottle", price: { amount: "3.29", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-31",
+      title: "Burnett's Strawberry Vodka - 750 mL",
+      handle: "burnetts-strawberry-vodka",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🍓 Vodka Infused with Natural Flavors",
+      type: "🍸 Strawberry Flavored Vodka",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Burnett's Strawberry Vodka infused with natural flavors, made in America and bottled at 30% ALC/VOL (60 Proof).",
+      priceRange: { minVariantPrice: { amount: "7.41", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-burnetts-strawberry.webp", altText: "Burnett's Strawberry Vodka bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka31", title: "750ml Bottle", price: { amount: "7.41", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-32",
+      title: "Burnett's Whipped Cream Vodka - 750 mL",
+      handle: "burnetts-whipped-cream-vodka",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🍦 Vodka Infused with Natural Flavors",
+      type: "🍸 Whipped Cream Flavored Vodka",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Sir Robert Burnett's Whipped Cream Vodka infused with natural flavors, made in America and bottled at 30% ALC/VOL (60 Proof).",
+      priceRange: { minVariantPrice: { amount: "7.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-burnetts-whipped-cream.webp", altText: "Burnett's Whipped Cream Vodka bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka32", title: "750ml Bottle", price: { amount: "7.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
@@ -2824,10 +3973,30 @@ const WINE_PRODUCTS = [
         ]
       }
     }
+  },
+  // Batch 4 Uploaded Wine
+  {
+    node: {
+      id: "gid://shopify/Product/custom-wine-18",
+      title: "Boone's Farm Blue Hawaiian - 750 mL",
+      handle: "boones-farm-blue-hawaiian-750ml",
+      category: "WINE",
+      country: "🇺🇸 United States",
+      composition: "🍹 Flavored Wine with Natural & Artificial Flavors",
+      type: "🍷 Flavored Fruit Wine",
+      badges: [{ label: "6.4 PROOF", score: "3.2% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Boone's Farm Blue Hawaiian American Original flavored wine with natural and artificial flavors and certified color. 750 mL (25.4 fl oz), 3.2% ALC. BY VOL. Serve cold.",
+      priceRange: { minVariantPrice: { amount: "4.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/wine-boones-farm-blue-hawaiian-750ml.webp", altText: "Boone's Farm Blue Hawaiian 750ml bottle with a chilled stemmed glass of blue wine" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/wine18", title: "750ml Bottle", price: { amount: "4.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
-// Uploaded & Curated 23 Products for Gin Category
+// Uploaded & Curated 21 Products for Gin Category
 const GIN_PRODUCTS = [
   {
     node: {
@@ -2986,13 +4155,242 @@ const GIN_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/gin-bombay-sapphire-london-dry-750ml.webp", altText: "Bottle of Bombay Sapphire Distilled London Dry Gin 750ml with a crystal rocks glass on ice" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin23", title: "750ml Bottle", price: { amount: "27.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  // Batch 4 Uploaded Gins
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-24",
+      title: "Barton London Extra Dry Gin - 375 mL",
+      handle: "barton-london-extra-dry-gin-375ml",
+      category: "GIN",
+      country: "🇺🇸 United States",
+      composition: "🌿 100% Grain Neutral Spirits & Botanicals",
+      type: "🍸 London Extra Dry Gin",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Barton London Extra Dry Gin distilled from 100% grain neutral spirits and bottled by Barton Distilling Company in Louisville, KY. 375 mL at 40% Alcohol (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "3.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-barton-london-extra-dry-375ml.webp", altText: "Barton London Extra Dry Gin 375ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin24", title: "375ml Bottle", price: { amount: "3.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-25",
+      title: "Broker's London Dry Gin - 750 mL",
+      handle: "brokers-london-dry-gin-750ml",
+      category: "GIN",
+      country: "🇬🇧 England",
+      composition: "🌿 100% Grain Spirit & Premium Botanicals",
+      type: "🍸 London Dry Gin",
+      badges: [{ label: "94 PROOF", score: "47% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Broker's Genuine London Dry Gin distilled in England from 100% grain spirit with premium botanicals. 750 mL at 47% ALC./VOL. (94 Proof).",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-brokers-london-dry-750ml.webp", altText: "Broker's London Dry Gin 750ml bottle with signature bowler hat cap and shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin25", title: "750ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-26",
+      title: "Sir Robert Burnett's London Dry Gin - 1.75 L",
+      handle: "burnetts-london-dry-gin",
+      category: "GIN",
+      country: "",
+      composition: "🌿 Grain Neutral Spirits & Botanicals",
+      type: "🍸 London Dry Gin",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Sir Robert Burnett's London Distilled Dry Gin crafted according to the Estd. 1770 original formula at 40% ALC/VOL (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "17.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-burnetts-london-dry.webp", altText: "Sir Robert Burnett's London Dry Gin green bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin26", title: "1.75L Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-27",
+      title: "Beefeater London Dry Gin - 750 mL",
+      handle: "beefeater-london-dry-gin-750ml",
+      category: "GIN",
+      country: "🇬🇧 England",
+      composition: "🌿 Grain Spirit, Juniper & Botanicals",
+      type: "🍸 London Dry Gin",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Beefeater London Dry Gin distilled in the heart of London since 1820. 750 mL at 46% Alc by Vol.",
+      priceRange: { minVariantPrice: { amount: "24.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-beefeater-london-dry-750ml.webp", altText: "Beefeater London Dry Gin 750ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin27", title: "750ml Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-28",
+      title: "Beefeater London Dry Gin - 1.75 L",
+      handle: "beefeater-london-dry-gin-175l",
+      category: "GIN",
+      country: "🇬🇧 England",
+      composition: "🌿 Grain Spirit, Juniper & Botanicals",
+      type: "🍸 London Dry Gin",
+      badges: [{ label: "94 PROOF", score: "47% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Beefeater London Dry Gin distilled from grain by James Burrough Ltd in London, England. 1.75 Litres at 47% alc./vol.",
+      priceRange: { minVariantPrice: { amount: "36.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-beefeater-london-dry-175l.webp", altText: "Beefeater London Dry Gin 1.75L bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin28", title: "1.75L Bottle", price: { amount: "36.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-29",
+      title: "Cadenhead's Old Raj Dry Gin - 700 mL",
+      handle: "cadenheads-old-raj-dry-gin-700ml",
+      category: "GIN",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌿 Neutral Grain Spirit & Botanicals",
+      type: "🍸 Scottish Dry Gin",
+      badges: [{ label: "110 PROOF", score: "55% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Cadenhead's Old Raj Dry Gin distilled in Great Britain and bottled by Wm. Cadenhead in Campbeltown, Argyll. 70 cl (700 mL) at 55% vol.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-cadenheads-old-raj-dry-700ml.webp", altText: "Cadenhead's Old Raj Dry Gin 700ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin29", title: "700ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-30",
+      title: "Bluecoat American Dry Gin - 750 mL",
+      handle: "bluecoat-american-dry-gin",
+      category: "GIN",
+      country: "🇺🇸 United States",
+      composition: "🌿 Grain Spirit & Organic Botanicals",
+      type: "🍸 American Dry Gin",
+      badges: [{ label: "94 PROOF", score: "47% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bluecoat The Original American Dry Gin distilled in a hand-hammered copper still. Artisan spirit made in America.",
+      priceRange: { minVariantPrice: { amount: "28.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-bluecoat-american-dry.webp", altText: "Bluecoat American Dry Gin cobalt blue bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin30", title: "750ml Bottle", price: { amount: "28.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-31",
+      title: "Booth's Distilled London Dry Gin - 1.75 L",
+      handle: "booths-london-dry-gin-175l",
+      category: "GIN",
+      country: "🇺🇸 United States",
+      composition: "🌿 100% Neutral Grain Spirits & Botanicals",
+      type: "🍸 London Dry Gin",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Booth's Distilled London Dry Gin crafted from 100% neutral grain spirits. Product of USA, 1.75 Liters at 90 Proof (ALC. 45% BY VOL.).",
+      priceRange: { minVariantPrice: { amount: "24.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-booths-london-dry-175l.webp", altText: "Booth's Distilled London Dry Gin 1.75L bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin31", title: "1.75L Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-32",
+      title: "Builders Botanical Gin - 750 mL",
+      handle: "builders-botanical-gin-750ml",
+      category: "GIN",
+      country: "🇺🇸 United States",
+      composition: "🌿 Midwestern Grain Spirit, Orange Peel, Rose Petals & Meadowsweet",
+      type: "🍸 Botanical Gin",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Builders Botanical Gin distilled from Midwestern grain with orange peel, rose petals, and meadowsweet. 750 mL at 45% ALC. BY VOL. (90 Proof).",
+      priceRange: { minVariantPrice: { amount: "27.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-builders-botanical-750ml.webp", altText: "Builders Botanical Gin 750ml black bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin32", title: "750ml Bottle", price: { amount: "27.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-33",
+      title: "Bombay Sapphire London Dry Gin - 1.75 L",
+      handle: "bombay-sapphire-london-dry-gin-175l",
+      category: "GIN",
+      country: "🇬🇧 England",
+      composition: "🌿 Vapour-Infused Botanicals & Grain Spirit",
+      type: "🍸 London Dry Gin",
+      badges: [{ label: "94 PROOF", score: "47% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bombay Sapphire Distilled London Dry Gin vapour infused with hand-selected exotic botanicals from a 1761 recipe. Product of England, 1.75 L at 47% Alc./Vol. (94 Proof).",
+      priceRange: { minVariantPrice: { amount: "45.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-bombay-sapphire-london-dry-175l.webp", altText: "Bombay Sapphire London Dry Gin 1.75L bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin33", title: "1.75L Bottle", price: { amount: "45.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-34",
+      title: "Boodles British London Dry Gin - 750 mL",
+      handle: "boodles-british-london-dry-gin-750ml",
+      category: "GIN",
+      country: "🇬🇧 Great Britain",
+      composition: "🌿 Grain Spirit & Traditional Botanicals",
+      type: "🍸 British London Dry Gin",
+      badges: [{ label: "90.4 PROOF", score: "45.2% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Boodles British Gin London Dry by Cock Russell and Company, Est. 1845. Imported 750 mL bottled at 45.2% ALC. BY VOL.",
+      priceRange: { minVariantPrice: { amount: "22.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-boodles-british-london-dry-750ml.webp", altText: "Boodles British London Dry Gin 750ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin34", title: "750ml Bottle", price: { amount: "22.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-35",
+      title: "Brooklyn Handcrafted Small Batch Gin - 750 mL",
+      handle: "brooklyn-small-batch-gin-750ml",
+      category: "GIN",
+      country: "🇺🇸 United States",
+      composition: "🌿 Hand-Cracked Juniper Berries & Freshly Cut Citrus Peels",
+      type: "🍸 Artisan Small Batch Gin",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Brooklyn Handcrafted Small Batch Artisan Distilled Gin made with hand-cracked juniper berries and freshly cut citrus peels. 750 mL at 40% ALC. BY VOL.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-brooklyn-small-batch-750ml.webp", altText: "Brooklyn Handcrafted Small Batch Gin 750ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin35", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
 // Cigar section items - Coming Soon
 const CIGAR_PRODUCTS = [];
 
-// Uploaded & Curated 29 Products for Tequila Category
+// Uploaded & Curated 36 Products for Tequila Category
 const TEQUILA_PRODUCTS = [
   {
     node: {
@@ -3505,10 +4903,144 @@ const TEQUILA_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/tequila-1800-reposado-375ml.webp", altText: "1800 Tequila Reposado 100% Agave Azul 375ml bottle with a rocks glass on ice" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila29", title: "375ml Bottle", price: { amount: "18.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  // Batch 4 Uploaded Tequilas
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-30",
+      title: "Familia Camarena Silver Tequila - 200 mL",
+      handle: "camarena-silver-tequila-200ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Jalisco, Mexico",
+      composition: "🌵 100% Puro Agave Azul",
+      type: "🥃 Silver Tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Familia Camarena Silver Tequila crafted in Jalisco, Mexico from 100% Puro Agave Azul (NOM 1596). 200 mL bottled at 40% ALC. BY VOL.",
+      priceRange: { minVariantPrice: { amount: "7.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-camarena-silver-200ml.webp", altText: "Familia Camarena Silver Tequila 200ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila30", title: "200ml Bottle", price: { amount: "7.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-31",
+      title: "Calirosa Añejo Tequila - 750 mL",
+      handle: "calirosa-anejo-tequila",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% de Agave",
+      type: "🥃 Añejo Tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Calirosa Añejo Tequila crafted in Mexico from 100% de Agave and bottled at 40% Alc/Vol (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "59.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-calirosa-anejo.webp", altText: "Calirosa Anejo Tequila bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila31", title: "750ml Bottle", price: { amount: "59.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-32",
+      title: "Familia Camarena Reposado Tequila - 375 mL",
+      handle: "camarena-reposado-tequila-375ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Jalisco, Mexico",
+      composition: "🌵 100% Puro Agave Azul",
+      type: "🥃 Reposado Tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Familia Camarena Reposado Tequila crafted in Jalisco, Mexico from 100% Puro Agave Azul (NOM 1596). 375 mL bottled at 40% ALC. BY VOL.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-camarena-reposado-375ml.webp", altText: "Familia Camarena Reposado Tequila 375ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila32", title: "375ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-33",
+      title: "Familia Camarena Silver Tequila - 375 mL",
+      handle: "camarena-silver-tequila-375ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Jalisco, Mexico",
+      composition: "🌵 100% Puro Agave Azul",
+      type: "🥃 Silver Tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Familia Camarena Silver Tequila crafted in Jalisco, Mexico from 100% Puro Agave Azul (NOM 1596). 375 mL bottled at 40% ALC. BY VOL.",
+      priceRange: { minVariantPrice: { amount: "12.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-camarena-silver-375ml.webp", altText: "Familia Camarena Silver Tequila 375ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila33", title: "375ml Bottle", price: { amount: "12.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-34",
+      title: "Cabo Wabo Tequila Reposado - 750 mL",
+      handle: "cabo-wabo-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Puro Agave Azul",
+      type: "🥃 Reposado Tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Cabo Wabo Oak Barrel Aged Tequila Reposado crafted in Mexico from 100% Puro Agave Azul. 750 mL bottled at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "33.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-cabo-wabo-reposado-750ml.webp", altText: "Cabo Wabo Tequila Reposado 750ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila34", title: "750ml Bottle", price: { amount: "33.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-35",
+      title: "Cabo Wabo Tequila Blanco - 750 mL",
+      handle: "cabo-wabo-blanco-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Puro Agave Azul",
+      type: "🥃 Blanco Tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Cabo Wabo Hand-Harvested Tequila Blanco crafted in Mexico from 100% Puro Agave Azul. 750 mL bottled at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-cabo-wabo-blanco-750ml.webp", altText: "Cabo Wabo Tequila Blanco 750ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila35", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-36",
+      title: "Familia Camarena Reposado Tequila - 200 mL",
+      handle: "camarena-reposado-tequila-200ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Jalisco, Mexico",
+      composition: "🌵 100% Puro Agave Azul",
+      type: "🥃 Reposado Tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Familia Camarena Reposado Tequila crafted in Jalisco, Mexico from 100% Puro Agave Azul (NOM 1596). 200 mL bottled at 40% ALC. BY VOL.",
+      priceRange: { minVariantPrice: { amount: "7.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-camarena-reposado-200ml.webp", altText: "Familia Camarena Reposado Tequila 200ml bottle with a shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila36", title: "200ml Bottle", price: { amount: "7.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
-// Uploaded & Curated 8 Products for Ready To Enjoy Category
+// Uploaded & Curated 20 Products for Ready To Enjoy Category
 const READY_TO_ENJOY_PRODUCTS = [
   {
     node: {
@@ -3653,16 +5185,402 @@ const READY_TO_ENJOY_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/rtd-bartenders-hot-sex-cocktail-750ml.webp", altText: "Bartenders Trading Co. Hot Sex Ready to Drink Cocktail 750 mL bottle with a rocks glass" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd8", title: "750ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  // Batch 4 Uploaded Ready To Enjoy
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-9",
+      title: "BuzzBallz Cocktails Lemon Tea - 200 mL",
+      handle: "buzzballz-lemon-tea-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍋 Premium Vodka, Natural Tea Flavors & Lemon Juice",
+      type: "🍹 Ready-to-Drink Cocktail",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "BuzzBallz Cocktails Lemon Tea made with premium vodka, natural tea flavors, lemon juice, and caramel color. 200 mL at ALC 15% BY VOL.",
+      priceRange: { minVariantPrice: { amount: "3.79", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-buzzballz-lemon-tea-200ml.webp", altText: "BuzzBallz Cocktails Lemon Tea 200ml ready-to-drink cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd9", title: "200ml Can", price: { amount: "3.79", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-10",
+      title: "Big Sipz Classic Lime Margarita - 200 mL",
+      handle: "big-sipz-classic-lime-margarita-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍋 Wine Cocktail with Lime Flavor",
+      type: "🍹 Ready-to-Drink Wine Cocktail",
+      badges: [{ label: "32 PROOF", score: "16% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Big Sipz Classic Lime Margarita wine cocktail in a 200 mL ready-to-drink container at 16% ALC/VOL.",
+      priceRange: { minVariantPrice: { amount: "3.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-big-sipz-classic-lime-margarita-200ml.webp", altText: "Big Sipz Classic Lime Margarita 200ml wine cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd10", title: "200ml Can", price: { amount: "3.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-11",
+      title: "Big Sipz Chocolate Martini - 200 mL",
+      handle: "big-sipz-chocolate-martini-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍫 Wine Cocktail with Chocolate Flavor",
+      type: "🍹 Ready-to-Drink Wine Cocktail",
+      badges: [{ label: "32 PROOF", score: "16% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Big Sipz Chocolate Martini wine cocktail in a 200 mL ready-to-drink container at 16% ALC/VOL. Shake well.",
+      priceRange: { minVariantPrice: { amount: "3.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-big-sipz-chocolate-martini-200ml.webp", altText: "Big Sipz Chocolate Martini 200ml wine cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd11", title: "200ml Can", price: { amount: "3.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-12",
+      title: "Bartenders Trading Co. Strong Iced Tea - 750 mL",
+      handle: "bartenders-strong-iced-tea",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍹 Vodka, Rum, Gin, Tequila & Natural Flavors",
+      type: "🍹 Ready-to-Drink Cocktail",
+      badges: [{ label: "50 PROOF", score: "25% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bartenders Trading Co. Strong Iced Tea ready-to-drink cocktail made with vodka, rum, gin, tequila, natural flavors, and caramel flavors.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-bartenders-strong-iced-tea.webp", altText: "Bartenders Trading Co. Strong Iced Tea ready-to-drink cocktail bottle with iced glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd12", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-13",
+      title: "BuzzBallz Cocktails Lime 'Rita - 200 mL",
+      handle: "buzzballz-lime-rita-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍋 Vodka, Triple Sec, Tequila & Natural Flavors",
+      type: "🍹 Ready-to-Drink Cocktail",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "BuzzBallz Cocktails Lime 'Rita made with vodka, triple sec, and tequila with natural flavors. 200 mL at ALC 15% BY VOL.",
+      priceRange: { minVariantPrice: { amount: "3.79", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-buzzballz-lime-rita-200ml.webp", altText: "BuzzBallz Cocktails Lime Rita 200ml ready-to-drink cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd13", title: "200ml Can", price: { amount: "3.79", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-14",
+      title: "BuzzBallz Cocktails Strawberry 'Rita - 200 mL",
+      handle: "buzzballz-strawberry-rita-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍓 Vodka, Tequila & Natural Flavors",
+      type: "🍹 Ready-to-Drink Cocktail",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "BuzzBallz Cocktails Strawberry 'Rita made with vodka and tequila with natural flavors and certified colors. 200 mL at ALC 15% BY VOL.",
+      priceRange: { minVariantPrice: { amount: "3.79", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-buzzballz-strawberry-rita-200ml.webp", altText: "BuzzBallz Cocktails Strawberry Rita 200ml ready-to-drink cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd14", title: "200ml Can", price: { amount: "3.79", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-15",
+      title: "BuzzBallz Cocktails Chili Mango - 200 mL",
+      handle: "buzzballz-chili-mango-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🥭 Vodka, Tequila & Natural Flavors",
+      type: "🍹 Ready-to-Drink Cocktail",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "BuzzBallz Cocktails Chili Mango made with vodka and tequila with natural flavors and certified color. 200 mL at ALC 15% BY VOL.",
+      priceRange: { minVariantPrice: { amount: "3.79", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-buzzballz-chili-mango-200ml.webp", altText: "BuzzBallz Cocktails Chili Mango 200ml ready-to-drink cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd15", title: "200ml Can", price: { amount: "3.79", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-16",
+      title: "BuzzBallz Cocktails Cookie Nookie - 200 mL",
+      handle: "buzzballz-cookie-nookie-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍪 Vodka, Orange Wine, Cream & Natural Cookie Flavors",
+      type: "🍹 Ready-to-Drink Cream Cocktail",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "BuzzBallz Cocktails Cookie Nookie made with premium vodka and orange wine with cream, natural cookie flavors, and certified color. 200 mL at ALC 15% BY VOL.",
+      priceRange: { minVariantPrice: { amount: "3.79", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-buzzballz-cookie-nookie-200ml.webp", altText: "BuzzBallz Cocktails Cookie Nookie 200ml ready-to-drink cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd16", title: "200ml Can", price: { amount: "3.79", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-17",
+      title: "BuzzBallz Cocktails Berry Cherry Limeade - 200 mL",
+      handle: "buzzballz-berry-cherry-limeade-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍒 Vodka, Tropical Fruit Juice & Natural Flavors",
+      type: "🍹 Ready-to-Drink Cocktail",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "BuzzBallz Cocktails Berry Cherry Limeade made with premium vodka, tropical fruit juice, natural and artificial flavors, and certified color. 200 mL at ALC 15% BY VOL.",
+      priceRange: { minVariantPrice: { amount: "3.79", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-buzzballz-berry-cherry-limeade-200ml.webp", altText: "BuzzBallz Cocktails Berry Cherry Limeade 200ml ready-to-drink cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd17", title: "200ml Can", price: { amount: "3.79", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-18",
+      title: "BuzzBallz Cocktails Choc Tease - 200 mL",
+      handle: "buzzballz-choc-tease-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍫 Vodka, Orange Wine, Cream & Natural Flavors",
+      type: "🍹 Ready-to-Drink Cream Cocktail",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "BuzzBallz Cocktails Choc Tease made with premium vodka, orange wine, and cream with natural flavors. 200 mL at ALC 15% BY VOL.",
+      priceRange: { minVariantPrice: { amount: "3.79", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-buzzballz-choc-tease-200ml.webp", altText: "BuzzBallz Cocktails Choc Tease 200ml ready-to-drink cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd18", title: "200ml Can", price: { amount: "3.79", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-19",
+      title: "Big Sipz Purple Punch - 200 mL",
+      handle: "big-sipz-purple-punch-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍇 Wine Cocktail with Purple Punch Flavor",
+      type: "🍹 Ready-to-Drink Wine Cocktail",
+      badges: [{ label: "32 PROOF", score: "16% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Big Sipz Purple Punch wine cocktail in a 200 mL ready-to-drink container at 16% ALC/VOL.",
+      priceRange: { minVariantPrice: { amount: "3.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-big-sipz-purple-punch-200ml.webp", altText: "Big Sipz Purple Punch 200ml wine cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd19", title: "200ml Can", price: { amount: "3.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-20",
+      title: "Big Sipz Strawberry Margarita - 200 mL",
+      handle: "big-sipz-strawberry-margarita-200ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍓 Wine Cocktail with Strawberry Margarita Flavor",
+      type: "🍹 Ready-to-Drink Wine Cocktail",
+      badges: [{ label: "32 PROOF", score: "16% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Big Sipz Strawberry Margarita wine cocktail in a 200 mL ready-to-drink container at 16% ALC/VOL.",
+      priceRange: { minVariantPrice: { amount: "3.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-big-sipz-strawberry-margarita-200ml.webp", altText: "Big Sipz Strawberry Margarita 200ml wine cocktail" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd20", title: "200ml Can", price: { amount: "3.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
+// Uploaded & Curated 8 Products for Beyond the Classics Category
+const BEYOND_THE_CLASSICS_PRODUCTS = [
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-1",
+      title: "Berentzen Apple Liqueur - 750 mL",
+      handle: "berentzen-apple-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇩🇪 Germany",
+      composition: "🍏 Imported Apple Liqueur",
+      type: "🍏 Apple Liqueur",
+      badges: [{ label: "40 PROOF", score: "20% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Berentzen Apple imported finest apple liqueur crafted from the original recipe of the House of Berentzen since 1758. Product of Germany, 750 mL at 20% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "28.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-berentzen-apple-liqueur-750ml.webp", altText: "Berentzen Apple Imported Apple Liqueur 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond1", title: "750ml Bottle", price: { amount: "28.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-2",
+      title: "The Bitter Truth Apricot Liqueur - 750 mL",
+      handle: "bitter-truth-apricot-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇩🇪 Germany",
+      composition: "🍑 Apricot Liqueur",
+      type: "🍑 Fruit Liqueur",
+      badges: [{ label: "44 PROOF", score: "22% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Bitter Truth Apricot Liqueur (Est. 2006). Product of Germany, 750 mL bottled at 22% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-bitter-truth-apricot-liqueur-750ml.webp", altText: "The Bitter Truth Apricot Liqueur 750ml bottle with cordial glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond2", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-3",
+      title: "The Bitter Truth Elderflower Liqueur - 750 mL",
+      handle: "bitter-truth-elderflower-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇩🇪 Germany",
+      composition: "🌼 Elderflower Liqueur",
+      type: "🌼 Floral Liqueur",
+      badges: [{ label: "44 PROOF", score: "22% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Bitter Truth Elderflower Liqueur (Est. 2006). Product of Germany, 750 mL bottled at 22% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-bitter-truth-elderflower-liqueur-750ml.webp", altText: "The Bitter Truth Elderflower Liqueur 750ml bottle with cordial glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond3", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-4",
+      title: "Campari Bitter Liqueur - 375 mL",
+      handle: "campari-bitter-liqueur-375ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇹 Italy",
+      composition: "🍊 Italian Bitter Liqueur",
+      type: "🍸 Bitter Aperitivo",
+      badges: [{ label: "48 PROOF", score: "24% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Campari Milano Bitter Liqueur (Since 1860) by Davide Campari Milano. 375 mL bottled at 24% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-campari-bitter-375ml.webp", altText: "Campari Bitter Liqueur 375ml bottle with rocks glass on ice" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond4", title: "375ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-5",
+      title: "Campari Bitter Liqueur - 750 mL",
+      handle: "campari-bitter-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇹 Italy",
+      composition: "🍊 Italian Bitter Liqueur",
+      type: "🍸 Bitter Aperitivo",
+      badges: [{ label: "48 PROOF", score: "24% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Campari Milano Bitter Liqueur by Davide Campari Milano. Product of Italy, 750 mL bottled at 24% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "35.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-campari-bitter-750ml.webp", altText: "Campari Bitter Liqueur 750ml bottle with rocks glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond5", title: "750ml Bottle", price: { amount: "35.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-6",
+      title: "The Bitter Truth Grapefruit Bitters - 200 mL",
+      handle: "bitter-truth-grapefruit-bitters-200ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇩🇪 Germany",
+      composition: "🍊 All-Natural Grapefruit Bitters",
+      type: "🥃 Cocktail Bitters",
+      badges: [{ label: "88 PROOF", score: "44% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Bitter Truth Grapefruit Bitters (Est. 2006), ideal as an all-natural cocktail flavoring. Product of Germany, 200 mL at ALC. 44% VOL. (88 Proof).",
+      priceRange: { minVariantPrice: { amount: "21.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-bitter-truth-grapefruit-bitters-200ml.webp", altText: "The Bitter Truth Grapefruit Bitters 200ml bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond6", title: "200ml Bottle", price: { amount: "21.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-7",
+      title: "The Bitter Truth Orange Bitters - 200 mL",
+      handle: "bitter-truth-orange-bitters-200ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇩🇪 Germany",
+      composition: "🍊 All-Natural Orange Bitters",
+      type: "🥃 Cocktail Bitters",
+      badges: [{ label: "78 PROOF", score: "39% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Bitter Truth Orange Bitters (Est. 2006), all-natural cocktail flavoring. Product of Germany, 200 mL at ALC. 39% VOL. (78 Proof).",
+      priceRange: { minVariantPrice: { amount: "21.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-bitter-truth-orange-bitters-200ml.webp", altText: "The Bitter Truth Orange Bitters 200ml bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond7", title: "200ml Bottle", price: { amount: "21.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-8",
+      title: "The Bitter Truth Old Time Aromatic Bitters - 200 mL",
+      handle: "bitter-truth-aromatic-bitters-200ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇩🇪 Germany",
+      composition: "🌿 Aromatic Cocktail Bitters",
+      type: "🥃 Cocktail Bitters",
+      badges: [{ label: "78 PROOF", score: "39% ABV" }],
+      batchLabel: "B4",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Bitter Truth Old Time Aromatic Bitters (Est. 2006), the liquid spice cocktail flavoring. Product of Germany, 200 mL at ALC. 39% VOL. (78 Proof).",
+      priceRange: { minVariantPrice: { amount: "21.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-bitter-truth-aromatic-bitters-200ml.webp", altText: "The Bitter Truth Old Time Aromatic Bitters 200ml bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond8", title: "200ml Bottle", price: { amount: "21.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  }
+];
+
+
 async function fetchProducts(first = 24) {
   // Instant synchronous/resolved catalog for blazing fast page load
-  return [...WHISKEY_PRODUCTS, ...RUM_PRODUCTS, ...BEER_PRODUCTS, ...WINE_PRODUCTS, ...VODKA_PRODUCTS, ...GIN_PRODUCTS, ...TEQUILA_PRODUCTS, ...READY_TO_ENJOY_PRODUCTS, ...CIGAR_PRODUCTS];
+  return [...WHISKEY_PRODUCTS, ...RUM_PRODUCTS, ...BEER_PRODUCTS, ...WINE_PRODUCTS, ...VODKA_PRODUCTS, ...GIN_PRODUCTS, ...TEQUILA_PRODUCTS, ...READY_TO_ENJOY_PRODUCTS, ...BEYOND_THE_CLASSICS_PRODUCTS, ...CIGAR_PRODUCTS];
 }
 
 async function fetchProductByHandle(handle) {
-  const allProducts = [...WHISKEY_PRODUCTS, ...RUM_PRODUCTS, ...BEER_PRODUCTS, ...WINE_PRODUCTS, ...VODKA_PRODUCTS, ...GIN_PRODUCTS, ...TEQUILA_PRODUCTS, ...READY_TO_ENJOY_PRODUCTS, ...CIGAR_PRODUCTS];
+  const allProducts = [...WHISKEY_PRODUCTS, ...RUM_PRODUCTS, ...BEER_PRODUCTS, ...WINE_PRODUCTS, ...VODKA_PRODUCTS, ...GIN_PRODUCTS, ...TEQUILA_PRODUCTS, ...READY_TO_ENJOY_PRODUCTS, ...BEYOND_THE_CLASSICS_PRODUCTS, ...CIGAR_PRODUCTS];
   const handleAliases = {
     "macallan-25-fine-oak": "knob-creek-smoked-maple",
     "copper-cask-12-year": "johnnie-walker-black-label",
@@ -3827,6 +5745,7 @@ const Wishlist = {
       ...GIN_PRODUCTS,
       ...TEQUILA_PRODUCTS,
       ...READY_TO_ENJOY_PRODUCTS,
+      ...BEYOND_THE_CLASSICS_PRODUCTS,
       ...CIGAR_PRODUCTS
     ];
     const found = allProducts.find(p => p.node.handle === handle);
@@ -4224,6 +6143,18 @@ const NON_BEST_SELLER_HANDLES = new Set([
   "hendricks-gin-750ml",
   "tanqueray-london-dry-gin-750ml",
   "bombay-sapphire-london-dry-gin-750ml",
+  "barton-london-extra-dry-gin-375ml",
+  "brokers-london-dry-gin-750ml",
+  "burnetts-london-dry-gin",
+  "beefeater-london-dry-gin-750ml",
+  "beefeater-london-dry-gin-175l",
+  "cadenheads-old-raj-dry-gin-700ml",
+  "bluecoat-american-dry-gin",
+  "booths-london-dry-gin-175l",
+  "builders-botanical-gin-750ml",
+  "bombay-sapphire-london-dry-gin-175l",
+  "boodles-british-london-dry-gin-750ml",
+  "brooklyn-small-batch-gin-750ml",
   "aperol-aperitivo-liqueur-750ml",
   "absente-absinthe-refined-750ml",
   "aperol-aperitivo-liqueur-375ml",
@@ -4235,6 +6166,12 @@ const NON_BEST_SELLER_HANDLES = new Set([
   "bacardi-gold-rum-200ml",
   "arak-razzouk-750ml",
   "angostura-aromatic-bitters-4oz",
+  "blackheart-premium-spiced-rum",
+  "bumbu-xo-rum",
+  "blue-chair-bay-banana-rum-cream-375ml",
+  "blue-chair-bay-coconut-spiced-rum-cream-750ml",
+  "brugal-anejo-superior-rum-750ml",
+  "blackheart-premium-spiced-rum-50ml",
       // Newly Uploaded Tequilas
   "arette-artesanal-suave-blanco-tequila-750ml",
   "arette-reposado-tequila-1l",
@@ -4280,6 +6217,53 @@ const NON_BEST_SELLER_HANDLES = new Set([
   "wild-turkey-american-honey-liqueur-175l",
   "wild-turkey-american-honey-liqueur-375ml",
   "wild-turkey-american-honey-liqueur-750ml",
+  "brothers-bond-straight-bourbon-750ml",
+  "broken-barrel-small-batch-bourbon-750ml",
+  "breckenridge-port-cask-finish-whiskey-750ml",
+  "buchanans-deluxe-12-year-scotch-750ml",
+  "brothers-bond-american-blended-rye-750ml",
+  "breckenridge-px-cask-finish-whiskey-750ml",
+  "brothers-bond-original-cask-strength-750ml",
+  "bunnahabhain-12-year-islay-scotch-750ml",
+  "buchanans-master-blended-scotch-750ml",
+  "bulleit-bourbon-frontier-whiskey-175l",
+  "bulleit-95-rye-frontier-whiskey-375ml",
+  "bulleit-95-rye-frontier-whiskey-175l",
+  "bulleit-bourbon-frontier-whiskey-375ml",
+  "bulleit-bourbon-frontier-whiskey-750ml",
+  "canadian-club-classic-12-year-175l",
+  "canadian-club-reserve-9-year-175l",
+  "canadian-club-reserve-9-year-750ml",
+  "canadian-mist-canadian-whisky-175l",
+  "canadian-club-classic-12-year-750ml",
+  "punchers-chance-kentucky-straight-bourbon-750ml",
+  "isaac-bowman-port-barrel-bourbon-750ml",
+  "bird-dog-blackberry-flavored-whiskey-750ml",
+  "bird-dog-peach-flavored-whiskey-750ml",
+  "bird-dog-peanut-butter-flavored-whiskey-750ml",
+  "bird-dog-strawberry-flavored-whiskey-750ml",
+  "black-maple-hill-oregon-straight-bourbon-750ml",
+  "black-maple-hill-oregon-straight-rye-750ml",
+  "black-velvet-blended-canadian-whisky-175l",
+  "blue-note-unfiltered-straight-rye-750ml",
+  "black-velvet-reserve-8-year-canadian-whisky",
+  "blue-note-juke-joint-bourbon-750ml",
+  "boondocks-8-year-port-barrel-bourbon-750ml",
+  "blue-run-emerald-rye-whiskey-750ml",
+  "blackened-wes-henderson-bourbon-750ml",
+  "bowman-brothers-small-batch-bourbon-750ml",
+  "bowmore-15-year-darkest-islay-scotch-750ml",
+  "benchmark-old-no-8-bourbon-50ml",
+  "basil-hayden-kentucky-straight-bourbon-175l",
+  "benchmark-old-no-8-bourbon-750ml",
+  "bradshaw-kentucky-straight-bourbon-750ml",
+  "benriach-the-original-ten-scotch-750ml",
+  "benriach-the-smoky-twelve-scotch-750ml",
+  "benriach-the-twelve-scotch-750ml",
+  "bird-dog-apple-flavored-whiskey-750ml",
+  "bib-and-tucker-6-year-bourbon",
+  "bernheim-original-7-year-wheat-whiskey",
+  "bird-dog-black-cherry-flavored-whiskey-750ml",
   "amaro-montenegro-liqueur",
   "baileys-chocolate-irish-cream-750ml",
   "10th-mountain-bourbon-whiskey",
@@ -4338,11 +6322,25 @@ const NON_BEST_SELLER_HANDLES = new Set([
   "jose-cuervo-especial-silver",
   "hornitos-plata-tequila",
   "cazadores-reposado-tequila",
+  "camarena-silver-tequila-200ml",
+  "calirosa-anejo-tequila",
+  "camarena-reposado-tequila-375ml",
+  "camarena-silver-tequila-375ml",
+  "cabo-wabo-reposado-tequila-750ml",
+  "cabo-wabo-blanco-tequila-750ml",
+  "camarena-reposado-tequila-200ml",
   // Newly Uploaded Vodkas
   "ciroc-snap-frost-vodka",
   "deep-eddy-vodka",
   "new-amsterdam-original-vodka",
   "high-noon-black-cherry-vodka-soda",
+  "burnetts-blue-raspberry-flavored-vodka",
+  "behind-bars-vodka",
+  "burnetts-cherry-flavored-vodka",
+  "burnetts-strawberry-banana-vodka",
+  "barton-charcoal-filtered-premium-vodka-375ml",
+  "burnetts-strawberry-vodka",
+  "burnetts-whipped-cream-vodka",
   // Newly Uploaded Wines
   "josh-cellars-chardonnay",
   "bota-box-pinot-grigio-3l",
@@ -4353,6 +6351,7 @@ const NON_BEST_SELLER_HANDLES = new Set([
   "apothic-red-winemakers-blend",
   "la-crema-sonoma-coast-chardonnay",
   "kim-crawford-sauvignon-blanc",
+  "boones-farm-blue-hawaiian-750ml",
   // Newly Uploaded Beers
   "heineken-original-lager",
   "victoria-cerveza-12pack",
@@ -4371,7 +6370,28 @@ const NON_BEST_SELLER_HANDLES = new Set([
   "1800-ultimate-strawberry-margarita-175l",
   "1800-ultimate-blood-orange-margarita-175l",
   "1800-ultimate-pineapple-margarita-175l",
-  "bartenders-hot-sex-cocktail-750ml"
+  "bartenders-hot-sex-cocktail-750ml",
+  "buzzballz-lemon-tea-200ml",
+  "big-sipz-classic-lime-margarita-200ml",
+  "big-sipz-chocolate-martini-200ml",
+  "bartenders-strong-iced-tea",
+  "buzzballz-lime-rita-200ml",
+  "buzzballz-strawberry-rita-200ml",
+  "buzzballz-chili-mango-200ml",
+  "buzzballz-cookie-nookie-200ml",
+  "buzzballz-berry-cherry-limeade-200ml",
+  "buzzballz-choc-tease-200ml",
+  "big-sipz-purple-punch-200ml",
+  "big-sipz-strawberry-margarita-200ml",
+  // Beyond the Classics
+  "berentzen-apple-liqueur-750ml",
+  "bitter-truth-apricot-liqueur-750ml",
+  "bitter-truth-elderflower-liqueur-750ml",
+  "campari-bitter-liqueur-375ml",
+  "campari-bitter-liqueur-750ml",
+  "bitter-truth-grapefruit-bitters-200ml",
+  "bitter-truth-orange-bitters-200ml",
+  "bitter-truth-aromatic-bitters-200ml"
 ]);
 
 function createWineProductCardHTML(p, priceStr, image, ratingBadge, customTags, index = 0) {
@@ -4437,6 +6457,9 @@ function createWineProductCardHTML(p, priceStr, image, ratingBadge, customTags, 
             </svg>
             <span>BEST SELLER</span>
           </span>
+        ` : ""}
+        ${p.batchLabel ? `
+          <span class="product-card-batch-badge" aria-label="Batch ${p.batchLabel}">${p.batchLabel}</span>
         ` : ""}
         <a href="product.html?handle=${p.handle}" onclick="openProductQuickView('${p.handle}', event)" class="h-full w-full block relative z-10 overflow-hidden" aria-label="${p.title}">
           ${image ? `
@@ -4671,6 +6694,10 @@ async function handleIndexPage() {
         updateBreadcrumb(categoryLabel || "Ready to Enjoy");
         if (updateUrl) history.pushState({ category: "READY_TO_ENJOY" }, "", "#ready-to-enjoy");
         renderProductList(READY_TO_ENJOY_PRODUCTS);
+      } else if (categoryKey === "BEYOND_THE_CLASSICS") {
+        updateBreadcrumb(categoryLabel || "Beyond the Classics");
+        if (updateUrl) history.pushState({ category: "BEYOND_THE_CLASSICS" }, "", "#beyond-the-classics");
+        renderProductList(BEYOND_THE_CLASSICS_PRODUCTS);
       } else if (categoryKey === "CIGAR") {
         updateBreadcrumb(categoryLabel || "Cigar");
         if (updateUrl) history.pushState({ category: "CIGAR" }, "", "#cigar");
@@ -4776,6 +6803,11 @@ async function handleCategoryPage() {
       subtitle: "Discover a selection of refreshing, ready-to-serve favourites & cocktails.",
       products: READY_TO_ENJOY_PRODUCTS
     },
+    BEYOND_THE_CLASSICS: {
+      title: "Beyond the Classics",
+      subtitle: "Explore more of what Whiskey Barrel has to offer — imported liqueurs, aperitivos, and aromatic bitters.",
+      products: BEYOND_THE_CLASSICS_PRODUCTS
+    },
     CIGAR: {
       title: "Artisanal Cigar Collection",
       subtitle: "Hand-rolled Nicaraguan long-filler cigars presented in engraved solid mahogany humidor boxes.",
@@ -4825,14 +6857,14 @@ async function handleCategoryPage() {
     if (heroTitle) heroTitle.textContent = meta.title;
     if (heroSubtitle) heroSubtitle.textContent = meta.subtitle;
     if (breadcrumbCategoryEl) {
-      breadcrumbCategoryEl.textContent = key === "READY_TO_ENJOY" ? "Ready to Enjoy" : key.charAt(0) + key.slice(1).toLowerCase();
+      breadcrumbCategoryEl.textContent = key === "READY_TO_ENJOY" ? "Ready to Enjoy" : (key === "BEYOND_THE_CLASSICS" ? "Beyond the Classics" : key.charAt(0) + key.slice(1).toLowerCase());
     }
 
     // Toggle Exclusive Category Action Buttons (Maps, Phone, Instagram, WhatsApp) for WHISKEY, RUM, BEER, VODKA, WINE, GIN
     const whiskeyFooterActionsEl = document.getElementById("whiskey-footer-actions");
     const defaultFooterSocialEl = document.getElementById("default-footer-social");
     if (whiskeyFooterActionsEl) {
-      if (["WHISKEY", "RUM", "BEER", "VODKA", "WINE", "TEQUILA", "GIN", "READY_TO_ENJOY"].includes(key)) {
+      if (["WHISKEY", "RUM", "BEER", "VODKA", "WINE", "TEQUILA", "GIN", "READY_TO_ENJOY", "BEYOND_THE_CLASSICS"].includes(key)) {
         whiskeyFooterActionsEl.classList.remove("hidden");
         whiskeyFooterActionsEl.style.display = "flex";
         if (defaultFooterSocialEl) {
@@ -5139,7 +7171,7 @@ async function handleProductPage() {
     if (backLink && p.category) {
       backLink.href = `category.html?category=${encodeURIComponent(p.category)}`;
       if (backText) {
-        const catName = p.category === "READY_TO_ENJOY" ? "Ready to Enjoy" : p.category.charAt(0).toUpperCase() + p.category.slice(1).toLowerCase();
+        const catName = p.category === "READY_TO_ENJOY" ? "Ready to Enjoy" : (p.category === "BEYOND_THE_CLASSICS" ? "Beyond the Classics" : p.category.charAt(0).toUpperCase() + p.category.slice(1).toLowerCase());
         backText.textContent = `Back to ${catName} Collection`;
       }
     }
@@ -6889,6 +8921,617 @@ const PRODUCT_QUICKVIEW_DETAILS = {
     volume: "750 ml",
     description: "Wild Turkey American Honey 750 mL, 71 proof."
   },
+  "brothers-bond-straight-bourbon-750ml": {
+    badge: "HAND SELECTED BATCH BOURBON",
+    eyebrow: "STRAIGHT BOURBON WHISKEY",
+    title: "Brother's Bond Straight Bourbon Whiskey - 750 mL",
+    subtitle: "BROTHER'S BOND STRAIGHT BOURBON 750ML",
+    price: "$44.99",
+    style: "Straight bourbon whiskey",
+    ingredients: "Straight bourbon whiskey",
+    origin: "United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Brother's Bond Hand Selected Batch Straight Bourbon Whiskey, distilled and crafted in the tradition of great bourbon. 750 mL at 40% ALC/VOL (80 Proof)."
+  },
+  "broken-barrel-small-batch-bourbon-750ml": {
+    badge: "SMALL BATCH BOURBON WHISKEY",
+    eyebrow: "FINISHED WITH BROKEN BARREL STAVES",
+    title: "Broken Barrel Small Batch Kentucky Straight Bourbon - 750 mL",
+    subtitle: "BROKEN BARREL SMALL BATCH 750ML",
+    price: "$34.99",
+    style: "Small batch Kentucky straight bourbon whiskey",
+    ingredients: "Kentucky straight bourbon, American oak staves, malted barley",
+    origin: "Kentucky, USA",
+    abv: "47.5% ABV (95 Proof)",
+    volume: "750 ml",
+    description: "Broken Barrel Small Batch Kentucky Straight Bourbon Whiskey finished with broken barrel staves. 750 mL bottled at 95 Proof (47.5% ALC/VOL)."
+  },
+  "breckenridge-port-cask-finish-whiskey-750ml": {
+    badge: "PORT CASK FINISH WHISKEY",
+    eyebrow: "BRECKENRIDGE COLORADO WHISKEY",
+    title: "Breckenridge Whiskey Port Cask Finish - 750 mL",
+    subtitle: "BRECKENRIDGE PORT CASK 750ML",
+    price: "$56.99",
+    style: "Port cask finished whiskey",
+    ingredients: "Blend of whiskeys aged in American oak and finished in Port casks",
+    origin: "Breckenridge, Colorado, USA",
+    abv: "45% ABV (90 Proof)",
+    volume: "750 ml",
+    description: "Breckenridge Colorado Whiskey Port Cask Finish, a blend of whiskeys aged for a minimum of 3 years in new American oak and finished in Port casks. 750 mL at 45% ALC/VOL."
+  },
+  "buchanans-deluxe-12-year-scotch-750ml": {
+    badge: "AGED 12 YEARS BLENDED SCOTCH",
+    eyebrow: "JAMES BUCHANAN & CO. • ESTD 1884",
+    title: "Buchanan's DeLuxe 12 Year Blended Scotch Whisky - 750 mL",
+    subtitle: "BUCHANAN'S DELUXE 12 YEAR 750ML",
+    price: "$39.99",
+    style: "Blended Scotch whisky (12 years)",
+    ingredients: "Distilled, blended, and aged Scotch whisky",
+    origin: "Scotland",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Buchanan's DeLuxe Aged 12 Years Blended Scotch Whisky, distilled, blended, and bottled in Scotland by James Buchanan & Co. 750 mL at 40% ALC./VOL. (80 Proof)."
+  },
+  "brothers-bond-american-blended-rye-750ml": {
+    badge: "FOUR GRAIN • 77% RYE WHISKEY",
+    eyebrow: "AMERICAN BLENDED RYE WHISKEY",
+    title: "Brother's Bond American Blended Rye Whiskey - 750 mL",
+    subtitle: "BROTHER'S BOND BLENDED RYE 750ML",
+    price: "$49.99",
+    style: "American blended rye whiskey",
+    ingredients: "Four-grain mash (77% rye)",
+    origin: "United States",
+    abv: "47.5% ABV (95 Proof)",
+    volume: "750 ml",
+    description: "Brother's Bond American Blended Rye Whiskey crafted from a four-grain mash with 77% rye. 750 mL bottled at 47.5% ALC/VOL (95 Proof)."
+  },
+  "breckenridge-px-cask-finish-whiskey-750ml": {
+    badge: "PX CASK FINISH WHISKEY",
+    eyebrow: "BRECKENRIDGE COLORADO WHISKEY",
+    title: "Breckenridge Whiskey PX Cask Finish - 750 mL",
+    subtitle: "BRECKENRIDGE PX CASK 750ML",
+    price: "$56.99",
+    style: "Sherry cask finished whiskey",
+    ingredients: "Whiskey aged in American oak and finished in PX sherry casks",
+    origin: "Breckenridge, Colorado, USA",
+    abv: "45% ABV (90 Proof)",
+    volume: "750 ml",
+    description: "Breckenridge Colorado Whiskey PX Cask Finish, aged for a minimum of three years in charred new American oak barrels and finished in sherry casks. 750 mL at 45% ALC/VOL."
+  },
+  "brothers-bond-original-cask-strength-750ml": {
+    badge: "ORIGINAL CASK STRENGTH BOURBON",
+    eyebrow: "UNCUT • UNFILTERED",
+    title: "Brother's Bond Original Cask Strength Bourbon - 750 mL",
+    subtitle: "BROTHER'S BOND CASK STRENGTH 750ML",
+    price: "$84.99",
+    style: "Cask strength straight bourbon whiskey",
+    ingredients: "Uncut and unfiltered straight bourbon whiskey",
+    origin: "United States",
+    abv: "57.55% ABV (115.1 Proof)",
+    volume: "750 ml",
+    description: "Brother's Bond Original Cask Strength Straight Bourbon Whiskey, uncut and unfiltered. 750 mL bottled at 57.8% ALC/VOL (115.6 Proof)."
+  },
+  "bunnahabhain-12-year-islay-scotch-750ml": {
+    badge: "ISLAY SINGLE MALT SCOTCH",
+    eyebrow: "ESTABLISHED 1881 • SMALL BATCH DISTILLED",
+    title: "Bunnahabhain 12 Year Islay Single Malt Scotch Whisky - 750 mL",
+    subtitle: "BUNNAHABHAIN 12 YEAR 750ML",
+    price: "$80.99",
+    style: "12 Year Old Islay single malt Scotch whisky",
+    ingredients: "Natural colour and non-chill filtered single malt Scotch whisky",
+    origin: "Scotland (Islay)",
+    abv: "46.3% ABV (92.6 Proof)",
+    volume: "750 ml",
+    description: "Bunnahabhain 12 Year Islay Single Malt Scotch Whisky, small batch distilled in Scotland. Notes of dried fruits, toasted nuts, vanilla, and the coast. Natural colour and non-chill filtered. 750 mL at 46.3% alc./vol."
+  },
+  "buchanans-master-blended-scotch-750ml": {
+    badge: "BLENDED SCOTCH WHISKY",
+    eyebrow: "JAMES BUCHANAN & CO. • ESTD 1884",
+    title: "Buchanan's Master Blended Scotch Whisky - 750 mL",
+    subtitle: "BUCHANAN'S MASTER 750ML",
+    price: "$49.99",
+    style: "Blended Scotch whisky",
+    ingredients: "Blended Scotch whiskies selected by Master Blender Keith Law",
+    origin: "Scotland",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Buchanan's Master Blended Scotch Whisky, distilled, blended, and bottled in Scotland by James Buchanan & Co. Personal selection of Master Blender Keith Law. 750 mL at 40% Alc/Vol (80 Proof)."
+  },
+  "bulleit-bourbon-frontier-whiskey-175l": {
+    badge: "KENTUCKY STRAIGHT BOURBON",
+    eyebrow: "HIGH-RYE MASHBILL • FRONTIER WHISKEY",
+    title: "Bulleit Bourbon Frontier Whiskey - 1.75 L",
+    subtitle: "BULLEIT BOURBON 1.75L",
+    price: "$54.99",
+    style: "Kentucky straight bourbon whiskey",
+    ingredients: "High-rye mashbill and pure Kentucky limestone-filtered water",
+    origin: "Kentucky, United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "1.75 L",
+    description: "Bulleit Bourbon Frontier Whiskey, Kentucky Straight Bourbon Whiskey made using a high-rye mashbill and pure Kentucky limestone-filtered water. 1.75 L bottled at 45% ALC BY VOL (90 Proof)."
+  },
+  "bulleit-95-rye-frontier-whiskey-375ml": {
+    badge: "STRAIGHT AMERICAN RYE",
+    eyebrow: "95% RYE MASH • FRONTIER WHISKEY",
+    title: "Bulleit 95 Rye Frontier Whiskey - 375 mL",
+    subtitle: "BULLEIT 95 RYE 375ML",
+    price: "$20.99",
+    style: "Straight American rye whiskey",
+    ingredients: "95% rye mash",
+    origin: "United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "375 ml",
+    description: "Bulleit 95 Rye Frontier Whiskey, Straight American Rye Whiskey made using a 95% rye mash. 375 mL bottled at 45% ALC BY VOL (90 Proof)."
+  },
+  "bulleit-95-rye-frontier-whiskey-175l": {
+    badge: "STRAIGHT AMERICAN RYE",
+    eyebrow: "95% RYE MASH • FRONTIER WHISKEY",
+    title: "Bulleit 95 Rye Frontier Whiskey - 1.75 L",
+    subtitle: "BULLEIT 95 RYE 1.75L",
+    price: "$54.99",
+    style: "Straight American rye whiskey",
+    ingredients: "95% rye mash",
+    origin: "United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "1.75 L",
+    description: "Bulleit 95 Rye Frontier Whiskey, Straight American Rye Whiskey made using a 95% rye mash. 1.75 L bottled at 45% ALC BY VOL (90 Proof)."
+  },
+  "bulleit-bourbon-frontier-whiskey-375ml": {
+    badge: "KENTUCKY STRAIGHT BOURBON",
+    eyebrow: "BOURBON WHISKEY • 375ML",
+    title: "Bulleit Bourbon Frontier Whiskey - 375 mL",
+    subtitle: "BULLEIT BOURBON 375ML",
+    price: "$20.99",
+    style: "Kentucky straight bourbon whiskey",
+    ingredients: "Kentucky straight bourbon whiskey",
+    origin: "Kentucky, United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "375 ml",
+    description: "Bulleit Bourbon Frontier Whiskey, Kentucky Straight Bourbon Whiskey. 375 mL bottled at 45% alc/vol."
+  },
+  "bulleit-bourbon-frontier-whiskey-750ml": {
+    badge: "KENTUCKY STRAIGHT BOURBON",
+    eyebrow: "HIGH-RYE MASHBILL • FRONTIER WHISKEY",
+    title: "Bulleit Bourbon Frontier Whiskey - 750 mL",
+    subtitle: "BULLEIT BOURBON 750ML",
+    price: "$26.99",
+    style: "Kentucky straight bourbon whiskey",
+    ingredients: "High-rye mashbill and pure Kentucky limestone-filtered water",
+    origin: "Kentucky, United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "750 ml",
+    description: "Bulleit Bourbon Frontier Whiskey, Kentucky Straight Bourbon Whiskey made using a high-rye mashbill and pure Kentucky limestone-filtered water. 750 mL bottled at 45% ALC BY VOL (90 Proof)."
+  },
+  "canadian-club-classic-12-year-175l": {
+    badge: "AGED 12 YEARS • CANADIAN WHISKY",
+    eyebrow: "CANADIAN CLUB • EST. 1858",
+    title: "Canadian Club Classic 12 Year Blended Canadian Whisky - 1.75 L",
+    subtitle: "CANADIAN CLUB 12 YEAR 1.75L",
+    price: "$34.99",
+    style: "12 Year blended Canadian whisky",
+    ingredients: "Blended Canadian whisky aged 12 years",
+    origin: "Canada",
+    abv: "40% ABV (80 Proof)",
+    volume: "1.75 L",
+    description: "Canadian Club Classic Aged 12 Years Blended Canadian Whisky (Est. 1858). Smooth and refined character. 1.75 L at 40% ALC./VOL. (80 Proof)."
+  },
+  "canadian-club-reserve-9-year-175l": {
+    badge: "AGED 9 YEARS • CANADIAN WHISKY",
+    eyebrow: "CANADIAN CLUB RESERVE • EST. 1858",
+    title: "Canadian Club Reserve 9 Year Blended Canadian Whisky - 1.75 L",
+    subtitle: "CANADIAN CLUB RESERVE 9 YEAR 1.75L",
+    price: "$32.99",
+    style: "9 Year blended Canadian whisky",
+    ingredients: "Blended Canadian whisky aged 9 years",
+    origin: "Canada",
+    abv: "40% ABV (80 Proof)",
+    volume: "1.75 L",
+    description: "Canadian Club Reserve Ultra Aged 9 Years Blended Canadian Whisky (Est. 1858), aged 9 years for a balanced spice and oak finish. 1.75 L at 40% ALC./VOL. (80 Proof)."
+  },
+  "canadian-club-reserve-9-year-750ml": {
+    badge: "AGED 9 YEARS • CANADIAN WHISKY",
+    eyebrow: "CANADIAN CLUB RESERVE • EST. 1858",
+    title: "Canadian Club Reserve 9 Year Blended Canadian Whisky - 750 mL",
+    subtitle: "CANADIAN CLUB RESERVE 9 YEAR 750ML",
+    price: "$17.99",
+    style: "9 Year blended Canadian whisky",
+    ingredients: "Blended Canadian whisky aged 9 years",
+    origin: "Canada",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Canadian Club Reserve Aged 9 Years Blended Canadian Whisky (Est. 1858), aged 9 years for a balanced spice and oak finish. 750 mL at 40% ALC./VOL. (80 Proof)."
+  },
+  "canadian-mist-canadian-whisky-175l": {
+    badge: "BLENDED CANADIAN WHISKY",
+    eyebrow: "MELLOW CHARACTER • SMOOTH TASTE",
+    title: "Canadian Mist Blended Canadian Whisky - 1.75 L",
+    subtitle: "CANADIAN MIST 1.75L",
+    price: "$18.99",
+    style: "Blended Canadian whisky",
+    ingredients: "Canadian whisky with natural flavors",
+    origin: "Canada",
+    abv: "40% ABV (80 Proof)",
+    volume: "1.75 L",
+    description: "Canadian Mist Canadian Whisky with natural flavors, a blend known for its mellow character and smooth taste. 1.75 L at 40% ALC./VOL. (80 Proof)."
+  },
+  "canadian-club-classic-12-year-750ml": {
+    badge: "AGED 12 YEARS • CANADIAN WHISKY",
+    eyebrow: "CANADIAN CLUB • EST. 1858",
+    title: "Canadian Club Classic 12 Year Blended Canadian Whisky - 750 mL",
+    subtitle: "CANADIAN CLUB 12 YEAR 750ML",
+    price: "$23.99",
+    style: "12 Year blended Canadian whisky",
+    ingredients: "Blended Canadian whisky aged 12 years",
+    origin: "Canada",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Canadian Club Classic Aged 12 Years Blended Canadian Whisky (Est. 1858), aged 12 years for superior character with rich toffee and oak notes. 750 mL at 40% ALC./VOL. (80 Proof)."
+  },
+  "punchers-chance-kentucky-straight-bourbon-750ml": {
+    badge: "KENTUCKY STRAIGHT BOURBON",
+    eyebrow: "KENTUCKY • 45% ALC./VOL.",
+    title: "Puncher's Chance Kentucky Straight Bourbon Whiskey - 750 mL",
+    subtitle: "PUNCHER'S CHANCE BOURBON 750ML",
+    price: "$29.99",
+    style: "Kentucky straight bourbon whiskey",
+    ingredients: "Kentucky straight bourbon whiskey",
+    origin: "Kentucky, United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "750 ml",
+    description: "Puncher's Chance Kentucky Straight Bourbon Whiskey. 750 mL bottled at 45% ALC./VOL."
+  },
+  "isaac-bowman-port-barrel-bourbon-750ml": {
+    badge: "PORT BARREL FINISHED BOURBON",
+    eyebrow: "SMALL BATCH • COPPER DISTILLED",
+    title: "Isaac Bowman Port Barrel Finished Straight Bourbon Whiskey - 750 mL",
+    subtitle: "ISAAC BOWMAN PORT BARREL 750ML",
+    price: "$43.99",
+    style: "Port barrel finished straight bourbon whiskey",
+    ingredients: "Small batch copper distilled straight bourbon finished in port barrels",
+    origin: "Virginia, United States",
+    abv: "46% ABV (92 Proof)",
+    volume: "750 ml",
+    description: "Isaac Bowman Pioneer Spirit Straight Bourbon Whiskey (A. Smith Bowman), small batch and copper distilled in Virginia, finished in port barrels. 750 mL bottled at 46% ALC/VOL (92 Proof)."
+  },
+  "bird-dog-blackberry-flavored-whiskey-750ml": {
+    badge: "BLACKBERRY FLAVORED WHISKEY",
+    eyebrow: "BIRD DOG WHISKEY • 80 PROOF",
+    title: "Bird Dog Blackberry Flavored Whiskey - 750 mL",
+    subtitle: "BIRD DOG BLACKBERRY 750ML",
+    price: "$19.99",
+    style: "Blackberry flavored whiskey",
+    ingredients: "Whiskey infused with blackberry flavor",
+    origin: "United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Bird Dog Blackberry Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof)."
+  },
+  "bird-dog-peach-flavored-whiskey-750ml": {
+    badge: "PEACH FLAVORED WHISKEY",
+    eyebrow: "BIRD DOG WHISKEY • 80 PROOF",
+    title: "Bird Dog Peach Flavored Whiskey - 750 mL",
+    subtitle: "BIRD DOG PEACH 750ML",
+    price: "$19.99",
+    style: "Peach flavored whiskey",
+    ingredients: "Whiskey infused with peach flavor",
+    origin: "United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Bird Dog Peach Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof)."
+  },
+  "bird-dog-peanut-butter-flavored-whiskey-750ml": {
+    badge: "PEANUT BUTTER FLAVORED WHISKEY",
+    eyebrow: "BIRD DOG WHISKEY • 80 PROOF",
+    title: "Bird Dog Peanut Butter Flavored Whiskey - 750 mL",
+    subtitle: "BIRD DOG PEANUT BUTTER 750ML",
+    price: "$19.99",
+    style: "Peanut butter flavored whiskey",
+    ingredients: "Whiskey infused with peanut butter flavor",
+    origin: "United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Bird Dog Peanut Butter Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof)."
+  },
+  "bird-dog-strawberry-flavored-whiskey-750ml": {
+    badge: "STRAWBERRY FLAVORED WHISKEY",
+    eyebrow: "BIRD DOG WHISKEY • 80 PROOF",
+    title: "Bird Dog Strawberry Flavored Whiskey - 750 mL",
+    subtitle: "BIRD DOG STRAWBERRY 750ML",
+    price: "$19.99",
+    style: "Strawberry flavored whiskey",
+    ingredients: "Whiskey infused with strawberry flavor",
+    origin: "United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Bird Dog Strawberry Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof)."
+  },
+  "black-maple-hill-oregon-straight-bourbon-750ml": {
+    badge: "OREGON STRAIGHT BOURBON",
+    eyebrow: "LIMITED EDITION • SMALL BATCH",
+    title: "Black Maple Hill Oregon Straight Bourbon Whiskey - 750 mL",
+    subtitle: "BLACK MAPLE HILL BOURBON 750ML",
+    price: "$84.99",
+    style: "Oregon straight bourbon whiskey",
+    ingredients: "Small batch whiskey aged in select white oak casks",
+    origin: "Oregon, United States",
+    abv: "47.5% ABV (95 Proof)",
+    volume: "750 ml",
+    description: "Black Maple Hill Limited Edition Oregon Straight Bourbon Whiskey, handmade premium small batch whiskey aged in select white oak casks. 750 mL at 47.5% alc. by vol. (95 Proof)."
+  },
+  "black-maple-hill-oregon-straight-rye-750ml": {
+    badge: "OREGON STRAIGHT RYE",
+    eyebrow: "LIMITED EDITION • SMALL BATCH",
+    title: "Black Maple Hill Oregon Straight Rye Whiskey - 750 mL",
+    subtitle: "BLACK MAPLE HILL RYE 750ML",
+    price: "$84.99",
+    style: "Oregon straight rye whiskey",
+    ingredients: "Small batch rye whiskey aged in select white oak casks",
+    origin: "Oregon, United States",
+    abv: "47.5% ABV (95 Proof)",
+    volume: "750 ml",
+    description: "Black Maple Hill Limited Edition Oregon Straight Rye Whiskey, handmade premium small batch whiskey aged in select white oak casks. 750 mL at 47.5% alc. by vol. (95 Proof)."
+  },
+  "black-velvet-blended-canadian-whisky-175l": {
+    badge: "BLENDED CANADIAN WHISKY",
+    eyebrow: "IMPORTED ORIGINAL • 80 PROOF",
+    title: "Black Velvet Original Blended Canadian Whisky - 1.75 L",
+    subtitle: "BLACK VELVET 1.75L",
+    price: "$17.99",
+    style: "Blended Canadian whisky",
+    ingredients: "Blended Canadian whisky",
+    origin: "Canada",
+    abv: "40% ABV (80 Proof)",
+    volume: "1.75 L",
+    description: "Black Velvet Original Imported Blended Canadian Whisky, blended at birth for whisky smooth as velvet. 1.75 L bottled at 40% ALC BY VOL (80 Proof)."
+  },
+  "blue-note-unfiltered-straight-rye-750ml": {
+    badge: "UNFILTERED SMALL BATCH RYE",
+    eyebrow: "B.R. DISTILLING CO. • 93 PROOF",
+    title: "Blue Note Unfiltered Straight Rye Whiskey - 750 mL",
+    subtitle: "BLUE NOTE RYE 750ML",
+    price: "$36.99",
+    style: "Unfiltered small batch straight rye whiskey",
+    ingredients: "Small batch straight rye whiskey",
+    origin: "United States",
+    abv: "46.5% ABV (93 Proof)",
+    volume: "750 ml",
+    description: "Blue Note Unfiltered Small Batch Straight Rye Whiskey by B.R. Distilling Company. 750 mL bottled at 46.5% ALC./VOL. (93 Proof)."
+  },
+  "black-velvet-reserve-8-year-canadian-whisky": {
+    badge: "AGED 8 YEARS • RESERVE",
+    eyebrow: "BARREL-AGED IN OAK • EST. 1951",
+    title: "Black Velvet Reserve 8 Year Blended Canadian Whisky - 1.75 L",
+    subtitle: "BLACK VELVET RESERVE 8 YEAR 1.75L",
+    price: "$28.99",
+    style: "8 Year blended Canadian whisky",
+    ingredients: "Barrel-aged blended Canadian whisky",
+    origin: "Canada",
+    abv: "40% ABV (80 Proof)",
+    volume: "1.75 L",
+    description: "Black Velvet Reserve Imported Blended Canadian Whisky (Est. 1951), barrel-aged in oak for 8 years. Bottled at 40% ALC. BY VOL. (80 Proof)."
+  },
+  "blue-note-juke-joint-bourbon-750ml": {
+    badge: "UNFILTERED STRAIGHT BOURBON",
+    eyebrow: "CRAFTED IN MEMPHIS • 93 PROOF",
+    title: "Blue Note Juke Joint Unfiltered Straight Bourbon Whiskey - 750 mL",
+    subtitle: "BLUE NOTE JUKE JOINT 750ML",
+    price: "$29.99",
+    style: "Unfiltered straight bourbon whiskey",
+    ingredients: "Unfiltered straight bourbon whiskey",
+    origin: "Tennessee, United States",
+    abv: "46.5% ABV (93 Proof)",
+    volume: "750 ml",
+    description: "Blue Note Juke Joint Unfiltered Straight Bourbon Whiskey crafted in Memphis by B.R. Distilling Company. 750 mL bottled at 46.5% ALC./VOL. (93 Proof)."
+  },
+  "boondocks-8-year-port-barrel-bourbon-750ml": {
+    badge: "PORT BARREL FINISHED BOURBON",
+    eyebrow: "BARDSTOWN, KENTUCKY • 8 YEAR OLD",
+    title: "Boondocks 8 Year Old Port Barrel Finished Straight Bourbon Whiskey - 750 mL",
+    subtitle: "BOONDOCKS 8 YEAR PORT BARREL 750ML",
+    price: "$54.99",
+    style: "Port barrel finished 8 year straight bourbon whiskey",
+    ingredients: "8 Year Old straight bourbon finished in port barrels",
+    origin: "Kentucky, United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "750 ml",
+    description: "Boondocks 8 Year Old Straight Bourbon Whiskey from Bardstown, Kentucky, finished in port barrels by Master Distiller David E. Scheurich. 750 mL bottled at 45% alc./vol. (90 Proof)."
+  },
+  "blue-run-emerald-rye-whiskey-750ml": {
+    badge: "KENTUCKY STRAIGHT RYE",
+    eyebrow: "BLUE RUN SPIRITS • 114.7 PROOF",
+    title: "Blue Run Emerald Kentucky Straight Rye Whiskey - 750 mL",
+    subtitle: "BLUE RUN EMERALD RYE 750ML",
+    price: "$109.99",
+    style: "Kentucky straight rye whiskey",
+    ingredients: "Kentucky straight rye whiskey",
+    origin: "Kentucky, United States",
+    abv: "58.35% ABV (116.7 Proof)",
+    volume: "750 ml",
+    description: "Blue Run Emerald Kentucky Straight Rye Whiskey by Blue Run Spirits. 750 mL bottled at 57.35% ALC/VOL (114.7 Proof)."
+  },
+  "blackened-wes-henderson-bourbon-750ml": {
+    badge: "CASK STRENGTH • PORT CASK FINISH",
+    eyebrow: "LIMITED EDITION • MASTER OF WHISKEY SERIES",
+    title: "Blackened x Wes Henderson Kentucky Straight Bourbon Whiskey - 750 mL",
+    subtitle: "BLACKENED WES HENDERSON 750ML",
+    price: "$104.99",
+    style: "Cask strength Kentucky straight bourbon finished in white port wine casks",
+    ingredients: "Kentucky straight bourbon finished in white port wine casks",
+    origin: "Kentucky, United States",
+    abv: "58.1% ABV (116.2 Proof)",
+    volume: "750 ml",
+    description: "Blackened x Wes Henderson Master of Whiskey Series Limited Edition Kentucky Straight Bourbon Whiskey, Louisville, finished in white port wine casks. 750 mL at Cask Strength 58.1% ALC/VOL (116.2 Proof)."
+  },
+  "bowman-brothers-small-batch-bourbon-750ml": {
+    badge: "SMALL BATCH VIRGINIA BOURBON",
+    eyebrow: "A. SMITH BOWMAN • COPPER DISTILLED",
+    title: "Bowman Brothers Small Batch Virginia Straight Bourbon Whiskey - 750 mL",
+    subtitle: "BOWMAN BROTHERS SMALL BATCH 750ML",
+    price: "$34.99",
+    style: "Small batch Virginia straight bourbon whiskey",
+    ingredients: "Small batch copper distilled Virginia straight bourbon whiskey",
+    origin: "Virginia, United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "750 ml",
+    description: "Bowman Brothers Pioneer Spirit Small Batch Virginia Straight Bourbon Whiskey (A. Smith Bowman), small batch and copper distilled in Virginia. 750 mL bottled at 45% ALC/VOL (90 Proof)."
+  },
+  "bowmore-15-year-darkest-islay-scotch-750ml": {
+    badge: "ISLAY SINGLE MALT SCOTCH • 15 YEAR",
+    eyebrow: "BOWMORE DISTILLERY • SHERRY CASK FINISHED",
+    title: "Bowmore 15 Year Old Darkest Islay Single Malt Scotch Whisky - 750 mL",
+    subtitle: "BOWMORE 15 YEAR DARKEST 750ML",
+    price: "$129.99",
+    style: "15 Year Old Islay single malt Scotch whisky",
+    ingredients: "Single malt Scotch whisky finished in sherry casks",
+    origin: "Scotland (Islay)",
+    abv: "43% ABV (86 Proof)",
+    volume: "750 ml",
+    description: "Bowmore Darkest Aged 15 Years Islay Single Malt Scotch Whisky (Estd. 1779), finished in sherry casks and distilled & bottled in Scotland. 750 mL at 43% alc./vol."
+  },
+  "benchmark-old-no-8-bourbon-50ml": {
+    badge: "KENTUCKY STRAIGHT BOURBON",
+    eyebrow: "BUFFALO TRACE DISTILLERY • 80 PROOF",
+    title: "McAfee's Benchmark Old No. 8 Kentucky Straight Bourbon Whiskey - 50 mL",
+    subtitle: "BENCHMARK OLD NO. 8 50ML",
+    price: "$0.99",
+    style: "Kentucky straight bourbon whiskey",
+    ingredients: "Kentucky straight bourbon whiskey",
+    origin: "Kentucky, United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "50 ml",
+    description: "McAfee's Benchmark Old No. 8 Brand Kentucky Straight Bourbon Whiskey, distilled, aged & bottled by Buffalo Trace Distillery, Frankfort, KY. 50 mL at 40% ALC BY VOL (80 Proof)."
+  },
+  "basil-hayden-kentucky-straight-bourbon-175l": {
+    badge: "SMALL BATCH BOURBON • 1.75L",
+    eyebrow: "ARTFULLY AGED • CLERMONT & FRANKFORT, KY",
+    title: "Basil Hayden Kentucky Straight Bourbon Whiskey - 1.75 L",
+    subtitle: "BASIL HAYDEN 1.75L",
+    price: "$85.99",
+    style: "Small batch Kentucky straight bourbon whiskey",
+    ingredients: "Kentucky straight bourbon whiskey",
+    origin: "Kentucky, United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "1.75 L",
+    description: "Basil Hayden Small Batch Kentucky Straight Bourbon Whiskey artfully aged by The James B. Beam Distilling Co., Clermont and Frankfort, Kentucky. 1.75 L at 40% ALC./VOL. (80 Proof)."
+  },
+  "benchmark-old-no-8-bourbon-750ml": {
+    badge: "KENTUCKY STRAIGHT BOURBON",
+    eyebrow: "BUFFALO TRACE DISTILLERY • SOUR MASH",
+    title: "McAfee's Benchmark Old No. 8 Kentucky Straight Bourbon Whiskey - 750 mL",
+    subtitle: "BENCHMARK OLD NO. 8 750ML",
+    price: "$16.99",
+    style: "Kentucky sour mash straight bourbon whiskey",
+    ingredients: "Kentucky sour mash straight bourbon whiskey",
+    origin: "Kentucky, United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "McAfee's Benchmark Old No. 8 Brand Kentucky Sour Mash Straight Bourbon Whiskey, distilled, aged & bottled by Buffalo Trace Distillery, Frankfort, KY. 750 mL at 40% ALC BY VOL (80 Proof)."
+  },
+  "bradshaw-kentucky-straight-bourbon-750ml": {
+    badge: "KENTUCKY STRAIGHT BOURBON",
+    eyebrow: "103.8 PROOF • BOURBON COUNTRY",
+    title: "Bradshaw Kentucky Straight Bourbon Whiskey - 750 mL",
+    subtitle: "BRADSHAW BOURBON 750ML",
+    price: "$39.99",
+    style: "Kentucky straight bourbon whiskey",
+    ingredients: "Kentucky straight bourbon whiskey",
+    origin: "Kentucky, United States",
+    abv: "51.9% ABV (103.8 Proof)",
+    volume: "750 ml",
+    description: "Bradshaw Kentucky Straight Bourbon Whiskey crafted in the heart of Kentucky bourbon country. 750 mL bottled at 51.9% ALC. BY VOL. (103.8 Proof)."
+  },
+  "benriach-the-original-ten-scotch-750ml": {
+    badge: "SPEYSIDE SINGLE MALT • 10 YEAR",
+    eyebrow: "THREE CASK MATURED • BENRIACH DISTILLERY",
+    title: "Benriach The Original Ten Speyside Single Malt Scotch Whisky - 750 mL",
+    subtitle: "BENRIACH THE ORIGINAL TEN 750ML",
+    price: "$69.99",
+    style: "10 Year Old Speyside single malt Scotch whisky",
+    ingredients: "Single malt Scotch matured in bourbon, sherry, and virgin oak casks",
+    origin: "Scotland (Speyside)",
+    abv: "43% ABV (86 Proof)",
+    volume: "750 ml",
+    description: "Benriach The Original Ten Speyside Single Malt Scotch Whisky, three cask matured for 10 years in bourbon, sherry, and virgin oak casks. Distilled and bottled in Scotland. 750 mL at 43% ALC./VOL."
+  },
+  "benriach-the-smoky-twelve-scotch-750ml": {
+    badge: "SPEYSIDE SINGLE MALT • 12 YEAR",
+    eyebrow: "THREE CASK MATURED • BENRIACH DISTILLERY",
+    title: "Benriach The Smoky Twelve Speyside Single Malt Scotch Whisky - 750 mL",
+    subtitle: "BENRIACH THE SMOKY TWELVE 750ML",
+    price: "$69.99",
+    style: "12 Year Old Speyside single malt Scotch whisky",
+    ingredients: "Single malt Scotch matured in bourbon, sherry, and Marsala wine casks",
+    origin: "Scotland (Speyside)",
+    abv: "46% ABV (92 Proof)",
+    volume: "750 ml",
+    description: "Benriach The Smoky Twelve Speyside Single Malt Scotch Whisky, three cask matured for 12 years in bourbon, sherry, and Marsala wine casks. Distilled and bottled in Scotland. 750 mL at 46% ALC./VOL."
+  },
+  "benriach-the-twelve-scotch-750ml": {
+    badge: "SPEYSIDE SINGLE MALT • 12 YEAR",
+    eyebrow: "THREE CASK MATURED • BENRIACH DISTILLERY",
+    title: "Benriach The Twelve Speyside Single Malt Scotch Whisky - 750 mL",
+    subtitle: "BENRIACH THE TWELVE 750ML",
+    price: "$69.99",
+    style: "12 Year Old Speyside single malt Scotch whisky",
+    ingredients: "Single malt Scotch matured in bourbon, sherry, and port wood casks",
+    origin: "Scotland (Speyside)",
+    abv: "46% ABV (92 Proof)",
+    volume: "750 ml",
+    description: "Benriach The Twelve Speyside Single Malt Scotch Whisky, three cask matured for 12 years in bourbon, sherry, and port wood casks. Distilled and bottled in Scotland. 750 mL at 46% ALC./VOL."
+  },
+  "bird-dog-apple-flavored-whiskey-750ml": {
+    badge: "APPLE FLAVORED WHISKEY",
+    eyebrow: "BIRD DOG WHISKEY • 80 PROOF",
+    title: "Bird Dog Apple Flavored Whiskey - 750 mL",
+    subtitle: "BIRD DOG APPLE 750ML",
+    price: "$19.99",
+    style: "Apple flavored whiskey",
+    ingredients: "Whiskey infused with apple flavor",
+    origin: "United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Bird Dog Apple Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof)."
+  },
+  "bib-and-tucker-6-year-bourbon": {
+    badge: "SMALL BATCH BOURBON • 6 YEAR",
+    eyebrow: "AGED 6 YEARS • 92 PROOF",
+    title: "Bib & Tucker Aged 6 Years Small Batch Bourbon Whiskey - 750 mL",
+    subtitle: "BIB & TUCKER 6 YEAR 750ML",
+    price: "$49.99",
+    style: "Small batch bourbon whiskey aged 6 years",
+    ingredients: "Small batch bourbon whiskey",
+    origin: "United States",
+    abv: "46% ABV (92 Proof)",
+    volume: "750 ml",
+    description: "Bib & Tucker Small Batch Bourbon Whiskey aged 6 years. Bottled at 46% ALC. BY VOL. (92 Proof)."
+  },
+  "bernheim-original-7-year-wheat-whiskey": {
+    badge: "KENTUCKY STRAIGHT WHEAT WHISKEY",
+    eyebrow: "7 YEARS AGED • SMALL BATCH",
+    title: "Bernheim Original 7 Years Aged Kentucky Straight Wheat Whiskey - 750 mL",
+    subtitle: "BERNHEIM ORIGINAL 7 YEAR 750ML",
+    price: "$36.99",
+    style: "Small batch Kentucky straight wheat whiskey aged 7 years",
+    ingredients: "Kentucky straight wheat whiskey",
+    origin: "Kentucky, United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "750 ml",
+    description: "Bernheim Original Small Batch Kentucky Straight Wheat Whiskey aged 7 years. Bottled at 45% ALC./VOL. (90 Proof)."
+  },
+  "bird-dog-black-cherry-flavored-whiskey-750ml": {
+    badge: "BLACK CHERRY FLAVORED WHISKEY",
+    eyebrow: "BIRD DOG WHISKEY • 80 PROOF",
+    title: "Bird Dog Black Cherry Flavored Whiskey - 750 mL",
+    subtitle: "BIRD DOG BLACK CHERRY 750ML",
+    price: "$19.99",
+    style: "Black cherry flavored whiskey",
+    ingredients: "Whiskey infused with black cherry flavor",
+    origin: "United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Bird Dog Black Cherry Flavored Whiskey. 750 mL bottled at 40% ALC./VOL. (80 Proof)."
+  },
   "aperol-aperitivo-liqueur-750ml": {
     badge: "ITALIAN BITTER APERITIVO",
     eyebrow: "ITALIAN BITTER APERITIVO",
@@ -7005,6 +9648,84 @@ const PRODUCT_QUICKVIEW_DETAILS = {
     abv: "44.7% ABV",
     volume: "4 fl oz",
     description: "Angostura aromatic bitters 4 fl oz. Concentrated cocktail seasoning with a proprietary formula."
+  },
+  "blackheart-premium-spiced-rum": {
+    badge: "93 PROOF SPICED RUM",
+    eyebrow: "PREMIUM SPICED RUM",
+    title: "Blackheart Premium Spiced Rum - 1.75 L",
+    subtitle: "BLACKHEART SPICED RUM 1.75L",
+    price: "$18.99",
+    style: "Spiced rum",
+    ingredients: "Rum with spice, caramel color, and other natural flavors",
+    origin: "See bottle in store",
+    abv: "46.5% ABV (93 Proof)",
+    volume: "1.75 L",
+    description: "Blackheart Premium Spiced Rum crafted with spice, caramel color, and other natural flavors at 93 proof (46.5% ALC./VOL.)."
+  },
+  "bumbu-xo-rum": {
+    badge: "HANDCRAFTED SMALL BATCH RUM",
+    eyebrow: "BUMBU RUM CO.",
+    title: "Bumbu XO Handcrafted Rum - 375 mL",
+    subtitle: "BUMBU XO RUM 375ML",
+    price: "$25.99",
+    style: "Small batch dark rum",
+    ingredients: "Handcrafted rum",
+    origin: "See bottle in store",
+    abv: "40% ABV (80 Proof)",
+    volume: "375 ml",
+    description: "Bumbu Rum Co. XO small-batch handcrafted rum presented in a signature matte black bottle."
+  },
+  "blue-chair-bay-banana-rum-cream-375ml": {
+    badge: "BANANA RUM CREAM",
+    eyebrow: "BLUE CHAIR BAY PREMIUM BLEND",
+    title: "Blue Chair Bay Banana Rum Cream - 375 mL",
+    subtitle: "BLUE CHAIR BAY BANANA RUM CREAM 375ML",
+    price: "$13.99",
+    style: "Banana rum cream liqueur",
+    ingredients: "Caribbean rum, real cream, and caramelized banana flavors",
+    origin: "Caribbean",
+    abv: "15% ABV (30 Proof)",
+    volume: "375 ml",
+    description: "Blue Chair Bay Premium Blend Banana Rum Cream crafted with Caribbean rum, real cream, and caramelized banana flavors. 375 mL at 15% Alc/Vol."
+  },
+  "blue-chair-bay-coconut-spiced-rum-cream-750ml": {
+    badge: "COCONUT SPICED RUM CREAM",
+    eyebrow: "BLUE CHAIR BAY PREMIUM BLEND",
+    title: "Blue Chair Bay Coconut Spiced Rum Cream - 750 mL",
+    subtitle: "BLUE CHAIR BAY COCONUT SPICED 750ML",
+    price: "$23.99",
+    style: "Coconut spiced rum cream liqueur",
+    ingredients: "Caribbean rum, cream, and coconut spice flavors",
+    origin: "Caribbean",
+    abv: "15% ABV (30 Proof)",
+    volume: "750 ml",
+    description: "Blue Chair Bay Premium Blend Coconut Spiced Rum Cream in a 750 mL bottle at 15% Alc/Vol."
+  },
+  "brugal-anejo-superior-rum-750ml": {
+    badge: "RON DOMINICANO AÑEJO SUPERIOR",
+    eyebrow: "CASA BRUGAL • DESDE 1888",
+    title: "Brugal Añejo Superior Dominican Rum - 750 mL",
+    subtitle: "BRUGAL ANEJO RUM 750ML",
+    price: "$26.99",
+    style: "Añejo Dominican rum",
+    ingredients: "Distilled sugarcane rum",
+    origin: "Puerto Plata, Dominican Republic",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Brugal Añejo Superior Ron Dominicano distilled, aged, and bottled by Brugal & Co., S.A. in Puerto Plata, Dominican Republic. 750 mL at 40% alc./vol."
+  },
+  "blackheart-premium-spiced-rum-50ml": {
+    badge: "93 PROOF SPICED RUM",
+    eyebrow: "PREMIUM SPICED RUM",
+    title: "Blackheart Premium Spiced Rum - 50 mL",
+    subtitle: "BLACKHEART SPICED RUM 50ML",
+    price: "$0.99",
+    style: "Imported spiced rum",
+    ingredients: "Imported rum with spice, caramel, and other natural flavors",
+    origin: "See bottle in store",
+    abv: "46.5% ABV (93 Proof)",
+    volume: "50 ml",
+    description: "Blackheart Premium Spiced Rum 50 mL miniature bottle, imported rum with spice, caramel, and other natural flavors at 93 proof (46.5% ALC./VOL.)."
   },
   "absolut-vodka-swedish-200ml": {
     badge: "VODKA",
@@ -8305,6 +11026,19 @@ const PRODUCT_QUICKVIEW_DETAILS = {
     abv: "13% ABV",
     volume: "750 ml",
     description: "World-famous Marlborough Sauvignon Blanc overflowing with aromas of passionfruit, fresh pink grapefruit, crushed herbs, and bright zesty acidity."
+  },
+  "boones-farm-blue-hawaiian-750ml": {
+    badge: "AMERICAN ORIGINAL • SERVE COLD",
+    eyebrow: "FLAVORED FRUIT WINE",
+    title: "Boone's Farm Blue Hawaiian - 750 mL",
+    subtitle: "BOONE'S FARM BLUE HAWAIIAN 750ML",
+    price: "$4.49",
+    style: "Flavored fruit wine",
+    ingredients: "Wine base with natural and artificial flavors and certified color",
+    origin: "United States",
+    abv: "3.2% ABV (6.4 Proof)",
+    volume: "750 ml",
+    description: "Boone's Farm Blue Hawaiian American Original flavored wine with natural and artificial flavors and certified color. 750 mL (25.4 fl oz), 3.2% ALC. BY VOL. Serve cold."
   }
 ,
   "ciroc-snap-frost-vodka": {
@@ -8358,6 +11092,97 @@ const PRODUCT_QUICKVIEW_DETAILS = {
     abv: "4.5% ABV",
     volume: "355 ml (12 oz Can)",
     description: "Crafted with real vodka, sparkling water, and real fruit juice. Bursting with rich, juicy black cherry flavor at only 100 calories, gluten-free, with no added sugar."
+  },
+  "burnetts-blue-raspberry-flavored-vodka": {
+    badge: "BLUE RASPBERRY FLAVORED VODKA",
+    eyebrow: "FLAVORED VODKA",
+    title: "Burnett's Blue Raspberry Flavored Vodka - 750 mL",
+    subtitle: "BURNETT'S BLUE RASPBERRY VODKA 750ML",
+    price: "$7.41",
+    style: "Blue raspberry flavored vodka",
+    ingredients: "Vodka and natural blue raspberry flavor",
+    origin: "United States",
+    abv: "35% ABV (70 Proof)",
+    volume: "750 ml",
+    description: "Burnett's Blue Raspberry Flavored Vodka bottled at 35% ALC/VOL (70 Proof) with sweet, vibrant blue raspberry character."
+  },
+  "behind-bars-vodka": {
+    badge: "CLASSIC VODKA",
+    eyebrow: "VODKA SELECTION",
+    title: "Behind Bars Vodka - 1.75 L",
+    subtitle: "BEHIND BARS VODKA 1.75L",
+    price: "$11.99",
+    style: "Vodka",
+    ingredients: "Distilled grain spirit and pure water",
+    origin: "See bottle in store",
+    abv: "40% ABV (80 Proof)",
+    volume: "1.75 L",
+    description: "Behind Bars Vodka presented in a clean clear bottle, ready for cocktails or chilled pours."
+  },
+  "burnetts-cherry-flavored-vodka": {
+    badge: "CHERRY FLAVORED VODKA",
+    eyebrow: "FLAVORED VODKA",
+    title: "Burnett's Cherry Flavored Vodka - 750 mL",
+    subtitle: "BURNETT'S CHERRY VODKA 750ML",
+    price: "$7.41",
+    style: "Cherry flavored vodka",
+    ingredients: "Vodka and natural cherry flavor",
+    origin: "United States",
+    abv: "35% ABV (70 Proof)",
+    volume: "750 ml",
+    description: "Burnett's Cherry Flavored Vodka bottled at 35% ALC/VOL (70 Proof), delivering crisp, juicy cherry aroma and smooth finish."
+  },
+  "burnetts-strawberry-banana-vodka": {
+    badge: "STRAWBERRY BANANA VODKA",
+    eyebrow: "MADE IN AMERICA",
+    title: "Burnett's Strawberry Banana Vodka - 750 mL",
+    subtitle: "BURNETT'S STRAWBERRY BANANA VODKA 750ML",
+    price: "$7.41",
+    style: "Strawberry banana flavored vodka",
+    ingredients: "Vodka infused with natural flavors",
+    origin: "United States",
+    abv: "30% ABV (60 Proof)",
+    volume: "750 ml",
+    description: "Sir Robert Burnett's Strawberry Banana Vodka infused with natural flavors, made in America and bottled at 30% ALC/VOL (60 Proof)."
+  },
+  "barton-charcoal-filtered-premium-vodka-375ml": {
+    badge: "CHARCOAL FILTERED PREMIUM VODKA",
+    eyebrow: "PRODUCT OF THE U.S.A.",
+    title: "Barton Charcoal Filtered Premium Vodka - 375 mL",
+    subtitle: "BARTON PREMIUM VODKA 375ML",
+    price: "$3.29",
+    style: "Charcoal filtered vodka with natural flavor",
+    ingredients: "Vodka with natural flavor",
+    origin: "Owensboro, Kentucky, USA",
+    abv: "40% ABV (80 Proof)",
+    volume: "375 ml",
+    description: "Barton Charcoal Filtered Premium Vodka with natural flavor, bottled by Barton Distilling Company in Owensboro, KY. 375 mL at 40% ALC./VOL. (80 Proof)."
+  },
+  "burnetts-strawberry-vodka": {
+    badge: "STRAWBERRY FLAVORED VODKA",
+    eyebrow: "MADE IN AMERICA",
+    title: "Burnett's Strawberry Vodka - 750 mL",
+    subtitle: "BURNETT'S STRAWBERRY VODKA 750ML",
+    price: "$7.41",
+    style: "Strawberry flavored vodka",
+    ingredients: "Vodka infused with natural flavors",
+    origin: "United States",
+    abv: "30% ABV (60 Proof)",
+    volume: "750 ml",
+    description: "Burnett's Strawberry Vodka infused with natural flavors, made in America and bottled at 30% ALC/VOL (60 Proof)."
+  },
+  "burnetts-whipped-cream-vodka": {
+    badge: "WHIPPED CREAM VODKA",
+    eyebrow: "MADE IN AMERICA",
+    title: "Burnett's Whipped Cream Vodka - 750 mL",
+    subtitle: "BURNETT'S WHIPPED CREAM VODKA 750ML",
+    price: "$7.99",
+    style: "Whipped cream flavored vodka",
+    ingredients: "Vodka infused with natural flavors",
+    origin: "United States",
+    abv: "30% ABV (60 Proof)",
+    volume: "750 ml",
+    description: "Sir Robert Burnett's Whipped Cream Vodka infused with natural flavors, made in America and bottled at 30% ALC/VOL (60 Proof)."
   }
 ,
   "1800-tequila-blanco": {
@@ -8411,6 +11236,97 @@ const PRODUCT_QUICKVIEW_DETAILS = {
     abv: "40% ABV (80 Proof)",
     volume: "750 ml",
     description: "Born in the highlands of Los Altos de Jalisco from 100% Blue Agave. Aged up to one year in new American virgin oak barrels, developing a pale golden hue with aromas of vanilla, wood, and tropical fruit backed by smooth agave richness."
+  },
+  "camarena-silver-tequila-200ml": {
+    badge: "100% PURO AGAVE AZUL SILVER",
+    eyebrow: "JALISCO, MEXICO • NOM 1596",
+    title: "Familia Camarena Silver Tequila - 200 mL",
+    subtitle: "CAMARENA SILVER 200ML",
+    price: "$7.99",
+    style: "Silver tequila (100% agave)",
+    ingredients: "100% Puro Agave Azul",
+    origin: "Jalisco, Mexico",
+    abv: "40% ABV (80 Proof)",
+    volume: "200 ml",
+    description: "Familia Camarena Silver Tequila crafted in Jalisco, Mexico from 100% Puro Agave Azul (NOM 1596). 200 mL bottled at 40% ALC. BY VOL."
+  },
+  "calirosa-anejo-tequila": {
+    badge: "100% DE AGAVE AÑEJO",
+    eyebrow: "HECHO EN MÉXICO",
+    title: "Calirosa Añejo Tequila - 750 mL",
+    subtitle: "CALIROSA ANEJO TEQUILA 750ML",
+    price: "$59.99",
+    style: "Añejo tequila (100% agave)",
+    ingredients: "100% de Agave",
+    origin: "Mexico",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Calirosa Añejo Tequila crafted in Mexico from 100% de Agave and bottled at 40% Alc/Vol (80 Proof)."
+  },
+  "camarena-reposado-tequila-375ml": {
+    badge: "100% PURO AGAVE AZUL REPOSADO",
+    eyebrow: "JALISCO, MEXICO • NOM 1596",
+    title: "Familia Camarena Reposado Tequila - 375 mL",
+    subtitle: "CAMARENA REPOSADO 375ML",
+    price: "$13.99",
+    style: "Reposado tequila (100% agave)",
+    ingredients: "100% Puro Agave Azul",
+    origin: "Jalisco, Mexico",
+    abv: "40% ABV (80 Proof)",
+    volume: "375 ml",
+    description: "Familia Camarena Reposado Tequila crafted in Jalisco, Mexico from 100% Puro Agave Azul (NOM 1596). 375 mL bottled at 40% ALC. BY VOL."
+  },
+  "camarena-silver-tequila-375ml": {
+    badge: "100% PURO AGAVE AZUL SILVER",
+    eyebrow: "JALISCO, MEXICO • NOM 1596",
+    title: "Familia Camarena Silver Tequila - 375 mL",
+    subtitle: "CAMARENA SILVER 375ML",
+    price: "$12.99",
+    style: "Silver tequila (100% agave)",
+    ingredients: "100% Puro Agave Azul",
+    origin: "Jalisco, Mexico",
+    abv: "40% ABV (80 Proof)",
+    volume: "375 ml",
+    description: "Familia Camarena Silver Tequila crafted in Jalisco, Mexico from 100% Puro Agave Azul (NOM 1596). 375 mL bottled at 40% ALC. BY VOL."
+  },
+  "cabo-wabo-reposado-tequila-750ml": {
+    badge: "OAK BARREL AGED REPOSADO",
+    eyebrow: "100% PURO AGAVE AZUL",
+    title: "Cabo Wabo Tequila Reposado - 750 mL",
+    subtitle: "CABO WABO REPOSADO 750ML",
+    price: "$33.99",
+    style: "Reposado tequila (100% agave)",
+    ingredients: "100% Puro Agave Azul",
+    origin: "Mexico",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Cabo Wabo Oak Barrel Aged Tequila Reposado crafted in Mexico from 100% Puro Agave Azul. 750 mL bottled at 40% ALC./VOL. (80 Proof)."
+  },
+  "cabo-wabo-blanco-tequila-750ml": {
+    badge: "HAND-HARVESTED BLANCO",
+    eyebrow: "100% PURO AGAVE AZUL",
+    title: "Cabo Wabo Tequila Blanco - 750 mL",
+    subtitle: "CABO WABO BLANCO 750ML",
+    price: "$34.99",
+    style: "Blanco tequila (100% agave)",
+    ingredients: "100% Puro Agave Azul",
+    origin: "Mexico",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Cabo Wabo Hand-Harvested Tequila Blanco crafted in Mexico from 100% Puro Agave Azul. 750 mL bottled at 40% ALC./VOL. (80 Proof)."
+  },
+  "camarena-reposado-tequila-200ml": {
+    badge: "100% PURO AGAVE AZUL REPOSADO",
+    eyebrow: "JALISCO, MEXICO • NOM 1596",
+    title: "Familia Camarena Reposado Tequila - 200 mL",
+    subtitle: "CAMARENA REPOSADO 200ML",
+    price: "$7.99",
+    style: "Reposado tequila (100% agave)",
+    ingredients: "100% Puro Agave Azul",
+    origin: "Jalisco, Mexico",
+    abv: "40% ABV (80 Proof)",
+    volume: "200 ml",
+    description: "Familia Camarena Reposado Tequila crafted in Jalisco, Mexico from 100% Puro Agave Azul (NOM 1596). 200 mL bottled at 40% ALC. BY VOL."
   }
 ,
   "basil-hayden-bourbon": {
@@ -8740,6 +11656,162 @@ const PRODUCT_QUICKVIEW_DETAILS = {
     volume: "750 ml",
     description: "Botanicals are vapor-infused from a 1761 recipe. The U.S. expression can differ in strength from other markets."
   },
+  "barton-london-extra-dry-gin-375ml": {
+    badge: "LONDON EXTRA DRY GIN",
+    eyebrow: "100% GRAIN NEUTRAL SPIRITS",
+    title: "Barton London Extra Dry Gin - 375 mL",
+    subtitle: "BARTON LONDON EXTRA DRY GIN 375ML",
+    price: "$3.99",
+    style: "London extra dry gin",
+    ingredients: "100% grain neutral spirits and botanicals",
+    origin: "Louisville, Kentucky, USA",
+    abv: "40% ABV (80 Proof)",
+    volume: "375 ml",
+    description: "Barton London Extra Dry Gin distilled from 100% grain neutral spirits and bottled by Barton Distilling Company in Louisville, KY. 375 mL at 40% Alcohol (80 Proof)."
+  },
+  "brokers-london-dry-gin-750ml": {
+    badge: "GENUINE LONDON DRY GIN",
+    eyebrow: "DISTILLED IN ENGLAND",
+    title: "Broker's London Dry Gin - 750 mL",
+    subtitle: "BROKER'S LONDON DRY GIN 750ML",
+    price: "$26.99",
+    style: "London dry gin",
+    ingredients: "100% grain spirit and premium botanicals",
+    origin: "England",
+    abv: "47% ABV (94 Proof)",
+    volume: "750 ml",
+    description: "Broker's Genuine London Dry Gin distilled in England from 100% grain spirit with premium botanicals. 750 mL at 47% ALC./VOL. (94 Proof)."
+  },
+  "burnetts-london-dry-gin": {
+    badge: "ORIGINAL FORMULA LONDON DRY GIN",
+    eyebrow: "ESTD. 1770",
+    title: "Sir Robert Burnett's London Dry Gin - 1.75 L",
+    subtitle: "BURNETT'S LONDON DRY GIN 1.75L",
+    price: "$17.99",
+    style: "London dry gin",
+    ingredients: "Grain neutral spirits and botanicals",
+    origin: "See bottle in store",
+    abv: "40% ABV (80 Proof)",
+    volume: "1.75 L",
+    description: "Sir Robert Burnett's London Distilled Dry Gin crafted according to the Estd. 1770 original formula at 40% ALC/VOL (80 Proof)."
+  },
+  "beefeater-london-dry-gin-750ml": {
+    badge: "LONDON DRY GIN",
+    eyebrow: "DISTILLED IN THE HEART OF LONDON",
+    title: "Beefeater London Dry Gin - 750 mL",
+    subtitle: "BEEFEATER LONDON DRY GIN 750ML",
+    price: "$24.99",
+    style: "London dry gin",
+    ingredients: "Grain spirit, juniper, and botanicals",
+    origin: "London, England",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Beefeater London Dry Gin distilled in the heart of London since 1820. 750 mL at 46% Alc by Vol."
+  },
+  "beefeater-london-dry-gin-175l": {
+    badge: "LONDON DRY GIN",
+    eyebrow: "DISTILLED IN THE HEART OF THE CITY",
+    title: "Beefeater London Dry Gin - 1.75 L",
+    subtitle: "BEEFEATER LONDON DRY GIN 1.75L",
+    price: "$36.99",
+    style: "London dry gin",
+    ingredients: "Grain spirit, juniper, and botanicals",
+    origin: "London, England",
+    abv: "47% ABV (94 Proof)",
+    volume: "1.75 L",
+    description: "Beefeater London Dry Gin distilled from grain by James Burrough Ltd in London, England. 1.75 Litres at 47% alc./vol."
+  },
+  "cadenheads-old-raj-dry-gin-700ml": {
+    badge: "SCOTTISH DRY GIN",
+    eyebrow: "DISTILLED IN GREAT BRITAIN",
+    title: "Cadenhead's Old Raj Dry Gin - 700 mL",
+    subtitle: "CADENHEAD'S OLD RAJ GIN 700ML",
+    price: "$49.99",
+    style: "Scottish dry gin",
+    ingredients: "Neutral grain spirit and botanicals",
+    origin: "Campbeltown, Argyll, Scotland",
+    abv: "55% ABV (110 Proof)",
+    volume: "700 ml",
+    description: "Cadenhead's Old Raj Dry Gin distilled in Great Britain and bottled by Wm. Cadenhead in Campbeltown, Argyll. 70 cl (700 mL) at 55% vol."
+  },
+  "bluecoat-american-dry-gin": {
+    badge: "ORIGINAL AMERICAN DRY GIN",
+    eyebrow: "DISTILLED IN COPPER STILL",
+    title: "Bluecoat American Dry Gin - 750 mL",
+    subtitle: "BLUECOAT AMERICAN DRY GIN 750ML",
+    price: "$28.99",
+    style: "American dry gin",
+    ingredients: "Grain spirit and botanicals",
+    origin: "United States",
+    abv: "47% ABV (94 Proof)",
+    volume: "750 ml",
+    description: "Bluecoat The Original American Dry Gin distilled in a hand-hammered copper still. Artisan spirit made in America."
+  },
+  "booths-london-dry-gin-175l": {
+    badge: "DISTILLED LONDON DRY GIN",
+    eyebrow: "PRODUCT OF USA • EST. 1740",
+    title: "Booth's Distilled London Dry Gin - 1.75 L",
+    subtitle: "BOOTH'S LONDON DRY GIN 1.75L",
+    price: "$24.99",
+    style: "London dry gin",
+    ingredients: "100% neutral grain spirits and botanicals",
+    origin: "United States",
+    abv: "45% ABV (90 Proof)",
+    volume: "1.75 L",
+    description: "Booth's Distilled London Dry Gin crafted from 100% neutral grain spirits. Product of USA, 1.75 Liters at 90 Proof (ALC. 45% BY VOL.)."
+  },
+  "builders-botanical-gin-750ml": {
+    badge: "BOTANICAL GIN",
+    eyebrow: "DISTILLED FROM MIDWESTERN GRAIN",
+    title: "Builders Botanical Gin - 750 mL",
+    subtitle: "BUILDERS BOTANICAL GIN 750ML",
+    price: "$27.99",
+    style: "Botanical gin",
+    ingredients: "Midwestern grain spirit, orange peel, rose petals, and meadowsweet",
+    origin: "United States",
+    abv: "46% ABV (92 Proof)",
+    volume: "750 ml",
+    description: "Builders Botanical Gin distilled from Midwestern grain with orange peel, rose petals, and meadowsweet. 750 mL at 45% ALC. BY VOL. (90 Proof)."
+  },
+  "bombay-sapphire-london-dry-gin-175l": {
+    badge: "VAPOUR INFUSED LONDON DRY GIN",
+    eyebrow: "FROM A 1761 RECIPE",
+    title: "Bombay Sapphire London Dry Gin - 1.75 L",
+    subtitle: "BOMBAY SAPPHIRE GIN 1.75L",
+    price: "$45.99",
+    style: "London dry gin",
+    ingredients: "Grain spirit and hand-selected exotic botanicals",
+    origin: "England",
+    abv: "47% ABV (94 Proof)",
+    volume: "1.75 L",
+    description: "Bombay Sapphire Distilled London Dry Gin vapour infused with hand-selected exotic botanicals from a 1761 recipe. Product of England, 1.75 L at 47% Alc./Vol. (94 Proof)."
+  },
+  "boodles-british-london-dry-gin-750ml": {
+    badge: "BRITISH LONDON DRY GIN",
+    eyebrow: "COCK RUSSELL & COMPANY • EST. 1845",
+    title: "Boodles British London Dry Gin - 750 mL",
+    subtitle: "BOODLES BRITISH GIN 750ML",
+    price: "$22.99",
+    style: "British London dry gin",
+    ingredients: "Grain spirit and traditional botanicals",
+    origin: "Great Britain",
+    abv: "45.2% ABV (90.4 Proof)",
+    volume: "750 ml",
+    description: "Boodles British Gin London Dry by Cock Russell and Company, Est. 1845. Imported 750 mL bottled at 45.2% ALC. BY VOL."
+  },
+  "brooklyn-small-batch-gin-750ml": {
+    badge: "ARTISAN SMALL BATCH GIN",
+    eyebrow: "HANDCRAFTED SMALL BATCH",
+    title: "Brooklyn Handcrafted Small Batch Gin - 750 mL",
+    subtitle: "BROOKLYN GIN 750ML",
+    price: "$39.99",
+    style: "Artisan small batch gin",
+    ingredients: "Hand-cracked juniper berries and freshly cut citrus peels",
+    origin: "United States",
+    abv: "40% ABV (80 Proof)",
+    volume: "750 ml",
+    description: "Brooklyn Handcrafted Small Batch Artisan Distilled Gin made with hand-cracked juniper berries and freshly cut citrus peels. 750 mL at 40% ALC. BY VOL."
+  },
   "artigiano-bellini-mango-750ml": {
     badge: "READY-TO-DRINK WINE-BASED BELLINI",
     eyebrow: "READY-TO-DRINK COCKTAIL",
@@ -8843,6 +11915,266 @@ const PRODUCT_QUICKVIEW_DETAILS = {
     abv: "12.5% ABV (25 Proof)",
     volume: "750 ml",
     description: "Bartenders Trading Co. Hot Sex chocolate and ginger cocktail, listed at 25 proof by NC ABC. 750 mL."
+  },
+  "buzzballz-lemon-tea-200ml": {
+    badge: "READY-TO-DRINK COCKTAIL",
+    eyebrow: "BUZZBALLZ COCKTAILS",
+    title: "BuzzBallz Cocktails Lemon Tea - 200 mL",
+    subtitle: "BUZZBALLZ LEMON TEA 200ML",
+    price: "$3.79",
+    style: "Ready-to-drink vodka cocktail",
+    ingredients: "Premium vodka, natural tea flavors, lemon juice, caramel color",
+    origin: "United States",
+    abv: "15% ABV (30 Proof)",
+    volume: "200 ml",
+    description: "BuzzBallz Cocktails Lemon Tea made with premium vodka, natural tea flavors, lemon juice, and caramel color. 200 mL at ALC 15% BY VOL."
+  },
+  "big-sipz-classic-lime-margarita-200ml": {
+    badge: "READY-TO-DRINK WINE COCKTAIL",
+    eyebrow: "BIG SIPZ • 16% ALC/VOL",
+    title: "Big Sipz Classic Lime Margarita - 200 mL",
+    subtitle: "BIG SIPZ CLASSIC LIME MARGARITA 200ML",
+    price: "$3.49",
+    style: "Ready-to-drink wine cocktail",
+    ingredients: "Wine cocktail with classic lime margarita flavor",
+    origin: "United States",
+    abv: "16% ABV (32 Proof)",
+    volume: "200 ml",
+    description: "Big Sipz Classic Lime Margarita wine cocktail in a 200 mL ready-to-drink container at 16% ALC/VOL."
+  },
+  "big-sipz-chocolate-martini-200ml": {
+    badge: "READY-TO-DRINK WINE COCKTAIL",
+    eyebrow: "BIG SIPZ • 16% ALC/VOL",
+    title: "Big Sipz Chocolate Martini - 200 mL",
+    subtitle: "BIG SIPZ CHOCOLATE MARTINI 200ML",
+    price: "$3.49",
+    style: "Ready-to-drink wine cocktail",
+    ingredients: "Wine cocktail with chocolate martini flavor",
+    origin: "United States",
+    abv: "16% ABV (32 Proof)",
+    volume: "200 ml",
+    description: "Big Sipz Chocolate Martini wine cocktail in a 200 mL ready-to-drink container at 16% ALC/VOL. Shake well."
+  },
+  "bartenders-strong-iced-tea": {
+    badge: "READY-TO-DRINK COCKTAIL",
+    eyebrow: "BARTENDERS TRADING CO.",
+    title: "Bartenders Trading Co. Strong Iced Tea - 750 mL",
+    subtitle: "BARTENDERS STRONG ICED TEA 750ML",
+    price: "$13.99",
+    style: "Ready-to-drink spirit cocktail",
+    ingredients: "Vodka, rum, gin, tequila, natural flavors, and caramel flavors",
+    origin: "United States",
+    abv: "25% ABV (50 Proof)",
+    volume: "750 ml",
+    description: "Bartenders Trading Co. Strong Iced Tea ready-to-drink cocktail made with vodka, rum, gin, tequila, natural flavors, and caramel flavors."
+  },
+  "buzzballz-lime-rita-200ml": {
+    badge: "READY-TO-DRINK COCKTAIL",
+    eyebrow: "BUZZBALLZ COCKTAILS",
+    title: "BuzzBallz Cocktails Lime 'Rita - 200 mL",
+    subtitle: "BUZZBALLZ LIME 'RITA 200ML",
+    price: "$3.79",
+    style: "Ready-to-drink vodka & tequila cocktail",
+    ingredients: "Vodka, triple sec, tequila, natural flavors, FD&C Yellow #5",
+    origin: "United States",
+    abv: "15% ABV (30 Proof)",
+    volume: "200 ml",
+    description: "BuzzBallz Cocktails Lime 'Rita made with vodka, triple sec, and tequila with natural flavors. 200 mL at ALC 15% BY VOL."
+  },
+  "buzzballz-strawberry-rita-200ml": {
+    badge: "READY-TO-DRINK COCKTAIL",
+    eyebrow: "BUZZBALLZ COCKTAILS",
+    title: "BuzzBallz Cocktails Strawberry 'Rita - 200 mL",
+    subtitle: "BUZZBALLZ STRAWBERRY 'RITA 200ML",
+    price: "$3.79",
+    style: "Ready-to-drink vodka & tequila cocktail",
+    ingredients: "Vodka, tequila, natural flavors, certified colors",
+    origin: "United States",
+    abv: "15% ABV (30 Proof)",
+    volume: "200 ml",
+    description: "BuzzBallz Cocktails Strawberry 'Rita made with vodka and tequila with natural flavors and certified colors. 200 mL at ALC 15% BY VOL."
+  },
+  "buzzballz-chili-mango-200ml": {
+    badge: "READY-TO-DRINK COCKTAIL",
+    eyebrow: "BUZZBALLZ COCKTAILS",
+    title: "BuzzBallz Cocktails Chili Mango - 200 mL",
+    subtitle: "BUZZBALLZ CHILI MANGO 200ML",
+    price: "$3.79",
+    style: "Ready-to-drink vodka & tequila cocktail",
+    ingredients: "Vodka, tequila, natural flavors, certified color",
+    origin: "United States",
+    abv: "15% ABV (30 Proof)",
+    volume: "200 ml",
+    description: "BuzzBallz Cocktails Chili Mango made with vodka and tequila with natural flavors and certified color. 200 mL at ALC 15% BY VOL."
+  },
+  "buzzballz-cookie-nookie-200ml": {
+    badge: "READY-TO-DRINK CREAM COCKTAIL",
+    eyebrow: "BUZZBALLZ COCKTAILS",
+    title: "BuzzBallz Cocktails Cookie Nookie - 200 mL",
+    subtitle: "BUZZBALLZ COOKIE NOOKIE 200ML",
+    price: "$3.79",
+    style: "Ready-to-drink cream cocktail",
+    ingredients: "Premium vodka, orange wine, cream, natural cookie flavors, certified color",
+    origin: "United States",
+    abv: "15% ABV (30 Proof)",
+    volume: "200 ml",
+    description: "BuzzBallz Cocktails Cookie Nookie made with premium vodka and orange wine with cream, natural cookie flavors, and certified color. 200 mL at ALC 15% BY VOL."
+  },
+  "buzzballz-berry-cherry-limeade-200ml": {
+    badge: "READY-TO-DRINK COCKTAIL",
+    eyebrow: "BUZZBALLZ COCKTAILS",
+    title: "BuzzBallz Cocktails Berry Cherry Limeade - 200 mL",
+    subtitle: "BUZZBALLZ BERRY CHERRY LIMEADE 200ML",
+    price: "$3.79",
+    style: "Ready-to-drink vodka cocktail",
+    ingredients: "Premium vodka, tropical fruit juice, natural and artificial flavors, certified color",
+    origin: "United States",
+    abv: "15% ABV (30 Proof)",
+    volume: "200 ml",
+    description: "BuzzBallz Cocktails Berry Cherry Limeade made with premium vodka, tropical fruit juice, natural and artificial flavors, and certified color. 200 mL at ALC 15% BY VOL."
+  },
+  "buzzballz-choc-tease-200ml": {
+    badge: "READY-TO-DRINK CREAM COCKTAIL",
+    eyebrow: "BUZZBALLZ COCKTAILS",
+    title: "BuzzBallz Cocktails Choc Tease - 200 mL",
+    subtitle: "BUZZBALLZ CHOC TEASE 200ML",
+    price: "$3.79",
+    style: "Ready-to-drink cream cocktail",
+    ingredients: "Premium vodka, orange wine, cream, natural flavors",
+    origin: "United States",
+    abv: "15% ABV (30 Proof)",
+    volume: "200 ml",
+    description: "BuzzBallz Cocktails Choc Tease made with premium vodka, orange wine, and cream with natural flavors. 200 mL at ALC 15% BY VOL."
+  },
+  "big-sipz-purple-punch-200ml": {
+    badge: "READY-TO-DRINK WINE COCKTAIL",
+    eyebrow: "BIG SIPZ • 16% ALC/VOL",
+    title: "Big Sipz Purple Punch - 200 mL",
+    subtitle: "BIG SIPZ PURPLE PUNCH 200ML",
+    price: "$3.49",
+    style: "Ready-to-drink wine cocktail",
+    ingredients: "Wine cocktail with purple punch flavor",
+    origin: "United States",
+    abv: "16% ABV (32 Proof)",
+    volume: "200 ml",
+    description: "Big Sipz Purple Punch wine cocktail in a 200 mL ready-to-drink container at 16% ALC/VOL."
+  },
+  "big-sipz-strawberry-margarita-200ml": {
+    badge: "READY-TO-DRINK WINE COCKTAIL",
+    eyebrow: "BIG SIPZ • 16% ALC/VOL",
+    title: "Big Sipz Strawberry Margarita - 200 mL",
+    subtitle: "BIG SIPZ STRAWBERRY MARGARITA 200ML",
+    price: "$3.49",
+    style: "Ready-to-drink wine cocktail",
+    ingredients: "Wine cocktail with strawberry margarita flavor",
+    origin: "United States",
+    abv: "16% ABV (32 Proof)",
+    volume: "200 ml",
+    description: "Big Sipz Strawberry Margarita wine cocktail in a 200 mL ready-to-drink container at 16% ALC/VOL."
+  },
+  "berentzen-apple-liqueur-750ml": {
+    badge: "IMPORTED APPLE LIQUEUR",
+    eyebrow: "HOUSE OF BERENTZEN • SINCE 1758",
+    title: "Berentzen Apple Liqueur - 750 mL",
+    subtitle: "BERENTZEN APPLE 750ML",
+    price: "$28.99",
+    style: "Imported apple liqueur",
+    ingredients: "Original recipe of the House of Berentzen apple liqueur",
+    origin: "Germany",
+    abv: "20% ABV (40 Proof)",
+    volume: "750 ml",
+    description: "Berentzen Apple imported finest apple liqueur crafted from the original recipe of the House of Berentzen since 1758. Product of Germany, 750 mL at 20% ALC./VOL."
+  },
+  "bitter-truth-apricot-liqueur-750ml": {
+    badge: "CRAFT APRICOT LIQUEUR",
+    eyebrow: "THE BITTER TRUTH • EST. 2006",
+    title: "The Bitter Truth Apricot Liqueur - 750 mL",
+    subtitle: "THE BITTER TRUTH APRICOT 750ML",
+    price: "$34.99",
+    style: "Apricot liqueur",
+    ingredients: "Apricot fruit liqueur",
+    origin: "Germany",
+    abv: "22% ABV (44 Proof)",
+    volume: "750 ml",
+    description: "The Bitter Truth Apricot Liqueur (Est. 2006). Product of Germany, 750 mL bottled at 22% ALC./VOL."
+  },
+  "bitter-truth-elderflower-liqueur-750ml": {
+    badge: "CRAFT ELDERFLOWER LIQUEUR",
+    eyebrow: "THE BITTER TRUTH • EST. 2006",
+    title: "The Bitter Truth Elderflower Liqueur - 750 mL",
+    subtitle: "THE BITTER TRUTH ELDERFLOWER 750ML",
+    price: "$34.99",
+    style: "Elderflower liqueur",
+    ingredients: "Elderflower liqueur",
+    origin: "Germany",
+    abv: "22% ABV (44 Proof)",
+    volume: "750 ml",
+    description: "The Bitter Truth Elderflower Liqueur (Est. 2006). Product of Germany, 750 mL bottled at 22% ALC./VOL."
+  },
+  "campari-bitter-liqueur-375ml": {
+    badge: "ITALIAN BITTER APERITIVO",
+    eyebrow: "DAVIDE CAMPARI MILANO • SINCE 1860",
+    title: "Campari Bitter Liqueur - 375 mL",
+    subtitle: "CAMPARI BITTER 375ML",
+    price: "$19.99",
+    style: "Italian bitter aperitivo liqueur",
+    ingredients: "Italian bitter herbal liqueur",
+    origin: "Italy",
+    abv: "24% ABV (48 Proof)",
+    volume: "375 ml",
+    description: "Campari Milano Bitter Liqueur (Since 1860) by Davide Campari Milano. 375 mL bottled at 24% ALC./VOL."
+  },
+  "campari-bitter-liqueur-750ml": {
+    badge: "ITALIAN BITTER APERITIVO",
+    eyebrow: "DAVIDE CAMPARI MILANO",
+    title: "Campari Bitter Liqueur - 750 mL",
+    subtitle: "CAMPARI BITTER 750ML",
+    price: "$35.99",
+    style: "Italian bitter aperitivo liqueur",
+    ingredients: "Italian bitter herbal liqueur",
+    origin: "Italy",
+    abv: "24% ABV (48 Proof)",
+    volume: "750 ml",
+    description: "Campari Milano Bitter Liqueur by Davide Campari Milano. Product of Italy, 750 mL bottled at 24% ALC./VOL."
+  },
+  "bitter-truth-grapefruit-bitters-200ml": {
+    badge: "COCKTAIL BITTERS",
+    eyebrow: "THE BITTER TRUTH • EST. 2006",
+    title: "The Bitter Truth Grapefruit Bitters - 200 mL",
+    subtitle: "THE BITTER TRUTH GRAPEFRUIT BITTERS 200ML",
+    price: "$21.99",
+    style: "All-natural grapefruit cocktail bitters",
+    ingredients: "All-natural grapefruit cocktail flavoring bitters",
+    origin: "Germany",
+    abv: "44% ABV (88 Proof)",
+    volume: "200 ml",
+    description: "The Bitter Truth Grapefruit Bitters (Est. 2006), ideal as an all-natural cocktail flavoring. Product of Germany, 200 mL at ALC. 44% VOL. (88 Proof)."
+  },
+  "bitter-truth-orange-bitters-200ml": {
+    badge: "COCKTAIL BITTERS",
+    eyebrow: "THE BITTER TRUTH • EST. 2006",
+    title: "The Bitter Truth Orange Bitters - 200 mL",
+    subtitle: "THE BITTER TRUTH ORANGE BITTERS 200ML",
+    price: "$21.99",
+    style: "All-natural orange cocktail bitters",
+    ingredients: "All-natural orange cocktail flavoring bitters",
+    origin: "Germany",
+    abv: "39% ABV (78 Proof)",
+    volume: "200 ml",
+    description: "The Bitter Truth Orange Bitters (Est. 2006), all-natural cocktail flavoring. Product of Germany, 200 mL at ALC. 39% VOL. (78 Proof)."
+  },
+  "bitter-truth-aromatic-bitters-200ml": {
+    badge: "COCKTAIL BITTERS",
+    eyebrow: "THE BITTER TRUTH • EST. 2006",
+    title: "The Bitter Truth Old Time Aromatic Bitters - 200 mL",
+    subtitle: "THE BITTER TRUTH AROMATIC BITTERS 200ML",
+    price: "$21.99",
+    style: "Old Time aromatic cocktail bitters",
+    ingredients: "Aromatic cocktail flavoring bitters",
+    origin: "Germany",
+    abv: "39% ABV (78 Proof)",
+    volume: "200 ml",
+    description: "The Bitter Truth Old Time Aromatic Bitters (Est. 2006), the liquid spice cocktail flavoring. Product of Germany, 200 mL at ALC. 39% VOL. (78 Proof)."
   }
 };
 
@@ -8859,6 +12191,7 @@ function getAllStoreProductsList() {
     ...(typeof GIN_PRODUCTS !== "undefined" ? GIN_PRODUCTS : []),
     ...(typeof TEQUILA_PRODUCTS !== "undefined" ? TEQUILA_PRODUCTS : []),
     ...(typeof READY_TO_ENJOY_PRODUCTS !== "undefined" ? READY_TO_ENJOY_PRODUCTS : []),
+    ...(typeof BEYOND_THE_CLASSICS_PRODUCTS !== "undefined" ? BEYOND_THE_CLASSICS_PRODUCTS : []),
     ...(typeof CIGAR_PRODUCTS !== "undefined" ? CIGAR_PRODUCTS : [])
   ];
 }
