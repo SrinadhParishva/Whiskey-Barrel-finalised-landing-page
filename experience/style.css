@@ -105,15 +105,10 @@ button {
   min-width: 660px;
   max-width: 1300px;
   height: 100%;
-  background-image: url('assets/hero_storefront_night.webp');
-  background-image: url('assets/hero_storefront_night.webp');
-  background-image: -webkit-image-set(
-    url('assets/hero_storefront_night.webp') 1x,
-    url('assets/hero_storefront_night.webp') 1x
-  );
+  background-image: url('assets/opt/hero_storefront_night-1600.webp');
   background-image: image-set(
-    url('assets/hero_storefront_night.webp') type('image/webp'),
-    url('assets/hero_storefront_night.webp') type('image/webp')
+    url('assets/opt/hero_storefront_night-1600.avif') type('image/avif'),
+    url('assets/opt/hero_storefront_night-1600.webp') type('image/webp')
   );
   background-size: cover;
   background-position: center 28%;
@@ -135,6 +130,15 @@ button {
   );
 }
 
+@media (max-width: 768px) {
+  .hero-bg-image {
+    background-image: url('assets/opt/hero_storefront_night-768.webp');
+    background-image: image-set(
+      url('assets/opt/hero_storefront_night-768.avif') type('image/avif'),
+      url('assets/opt/hero_storefront_night-768.webp') type('image/webp')
+    );
+  }
+}
 /* Soft background gradient overlay & ambient warm glow */
 .hero-bg-overlay {
   position: absolute;

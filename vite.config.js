@@ -26,7 +26,9 @@ export default defineConfig({
         // Copy root scripts and metadata to dist
         const rootFilesToCopy = [
           'script.js',
+          'script.min.js',
           'connect.js',
+          'connect.min.js',
           'connect.css',
           'robots.txt',
           'sitemap.xml',
@@ -46,19 +48,11 @@ export default defineConfig({
           }
         }
 
-        // Ensure assets folder in dist contains all original assets
+        // Ensure assets folder in dist contains all original assets and responsive opt/ variants
         const assetsSrc = resolve(__dirname, 'assets');
         const assetsDest = resolve(dist, 'assets');
         if (fs.existsSync(assetsSrc)) {
-          if (!fs.existsSync(assetsDest)) fs.mkdirSync(assetsDest, { recursive: true });
-          const items = fs.readdirSync(assetsSrc);
-          for (const item of items) {
-            const srcPath = path.join(assetsSrc, item);
-            const destPath = path.join(assetsDest, item);
-            if (!fs.existsSync(destPath) && fs.statSync(srcPath).isFile()) {
-              fs.copyFileSync(srcPath, destPath);
-            }
-          }
+          fs.cpSync(assetsSrc, assetsDest, { recursive: true, force: false });
         }
 
         // Copy experience folder to dist/experience
