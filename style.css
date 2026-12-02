@@ -3572,6 +3572,15 @@ div:has(> .wine-card-pill) {
   z-index: 2 !important;
 }
 
+#category-cards-grid .category-card:nth-child(1) { --card-index: 0; }
+#category-cards-grid .category-card:nth-child(2) { --card-index: 1; }
+#category-cards-grid .category-card:nth-child(3) { --card-index: 2; }
+#category-cards-grid .category-card:nth-child(4) { --card-index: 3; }
+#category-cards-grid .category-card:nth-child(5) { --card-index: 4; }
+#category-cards-grid .category-card:nth-child(6) { --card-index: 5; }
+#category-cards-grid .category-card:nth-child(7) { --card-index: 6; }
+#category-cards-grid .category-card:nth-child(8) { --card-index: 7; }
+
 .category-card.card-in-view .category-card-img-wrapper::after {
   animation: midCardShimmer 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   animation-delay: calc(var(--card-index, 0) * 110ms + 160ms);
