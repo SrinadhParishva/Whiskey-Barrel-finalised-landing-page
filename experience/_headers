@@ -2,18 +2,22 @@
 # BROWSER CACHING & SECURITY HEADERS (Netlify / Cloudflare Pages)
 # ==============================================================================
 
+# Unhashed stylesheets and scripts: 30-day cache with revalidation
+# (Listed before /assets/* so immutable assets override)
+/*.css
+  Cache-Control: public, max-age=2592000, must-revalidate
+
+/*.js
+  Cache-Control: public, max-age=2592000, must-revalidate
+
 # Long cache lifetime (1 year immutable) for static assets in /assets/ folder
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
 
-# Long cache lifetime (1 year immutable) for static stylesheets and scripts
-/*.css
-  Cache-Control: public, max-age=31536000, immutable
-
-/*.js
-  Cache-Control: public, max-age=31536000, immutable
-
 # Long cache lifetime (1 year immutable) for static image files
+/*.avif
+  Cache-Control: public, max-age=31536000, immutable
+
 /*.webp
   Cache-Control: public, max-age=31536000, immutable
 
