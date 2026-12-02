@@ -6789,6 +6789,212 @@ async function handleIndexPage() {
 }
 
 // Dedicated Category Page Logic
+
+/* ======================================================== */
+/* SUPPLEMENTARY CATEGORY & BOTTLE ENRICHMENT ENGINE        */
+/* ======================================================== */
+
+function buildProductEnrichment(p, detail = {}) {
+  const clean = (v) => String(v || "").replace(/[\u{1F300}-\u{1F9FF}]|[\u{1F600}-\u{1F64F}]|[\u{1F680}-\u{1F6FF}]|[\u{2600}-\u{26FF}]|[\u{2700}-\u{27BF}]|[\u{1F1E6}-\u{1F1FF}]|🏴󠁧󠁢󠁳󠁣󠁴󠁿/gu, "").trim();
+  const cat = String(p.category || "WHISKEY").toUpperCase();
+  const title = String(detail.title || p.title || "");
+  const style = clean(detail.style || p.type || cat);
+  const comp = clean(detail.ingredients || p.composition || "");
+  const origin = clean(detail.origin || p.country || "Imported & Curated Reserve");
+  const rawDesc = String(detail.description || p.description || "");
+  const textBlob = `${title} ${style} ${comp} ${rawDesc}`.toLowerCase();
+
+  // ABV inference from detail or description/title without mutating source
+  let abv = detail.abv || "";
+  if (!abv) {
+    const pctMatch = textBlob.match(/(\d{1,2}(?:\.\d+)?)\s*%\s*(?:abv|alc)?/i);
+    const proofMatch = textBlob.match(/(\d{2,3}(?:\.\d+)?)\s*proof/i);
+    if (pctMatch) abv = `${pctMatch[1]}% ABV`;
+    else if (proofMatch) abv = `${(parseFloat(proofMatch[1]) / 2).toFixed(1).replace(/\.0$/, "")}% ABV (${proofMatch[1]} Proof)`;
+    else if (cat === "BEER") abv = "4.2%–8.5% ABV (Style Typical)";
+    else if (cat === "WINE") abv = "11%–14.8% ABV (Vintage Typical)";
+    else if (cat === "READY_TO_ENJOY") abv = "5%–15% ABV";
+    else abv = "40%+ ABV (See Bottle Label)";
+  }
+
+  // Volume inference
+  let volume = detail.volume || "";
+  if (!volume) {
+    const volMatch = textBlob.match(/(\d+(?:\.\d+)?\s*(?:ml|l|oz)|\d+\s*-?\s*pack)/i);
+    volume = volMatch ? volMatch[1].toUpperCase().replace("ML", "mL") : "750 mL Standard";
+  }
+
+  // Cask / Distillation craft cue
+  let cask = "Traditional Small-Batch Craft";
+  if (/sherry|oloroso|pedro xim|px cask/.test(textBlob)) cask = "Oloroso & PX Sherry Oak Cask Maturation";
+  else if (/port cask|port finish|port barrel|ruby port/.test(textBlob)) cask = "Bourbon & Seasoned Ruby Port Pipe Finish";
+  else if (/whiskey barrel|whiskey cask|bourbon barrel/.test(textBlob)) cask = "60-Day Charred Whiskey Barrel Rested";
+  else if (/single barrel|single cask/.test(textBlob)) cask = "Hand-Selected Single Charred White Oak Barrel";
+  else if (/bottled-in-bond|bottled in bond/.test(textBlob)) cask = "Bottled-in-Bond (Aged 4+ Yrs, 100 Proof)";
+  else if (/cask strength|barrel proof|uncut/.test(textBlob)) cask = "Uncut Natural Cask-Strength Oak Extraction";
+  else if (/wheated|high wheat/.test(textBlob)) cask = "Wheated Mashbill in Charred White Oak";
+  else if (/rye/.test(textBlob)) cask = "Rye-Forward Mashbill in Charred New Oak";
+  else if (/scotch|single malt|highland|speyside|islay|bowmore/.test(textBlob)) cask = "Scottish Oak Hogsheads & Sherry Seasoning";
+  else if (/irish|jameson|bushmills/.test(textBlob)) cask = "Triple-Distilled Copper Pot Still, Bourbon & Sherry Casks";
+  else if (/bourbon/.test(textBlob)) cask = "Level #3/#4 Charred New American White Oak";
+  else if (/anejo|añejo/.test(textBlob)) cask = "1+ Year Oak Barrel Aged Blue Agave";
+  else if (/reposado/.test(textBlob)) cask = "2–11 Months Oak Barrel Rested Agave";
+  else if (/blanco|plata|silver/.test(textBlob) && cat === "TEQUILA") cask = "Cooked Blue Weber Agave, Unaged Steel Rest";
+  else if (cat === "GIN") cask = "Copper Pot Still Vapor & Steeped Botanicals";
+  else if (cat === "RUM") cask = "Pot & Column Still Cane / Molasses Reserve";
+  else if (cat === "BEER") cask = "Specialty Malt & Hop Cold Conditioning";
+  else if (cat === "WINE") cask = "Varietal Temperature Fermentation & Oak Rest";
+  else if (cat === "VODKA") cask = "Continuous Column / Pot Distillation & Polishing";
+
+  // Tailored Nose / Palate / Finish + Pairing
+  let nose = "Warm toasted oak, orchard fruit, soft vanilla bean, and spice.";
+  let palate = "Balanced mid-palate depth with clean caramel, malt, or natural botanicals.";
+  let finish = "Smooth, lingering warmth with refined wood and ingredient balance.";
+  let pairing = "Pair with aged cheeses, roasted nuts, seared steak, or enjoy neat at cellar temperature.";
+  let serve = "Serve spirits neat in a Glencairn or Rocks glass over a single crystal ice sphere, or stir into an Old Fashioned or Manhattan.";
+
+  if (/maple|honey|peach|apple|blackberry|peanut|strawberry|cinnamon|cream|chocolate|espresso|cherry/.test(textBlob) && (cat === "WHISKEY" || cat === "RUM" || cat === "VODKA")) {
+    nose = "Aromatic orchard fruit, warm honeycomb or toasted maple sugar, and soft oak vanilla.";
+    palate = "Velvety sweet spice and natural flavor upfront rounded by gentle grain or spirit warmth.";
+    finish = "Smooth, approachable, and gently warming with lingering dessert spice.";
+    pairing = "Pour over vanilla bean gelato, serve alongside smoked bacon appetizers, pecan pie, or mix with ginger ale.";
+    serve = "Serve chilled straight, over crushed ice with club soda or ginger beer, or stirred into spiced autumn cocktails.";
+  } else if (/islay|smoky|peat|bowmore/.test(textBlob)) {
+    nose = "Maritime sea spray, bonfire peat smoke, dark chocolate truffle, and dried Seville orange.";
+    palate = "Rich smoky peat interwoven with salted toffee, espresso roast, and sherry oak.";
+    finish = "Long, lingering coastal smoke fading into warm dark oak spice.";
+    pairing = "Pair alongside sharp aged cheddar, smoked salmon crostini, grilled lamb chops, or 75% dark chocolate.";
+    serve = "Sip neat in a Glencairn glass with two drops of cool spring water to open the maritime fruit layers.";
+  } else if (cat === "WHISKEY") {
+    if (/rye/.test(textBlob)) {
+      nose = "Cracked black pepper, toasted rye bread, spearmint leaf, and bright tangerine peel.";
+      palate = "Lively cinnamon spice, honeyed baking clover, charred oak, and clove depth.";
+      finish = "Crisp, dry spicy crescendo with lingering warm vanilla oak.";
+      pairing = "Excellent alongside pastrami, smoked pork ribs, sharp Gruyère, or dark bitter chocolate.";
+      serve = "Stir into an aromatic Sazerac, Paper Plane, or Manhattan with sweet vermouth and brandied cherry.";
+    } else if (/scotch|single malt|highland|speyside/.test(textBlob)) {
+      nose = "Heather honey, poached pear, toasted almond pastry, and gentle European sherry oak.";
+      palate = "Silky malted cereal sweetness layered with dried fig, golden raisin, and soft nut spice.";
+      finish = "Graceful, medium-long warmth with oak tannins and orchard fruit echo.";
+      pairing = "Serve beside roast poultry, smoked trout, nutty sheep-milk cheese, or butter shortbread.";
+      serve = "Pour neat at 60–65°F in a tulip nosing glass; avoid heavy ice dilution on single malts.";
+    } else {
+      nose = "Caramelized brown sugar, charred white oak, toasted pecan, and bright cherry leather.";
+      palate = "Full corn sweetness folded into vanilla custard, dark toffee, and baking rye spice.";
+      finish = "Round, balanced warmth highlighting seasoned oak char and mild pepper.";
+      pairing = "Pairs effortlessly with smoked BBQ brisket, maple-glazed salmon, aged Gouda, or dark pecans.";
+      serve = "Enjoy neat, over one large crystal rock, or build an Old Fashioned with demerara and orange peel.";
+    }
+  } else if (cat === "TEQUILA") {
+    if (/anejo|añejo/.test(textBlob)) {
+      nose = "Slow-cooked agave caramel, dark chocolate truffle, toasted coconut, and baking spice.";
+      palate = "Velvety roasted vanilla bean, sweet oak tannin, dried apricot, and caramelized nut.";
+      finish = "Warm, cocoa-dusted oak sweetness with clean lingering agave earth.";
+      pairing = "Pair with mole poblano, dark-roast espresso brownies, roasted pork loin, or aged Manchego.";
+      serve = "Sip neat like a reserve whiskey in a Riedel tequila glass or tulip flute at room temperature.";
+    } else if (/reposado/.test(textBlob)) {
+      nose = "Sun-warmed roasted agave nectar accented by mild vanilla oak, lime zest, and white pepper.";
+      palate = "Balanced honeycomb sweetness, light caramelized oak, herb sage, and clean pepper.";
+      finish = "Smooth, medium-warm citrus and soft toasted wood clarity.";
+      pairing = "Matches fish tacos al pastor, guacamole with Cotija cheese, and grilled carne asada.";
+      serve = "Sip neat, pour over ice with sparkling grapefruit soda (Paloma), or shake with fresh lime.";
+    } else {
+      nose = "Bright roasted blue agave piña, cracked white pepper, wet river stone, and Meyer lemon peel.";
+      palate = "Crisp mineral agave sweetness, fresh spearmint, savory brine, and vibrant citrus lift.";
+      finish = "Ultra-clean, cooling vegetal snap without woody heaviness.";
+      pairing = "Bright with shrimp ceviche, street-style street corn, cilantro lime bowls, and fresh queso fresco.";
+      serve = "Shake cold in a Tommy’s Margarita with fresh lime juice and organic agave nectar, or sip chilled.";
+    }
+  } else if (cat === "GIN") {
+    nose = "Wild alpine juniper berry, crushed coriander seed, sweet orange zest, and cool botanicals.";
+    palate = "Crisp dry citrus oil balanced by angelica root earth, floral cucumber or lavender, and cardamom.";
+    finish = "Dry, invigorating botanical snap leaving refreshing lime and pine aromatics.";
+    pairing = "Pair with smoked trout dip, cucumber tea sandwiches, salty green olives, and raw oysters.";
+    serve = "Pour 2 oz over frozen cubes topped with tonic water and expressed grapefruit peel, or stir cold with dry vermouth.";
+  } else if (cat === "RUM") {
+    nose = "Toasted sugarcane molasses, ripe plantain, Madagascar vanilla, and warm allspice.";
+    palate = "Lush brown butter caramel, roasted pineapple, cinnamon oak spice, and cocoa nib.";
+    finish = "Long island warmth fading gracefully into sweet toasted wood.";
+    pairing = "Outstanding alongside jerk chicken wings, coconut flan, glazed pork belly, or dark salted chocolate.";
+    serve = "Enjoy darker aged bottles neat in a tulip glass, or shake gold & silver bottles into Daiquiris and Painkillers.";
+  } else if (cat === "WINE") {
+    if (/chardonnay|sauvignon|pinot grigio|prosecco|moscato|white|blanc|blush|rose/.test(textBlob)) {
+      nose = "Crisp green orchard pear, white blossom, lemon curd, or lush ripe apricot nectar.";
+      palate = "Vibrant natural acidity (or sweet peach effervescence in Moscato & Prosecco) with clean fruit.";
+      finish = "Refreshing citrus zest, wet slate minerality, or delicate fine sparkling bubbles.";
+      pairing = "Serve chilled beside seared scallops, goat cheese flatbreads, roast chicken, or light salads.";
+      serve = "Chill to 45–50°F (Prosecco/Sauvignon colder at 42–45°F) and pour into medium white wine stemware.";
+    } else {
+      nose = "Crushed blackcurrant, black cherry preserve, mocha nib, and sweet toasted oak spice.";
+      palate = "Generous dark red fruit supported by ripe supple tannins and balanced cellar oak.";
+      finish = "Warming spiced cherry and velvet espresso lingering smoothly on the palate.";
+      pairing = "Ideal with grilled ribeye steak, herb-crusted lamb rack, sharp aged Parmigiano, or mushroom ragout.";
+      serve = "Decant 20–30 minutes at 60–64°F in a broad Bordeaux/Burgundy bowl glass to let aromas bloom.";
+    }
+  } else if (cat === "BEER") {
+    nose = "Toasted pale biscuit malt, bright hop citrus peel, or roasted coffee and bittersweet cocoa.";
+    palate = "Balanced carbonation with refreshing grain malt sweetness and crisp hop or roasted balance.";
+    finish = "Clean quenching crispness (lagers & whites) or smooth velvet dry roast (stouts).";
+    pairing = "Pair effortlessly with brick-oven pizza, smashed cheeseburgers, street tacos, or smoked BBQ wings.";
+    serve = "Store cold at 38–42°F and pour with a gentle tilt to build a frothy 1-inch aromatic foam collar.";
+  } else if (cat === "VODKA") {
+    nose = "Pure neutral grain water, subtle white almond peel, clean mineral snow, or bright fresh fruit.";
+    palate = "Silky creamy mouthfeel free of astringency with soft winter-grain warmth.";
+    finish = "Crisp, ultra-clean cooling exhale with lingering silky smoothness.";
+    pairing = "Match ice-cold pours with smoked salmon on rye, salty crisps, stuffed olives, or citrus crudo.";
+    serve = "Store in the refrigerator or freezer before pouring neat, over rocks with lime, or into a chilled Martini or Mule.";
+  } else {
+    nose = "Vibrant fruit aromatics, balanced botanical herbs, and crisp citrus peel clarity.";
+    palate = "Immediate ready-to-serve balance uniting crisp spirit structure, citrus zest, and house richness.";
+    finish = "Smooth, refreshing finish made for effortless home pouring and craft cocktails.";
+    pairing = "Serve chilled beside savory bar plates, cheese boards, grilled tapas, or fresh citrus desserts.";
+    serve = "Chill thoroughly before pouring over fresh cubed ice with an expressed citrus peel or splash of sparkling soda.";
+  }
+
+  const craftDetail = `Style: ${style}. Crafted using ${comp || "carefully selected natural base ingredients"} with ${cask.toLowerCase()}. ${rawDesc ? rawDesc : "Selected by Whiskey Barrel for balanced character and reliable shelf quality."}`;
+  const originDeep = `Origin & Provenance: ${origin}. Every bottle is selected for authentic regional character—highlighting local water, climate aging, and traditional production standards from ${origin}.`;
+  const storeDeep = `Keep this ${volume} ${style.toLowerCase()} stored away from heat and direct light. Stocked for in-store browsing at Whiskey Barrel (12205 Shawnee Mission Pkwy, Shawnee, KS 66216). Call +1 (913) 400-2339 to confirm current floor availability.`;
+
+  return {
+    abv,
+    volume,
+    origin,
+    cask,
+    nose,
+    palate,
+    finish,
+    craftDetail,
+    pairing,
+    originDeep,
+    serve,
+    storeDeep,
+    quickTastingSummary: `${nose} Palate shows ${palate.charAt(0).toLowerCase() + palate.slice(1)}`
+  };
+}
+
+function renderProductEnrichment(p) {
+  const detail = (typeof PRODUCT_QUICKVIEW_DETAILS !== "undefined" && PRODUCT_QUICKVIEW_DETAILS[p.handle]) || {};
+  const info = buildProductEnrichment(p, detail);
+  const setTxt = (id, val) => {
+    const el = document.getElementById(id);
+    if (el && val) el.textContent = val;
+  };
+  setTxt("product-spec-abv", info.abv);
+  setTxt("product-spec-volume", info.volume);
+  setTxt("product-spec-origin", info.origin);
+  setTxt("product-spec-cask", info.cask);
+  setTxt("product-dossier-title", `${p.title} — Tasting Profile, Craft & Serving Guide`);
+  setTxt("product-dossier-intro", `Comprehensive tasting breakdown, distillation/aging craft, and pairing highlights for ${p.title}, curated at Whiskey Barrel in Shawnee, Kansas.`);
+  setTxt("product-note-nose", info.nose);
+  setTxt("product-note-palate", info.palate);
+  setTxt("product-note-finish", info.finish);
+  setTxt("product-craft-detail", info.craftDetail);
+  setTxt("product-pairing-detail", info.pairing);
+  setTxt("product-origin-deep", info.originDeep);
+  setTxt("product-serve-deep", info.serve);
+  setTxt("product-store-deep", info.storeDeep);
+}
+
 async function handleCategoryPage() {
   const productsLoading = document.getElementById("products-loading");
   const productsEmpty = document.getElementById("products-empty");
@@ -7368,6 +7574,8 @@ async function handleProductPage() {
         updateProdWishlistUI();
       });
     }
+
+    renderProductEnrichment(p);
 
     // Trigger reveal animations on details load
     initRevealAnimations();
@@ -12314,6 +12522,16 @@ function showQuickViewModalForProduct(p) {
     imgEl.src = imageUrl;
     imgEl.alt = (p.images?.edges?.[0]?.node?.altText) || (detail.title ? `${detail.title} - ${detail.style || p.category || "Fine Spirits"}` : p.title);
   }
+
+  const modalEnrich = buildProductEnrichment(p, detail);
+  const mAccTasting = document.getElementById("modal-acc-tasting");
+  const mAccCraft = document.getElementById("modal-acc-craft");
+  const mAccPairing = document.getElementById("modal-acc-pairing");
+  const mAccDetails = document.getElementById("modal-tasting-accordion");
+  if (mAccTasting) mAccTasting.textContent = modalEnrich.quickTastingSummary;
+  if (mAccCraft) mAccCraft.textContent = modalEnrich.craftDetail;
+  if (mAccPairing) mAccPairing.textContent = modalEnrich.pairing;
+  if (mAccDetails) mAccDetails.removeAttribute("open");
 
   // Display modal
   modal.classList.remove("hidden");

@@ -126,6 +126,26 @@
             Loading description...
           </p>
 
+          <!-- Supplementary Quick Specs (Additive) -->
+          <div id="product-quick-specs" class="wb-spec-strip">
+            <div class="wb-spec-cell">
+              <span class="wb-spec-label">ABV / Proof</span>
+              <span id="product-spec-abv" class="wb-spec-value">Check In-Store Label</span>
+            </div>
+            <div class="wb-spec-cell">
+              <span class="wb-spec-label">Bottle Format</span>
+              <span id="product-spec-volume" class="wb-spec-value">750 mL</span>
+            </div>
+            <div class="wb-spec-cell">
+              <span class="wb-spec-label">Origin Region</span>
+              <span id="product-spec-origin" class="wb-spec-value">Curated Global Selection</span>
+            </div>
+            <div class="wb-spec-cell">
+              <span class="wb-spec-label">Cask / Distillation Craft</span>
+              <span id="product-spec-cask" class="wb-spec-value">Small-Batch Reserve Craft</span>
+            </div>
+          </div>
+
           <!-- Variants Selector Container -->
           <div id="product-variants-container" class="hidden mt-8">
             <p class="text-[0.65rem] uppercase tracking-[0.3em] text-muted-foreground">Available Sizes</p>
@@ -148,6 +168,76 @@
         </div>
       </div>
     </div>
+
+    <!-- Supplementary Bottle Dossier & Tasting Guide (Additive, Non-Destructive) -->
+    <section id="product-supplementary-guide" class="mx-auto max-w-6xl px-6 pb-8" aria-label="Bottle Tasting Notes and Serving Guide">
+      <div class="wb-guide-wrapper">
+        <div class="wb-guide-header">
+          <span class="wb-guide-eyebrow">CELLAR NOTES &amp; CURATION DOSSIER</span>
+          <h2 id="product-dossier-title" class="wb-guide-heading">Tasting Profile, Barrel Craft &amp; Serving Guide</h2>
+          <p id="product-dossier-intro" class="wb-guide-lead">
+            Detailed cellar notes covering aromatic character, oak cask maturation, serving temperature, and culinary pairings prepared by the Whiskey Barrel team in Shawnee, Kansas.
+          </p>
+        </div>
+
+        <div class="wb-detail-grid-3">
+          <article class="wb-highlight-card">
+            <span class="wb-highlight-kicker">Tasting Profile</span>
+            <h3 class="wb-highlight-title">Nose, Palate &amp; Finish</h3>
+            <ul class="wb-highlight-list">
+              <li><strong>Nose:</strong> <span id="product-note-nose">Warm toasted oak, orchard fruit, soft vanilla bean, and subtle cellar spice.</span></li>
+              <li><strong>Palate:</strong> <span id="product-note-palate">Balanced mid-palate richness with layered malt, caramel, or botanical depth.</span></li>
+              <li><strong>Finish:</strong> <span id="product-note-finish">Clean, lingering warmth with structured oak and natural ingredient character.</span></li>
+            </ul>
+          </article>
+
+          <article class="wb-highlight-card">
+            <span class="wb-highlight-kicker">Maturation &amp; Production</span>
+            <h3 class="wb-highlight-title">Barrel, Cask &amp; Craft Context</h3>
+            <p id="product-craft-detail" class="wb-highlight-copy">
+              Produced using traditional mashbill, botanical maceration, or vineyard fermentation techniques and rested for depth, balance, and varietal character prior to bottling.
+            </p>
+          </article>
+
+          <article class="wb-highlight-card">
+            <span class="wb-highlight-kicker">Pairings &amp; Pouring</span>
+            <h3 class="wb-highlight-title">Glassware &amp; Pairing Highlights</h3>
+            <p id="product-pairing-detail" class="wb-highlight-copy">
+              Enjoy neat in a Glencairn or tulip tasting glass, over a single crystal ice sphere, or paired alongside aged cheeses, charred steaks, or artisan dark chocolate.
+            </p>
+          </article>
+        </div>
+
+        <div class="wb-accordion-stack">
+          <details class="wb-accordion">
+            <summary>Origin, Terroir &amp; Producer Background</summary>
+            <div class="wb-accordion-body">
+              <p id="product-origin-deep">
+                Each bottle in the Whiskey Barrel house selection is chosen for authentic provenance—from Kentucky limestone-water distilleries and Scottish Highland malt houses to Jalisco agave estates and coastal wine appellations.
+              </p>
+            </div>
+          </details>
+
+          <details class="wb-accordion">
+            <summary>Food Pairings &amp; Signature Serve Suggestions</summary>
+            <div class="wb-accordion-body">
+              <p id="product-serve-deep">
+                Serve spirits neat at cellar temperature (60–65°F) to unlock subtle ester and barrel aromatics, chilled for crisp botanical and agave styles, or in classic spirit-forward cocktails such as an Old Fashioned, Manhattan, or Negroni.
+              </p>
+            </div>
+          </details>
+
+          <details class="wb-accordion">
+            <summary>Storage &amp; In-Store Availability Guide (Shawnee, KS)</summary>
+            <div class="wb-accordion-body">
+              <p id="product-store-deep">
+                Store spirits upright away from direct sunlight in a cool cabinet; keep fine wines resting horizontally or chilled by varietal. Available for in-store browsing and staff recommendations at 12205 Shawnee Mission Parkway, Shawnee, KS 66216, or call +1 (913) 400-2339 to confirm current shelf allocation.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
 
     <!-- Footer -->
     <footer class="border-t border-border px-6 py-10 mt-20">
