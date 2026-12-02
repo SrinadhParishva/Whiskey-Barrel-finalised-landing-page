@@ -23,6 +23,46 @@ export default defineConfig({
         const dist = resolve(__dirname, 'dist');
         if (!fs.existsSync(dist)) return;
 
+        // Post-process built HTML pages after Vite finalizes assets:
+        // 1. Remove redundant Vite-injected render-blocking CSS duplicates when non-blocking media="print" CSS is already present.
+        // 2. Sync <link rel="preload" as="image" imagesrcset="..."> with hashed <source type="image/avif" srcset="...">.
+        const htmlFiles = fs.readdirSync(dist).filter((f) => f.endsWith('.html'));
+        for (const file of htmlFiles) {
+          const fp = resolve(dist, file);
+          let out = fs.readFileSync(fp, 'utf8');
+
+          const asyncCssRe = /<link\s+[^>]*href="([^"]*\.min[^"]*\.css[^"]*)"[^>]*media="print"[^>]*>/gi;
+          const asyncHrefs = [...out.matchAll(asyncCssRe)].map((m) => m[1]);
+          if (asyncHrefs.length > 0) {
+            out = out.replace(/[ \t]*<link\s+rel="stylesheet"\s+crossorigin\s+href="\/assets\/[^"]+\.css">\r?\n?/gi, '');
+            let idx = 0;
+            out = out.replace(/<noscript>\s*<\/noscript>/gi, () => {
+              const href = asyncHrefs[idx++];
+              return href ? `<noscript><link rel="stylesheet" href="${href}"></noscript>` : '';
+            });
+          }
+
+          out = out.replace(/<link\b[^>]*\brel="preload"[^>]*\bas="image"[^>]*>/gi, (tag) => {
+            const srcsetMatch = tag.match(/\bimagesrcset="([^"]+)"/i);
+            if (!srcsetMatch) return tag;
+            const firstCandidate = srcsetMatch[1].split(',')[0].trim().split(/\s+/)[0];
+            const baseStem = path.basename(firstCandidate, '.avif').replace(/-\d+$/, '');
+            const sourceRe = new RegExp(`<source\\s+type="image\\/avif"\\s+srcset="([^"]*${baseStem}[^"]*)"`, 'i');
+            const match = out.match(sourceRe);
+            if (!match) return tag;
+            const hashedSrcset = match[1];
+            const parts = hashedSrcset.split(',').map((s) => s.trim().split(/\s+/)[0]).filter(Boolean);
+            const fallbackHref = parts[parts.length - 1] || '';
+            let updated = tag.replace(/\bimagesrcset="[^"]+"/i, `imagesrcset="${hashedSrcset}"`);
+            if (fallbackHref) {
+              updated = updated.replace(/\bhref="[^"]+"/i, `href="${fallbackHref}"`);
+            }
+            return updated;
+          });
+
+          fs.writeFileSync(fp, out, 'utf8');
+        }
+
         // Copy root scripts and metadata to dist
         const rootFilesToCopy = [
           'script.js',

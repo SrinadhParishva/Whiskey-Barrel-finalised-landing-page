@@ -708,9 +708,9 @@
   height: 100% !important;
   object-fit: cover !important;
   object-position: 78% center !important;
-  transform: scale(1.08) translateZ(0);
-  filter: brightness(0.65) blur(3px) contrast(1.05);
-  opacity: 0.65;
+  transform: scale(1) translateZ(0);
+  filter: brightness(1) blur(0px) contrast(1.02);
+  opacity: 1;
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1),
               filter 0.5s cubic-bezier(0.16, 1, 0.3, 1),
               opacity 0.4s ease !important;
@@ -799,41 +799,48 @@
   margin-bottom: -0.05em !important;
 }
 
+@keyframes heroLineSettle {
+  from {
+    transform: translateY(22%) rotate(0.4deg);
+  }
+  to {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes heroSubtleSettle {
+  from {
+    transform: translateY(10px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
 .hero-line-1,
 .hero-line-2,
 .hero-line-3,
 .hero-line-4 {
-  transform: translateY(115%) rotate(1deg);
-  opacity: 0;
+  opacity: 1;
+  transform: translateY(0) rotate(0deg);
+  animation: heroLineSettle 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
   transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1),
-              opacity 0.35s ease,
               letter-spacing 0.25s ease,
               text-shadow 0.25s ease,
               color 0.25s ease !important;
 }
 
-.hero-section.hero-loaded .hero-line-1 {
-  transform: translateY(0) rotate(0deg);
-  opacity: 1;
-  transition-delay: 0.04s !important;
+.hero-line-1,
+.hero-line-2 {
+  animation-delay: 0.02s;
 }
 
-.hero-section.hero-loaded .hero-line-2 {
-  transform: translateY(0) rotate(0deg);
-  opacity: 1;
-  transition-delay: 0.04s !important;
+.hero-line-3 {
+  animation-delay: 0.06s;
 }
 
-.hero-section.hero-loaded .hero-line-3 {
-  transform: translateY(0) rotate(0deg);
-  opacity: 1;
-  transition-delay: 0.12s !important;
-}
-
-.hero-section.hero-loaded .hero-line-4 {
-  transform: translateY(0) rotate(0deg);
-  opacity: 1;
-  transition-delay: 0.16s !important;
+.hero-line-4 {
+  animation-delay: 0.1s;
 }
 
 .hero-title-ivory {
@@ -903,21 +910,12 @@
   max-width: 560px !important;
   font-weight: 400 !important;
   text-shadow: 0 2px 16px rgba(0, 0, 0, 0.95) !important;
-  opacity: 0;
-  transform: translateY(14px);
-  filter: blur(1px);
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-              opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-              filter 0.35s ease,
-              color 0.25s ease,
-              text-shadow 0.25s ease !important;
-}
-
-.hero-section.hero-loaded .hero-subtitle {
   opacity: 1;
   transform: translateY(0);
-  filter: blur(0px);
-  transition-delay: 0.26s !important;
+  animation: heroSubtleSettle 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              color 0.25s ease,
+              text-shadow 0.25s ease !important;
 }
 
 .hero-text-block:hover .hero-subtitle {
@@ -931,10 +929,10 @@
   flex-wrap: wrap !important;
   align-items: center !important;
   gap: 1.15rem !important;
-  opacity: 0;
-  transform: translateY(14px);
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-              opacity 0.35s ease !important;
+  opacity: 1;
+  transform: translateY(0);
+  animation: heroSubtleSettle 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
 
 @media (min-width: 640px) {
@@ -942,12 +940,6 @@
     gap: 1.35rem !important;
     margin-top: 2.35rem !important;
   }
-}
-
-.hero-section.hero-loaded .hero-cta-group {
-  opacity: 1;
-  transform: translateY(0);
-  transition-delay: 0.26s !important;
 }
 
 /* Primary Action Button ("EXPLORE THE COLLECTION") */
@@ -1098,16 +1090,10 @@
 .hero-scroll-wrapper {
   padding-top: 1rem !important;
   padding-bottom: 0.25rem !important;
-  opacity: 0;
-  transform: translateY(14px);
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
-              opacity 0.35s ease !important;
-}
-
-.hero-section.hero-loaded .hero-scroll-wrapper {
   opacity: 1;
   transform: translateY(0);
-  transition-delay: 0.3s !important;
+  animation: heroSubtleSettle 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1) !important;
 }
 
 .hero-scroll-btn {

@@ -561,14 +561,18 @@ function initRevealAnimations() {
   });
 
   const winHeight = window.innerHeight || 800;
+  const immediateReveal = [];
+  const deferredObserve = [];
   revealElements.forEach((el) => {
     const rect = el.getBoundingClientRect();
     if (rect.top <= winHeight + 350) {
-      el.classList.add("is-revealed");
+      immediateReveal.push(el);
     } else {
-      observer.observe(el);
+      deferredObserve.push(el);
     }
   });
+  immediateReveal.forEach((el) => el.classList.add("is-revealed"));
+  deferredObserve.forEach((el) => observer.observe(el));
 
   document.documentElement.classList.add("reveal-init");
 }
@@ -663,8 +667,8 @@ function initHeroTransitions() {
   const isReducedMotion = () => window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const isFinePointer = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
 
-  // Cache dimensions to completely prevent forced reflow / layout thrashing
-  let cachedHeroHeight = heroSection.offsetHeight || window.innerHeight;
+  // Cache dimensions on next frame to avoid forced reflow during startup
+  let cachedHeroHeight = window.innerHeight;
   let cachedHeroLeft = 0;
   let cachedHeroTop = 0;
   let cachedHeroWidth = window.innerWidth;
@@ -677,6 +681,7 @@ function initHeroTransitions() {
     cachedHeroWidth = rect.width || window.innerWidth;
   };
 
+  requestAnimationFrame(updateHeroDimensions);
   window.addEventListener("resize", updateHeroDimensions, { passive: true });
   updateHeroDimensions();
 
@@ -1179,12 +1184,13 @@ function initAgeGate() {
   const rememberCheckbox = document.getElementById('ageGateRemember');
   const submitBtn = document.getElementById('btnAgeVerifySubmit');
 
-  function switchView(targetView) {
+  function switchView(targetView, animate = false) {
     [viewQuestion, viewDob, viewDenied].forEach((v) => {
-      if (v) v.classList.remove('active');
+      if (v) v.classList.remove('active', 'age-gate-animate');
     });
     if (targetView) {
       targetView.classList.add('active');
+      if (animate) targetView.classList.add('age-gate-animate');
       const title = targetView.querySelector('.age-gate-title');
       if (title && title.id) {
         modal.setAttribute('aria-labelledby', title.id);
@@ -1273,7 +1279,7 @@ function initAgeGate() {
   if (btnYes) {
     btnYes.addEventListener('click', () => {
       clearError();
-      switchView(viewDob);
+      switchView(viewDob, true);
       if (monthInput) {
         setTimeout(() => {
           monthInput.focus();
@@ -1289,7 +1295,7 @@ function initAgeGate() {
         sessionStorage.setItem(AGE_GATE_DENIED_KEY, 'true');
       } catch (e) {}
       document.body.classList.add('age-gate-locked');
-      switchView(viewDenied);
+      switchView(viewDenied, true);
     });
   }
 
@@ -1300,7 +1306,7 @@ function initAgeGate() {
       try {
         sessionStorage.removeItem(AGE_GATE_DENIED_KEY);
       } catch (e) {}
-      switchView(viewQuestion);
+      switchView(viewQuestion, true);
     });
   }
 
@@ -1308,7 +1314,7 @@ function initAgeGate() {
   if (btnBack) {
     btnBack.addEventListener('click', () => {
       clearError();
-      switchView(viewQuestion);
+      switchView(viewQuestion, true);
     });
   }
 
