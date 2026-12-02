@@ -46,7 +46,7 @@ function wbResponsiveImg(url, cls, alt, sizes, extraAttrs = "") {
   }
   const avif = wbImgSrcset(url, "avif");
   const webp = wbImgSrcset(url, "webp");
-  return `<picture style="display:contents"><source type="image/avif" srcset="${avif}" sizes="${sizes}"><source type="image/webp" srcset="${webp}" sizes="${sizes}"><img src="${wbEscAttr(url)}" alt="${safeAlt}" class="${safeCls}"${attrs}></picture>`;
+  return `<picture class="wb-pic"><source type="image/avif" srcset="${avif}" sizes="${sizes}"><source type="image/webp" srcset="${webp}" sizes="${sizes}"><img src="${wbEscAttr(url)}" alt="${safeAlt}" class="${safeCls}"${attrs}></picture>`;
 }
 
 // Shopify GraphQL Queries & Mutations
@@ -6558,7 +6558,7 @@ function createWineProductCardHTML(p, priceStr, image, ratingBadge, customTags, 
           </div>
         ` : `
           <div class="flex items-baseline">
-            <span class="product-card-mrp-label wine-card-mrp-label" style="letter-spacing: 0.15em;">AVAILABLE IN STORE</span>
+            <span class="product-card-mrp-label wine-card-mrp-label">AVAILABLE IN STORE</span>
           </div>
         `}
 

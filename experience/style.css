@@ -402,16 +402,6 @@ button {
   user-select: none;
 }
 
-.category-eyebrow {
-  font-family: var(--font-sans);
-  font-size: 0.72rem;
-  font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: #a08257;
-  line-height: 1.2;
-}
-
 .category-main-title {
   font-family: var(--font-serif-hero);
   margin: 0;
@@ -594,33 +584,6 @@ button {
 }
 
 /* Product Card Coming Soon Badge & Styling in View Collection */
-.card-coming-soon-tag {
-  position: absolute;
-  top: 6px;
-  left: 6px;
-  background: rgba(18, 14, 10, 0.92);
-  border: 1px solid rgba(212, 163, 89, 0.65);
-  color: #dfa85b;
-  font-family: var(--font-sans);
-  font-size: 0.52rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  padding: 2px 6px;
-  border-radius: 3px;
-  line-height: 1.1;
-  text-transform: uppercase;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.8);
-  pointer-events: none;
-  z-index: 2;
-}
-
-.coming-soon-text {
-  font-size: 0.96rem !important;
-  font-weight: 700 !important;
-  color: #dfa85b !important;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
 
 .product-card[data-category="gin"],
 .product-card[data-category="cigar"] {
@@ -679,45 +642,12 @@ button {
 }
 
 /* ==================== FEATURED SELECTIONS ==================== */
-.featured-section {
-  padding: 38px 0 42px 0;
-  background-color: var(--bg-dark);
-}
 
 .section-container {
   max-width: var(--site-max-w);
   width: 100%;
   margin: 0 auto;
   padding: 0 clamp(24px, 4vw, 54px);
-}
-
-.featured-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  margin-bottom: 18px;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.featured-title {
-  font-family: var(--font-serif-brand);
-  font-size: 1.15rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  color: #efe8dc;
-  position: relative;
-  padding-bottom: 5px;
-}
-
-.featured-title::after {
-  content: '';
-  position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 68px;
-  height: 1px;
-  background-color: var(--gold-deep);
 }
 
 .featured-notice {
@@ -739,67 +669,7 @@ button {
   font-weight: 700;
 }
 
-.featured-intro-text {
-  max-width: 980px;
-  margin-bottom: 24px;
-}
-
-.featured-intro-text p {
-  font-size: 0.92rem;
-  line-height: 1.68;
-  color: #c4bbb0;
-}
-
-.featured-concierge-banner {
-  margin-top: 36px;
-  background: linear-gradient(135deg, rgba(22, 18, 14, 0.85) 0%, rgba(14, 12, 10, 0.95) 100%);
-  border: 1px solid rgba(212, 163, 89, 0.28);
-  border-radius: 8px;
-  padding: 24px 28px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
-}
-
-.concierge-content {
-  flex: 1;
-}
-
-.concierge-title {
-  font-family: var(--font-serif-brand);
-  font-size: 1.08rem;
-  font-weight: 700;
-  color: var(--gold-light);
-  letter-spacing: 0.04em;
-  margin-bottom: 6px;
-}
-
-.concierge-desc {
-  font-size: 0.86rem;
-  line-height: 1.6;
-  color: #beb5a7;
-}
-
-@media (max-width: 768px) {
-  .featured-concierge-banner {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 20px 18px;
-  }
-  .featured-concierge-banner .btn-outline-gold {
-    width: 100%;
-    justify-content: center;
-  }
-}
-
 /* 5-Column Product Grid */
-.products-grid {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 14px;
-}
 
 .product-card {
   background: #110f0d;
@@ -841,17 +711,6 @@ button {
 }
 
 /* Visual left half */
-.card-visual {
-  width: 44%;
-  height: 100%;
-  position: relative;
-  overflow: hidden;
-  background: #0d0c0a;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
 
 .product-img {
   width: 100%;
@@ -866,14 +725,6 @@ button {
 }
 
 /* Details right half */
-.card-details {
-  width: 56%;
-  padding: 10px 10px 9px 9px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  overflow: hidden;
-}
 
 .product-name {
   font-family: var(--font-serif-hero);
@@ -888,58 +739,7 @@ button {
   overflow: hidden;
 }
 
-.product-volume {
-  font-size: 0.68rem;
-  color: var(--text-muted);
-}
-
-.product-pricing {
-  margin: 1px 0;
-}
-
-.product-price {
-  font-family: var(--font-sans);
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: #cfb98b;
-  letter-spacing: -0.01em;
-  line-height: 1;
-}
-
-.product-abv {
-  font-size: 0.66rem;
-  color: var(--text-muted);
-}
-
 /* Availability Badge */
-.availability-badge {
-  display: inline-flex;
-  align-items: flex-start;
-  gap: 5px;
-  font-size: 0.6rem;
-  color: var(--text-dim);
-  text-align: left;
-  line-height: 1.2;
-  padding: 0;
-  transition: color var(--transition-fast);
-}
-
-.info-icon {
-  width: 10px;
-  height: 10px;
-  flex-shrink: 0;
-  margin-top: 1px;
-  stroke: var(--text-dim);
-  transition: stroke var(--transition-fast);
-}
-
-.product-card:hover .availability-badge {
-  color: var(--gold-primary);
-}
-
-.product-card:hover .info-icon {
-  stroke: var(--gold-primary);
-}
 
 /* Subpage Navigation Bar */
 .subpage-nav-bar {
@@ -1722,36 +1522,6 @@ button {
 
 .map-frame:hover .map-hover-hint {
   opacity: 1;
-}
-
-.store-service-area-bar {
-  grid-column: 1 / -1;
-  background: rgba(18, 15, 12, 0.65);
-  border: 1px solid rgba(212, 163, 89, 0.2);
-  border-radius: 8px;
-  padding: 20px 24px;
-  margin-top: 14px;
-}
-
-.service-area-header {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 8px;
-}
-
-.service-area-header h4 {
-  font-family: var(--font-serif-brand);
-  font-size: 0.94rem;
-  font-weight: 700;
-  color: var(--gold-light);
-  letter-spacing: 0.06em;
-}
-
-.store-service-area-bar p {
-  font-size: 0.85rem;
-  line-height: 1.65;
-  color: #c4bbb0;
 }
 
 /* ==================== FOOTER ==================== */
@@ -3202,12 +2972,6 @@ body.error-page-body {
 }
 
 /* -------------------- 2. MEDIUM DESKTOPS & STANDARD LAPTOPS <= 1400px -------------------- */
-@media (max-width: 1400px) {
-  .products-grid {
-    grid-template-columns: repeat(4, 1fr);
-    gap: 14px;
-  }
-}
 
 /* -------------------- 4. SMALL LAPTOPS & TABLETS LANDSCAPE <= 1100px -------------------- */
 @media (max-width: 1100px) {
@@ -3215,11 +2979,6 @@ body.error-page-body {
     width: 68%;
     min-width: 540px;
     background-position: center 25%;
-  }
-
-  .products-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
   }
 
   .store-info-container {
@@ -3237,10 +2996,6 @@ body.error-page-body {
 
 /* -------------------- 2. SMALL TABLETS / LARGE PHONES LANDSCAPE <= 850px -------------------- */
 @media (max-width: 850px) {
-  .products-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-  }
 
   .hero-actions {
     flex-wrap: wrap;
@@ -3481,21 +3236,6 @@ body.error-page-body {
   }
 
   /* --- FEATURED SELECTIONS --- */
-  .featured-section {
-    padding: 30px 0 34px 0;
-  }
-
-  .featured-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
-    margin-bottom: 16px;
-  }
-
-  .featured-title {
-    font-size: 1.08rem;
-    letter-spacing: 0.12em;
-  }
 
   .featured-notice {
     font-size: 0.64rem;
@@ -3519,26 +3259,10 @@ body.error-page-body {
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.8);
   }
 
-  .card-visual {
-    width: 40%;
-    min-height: 138px;
-    padding: 6px;
-    flex-shrink: 0;
-    background: #0c0b09;
-  }
-
   .product-img {
     width: 100%;
     height: 100%;
     object-fit: contain;
-  }
-
-  .card-details {
-    width: 60%;
-    padding: 10px 10px 10px 8px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
   }
 
   .product-name {
@@ -3549,33 +3273,6 @@ body.error-page-body {
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
-  }
-
-  .product-volume {
-    font-size: 0.68rem;
-    margin-bottom: 1px;
-  }
-
-  .product-price {
-    font-size: 1.15rem;
-    font-weight: 700;
-  }
-
-  .product-abv {
-    font-size: 0.65rem;
-  }
-
-  .availability-badge {
-    font-size: 0.62rem;
-    gap: 5px;
-    line-height: 1.2;
-    color: var(--gold-primary);
-  }
-
-  .availability-badge .info-icon {
-    stroke: var(--gold-primary);
-    width: 11px;
-    height: 11px;
   }
 
   /* --- ABOUT & SHAWNEE LIQUOR GUIDE --- */
@@ -4153,43 +3850,13 @@ body.error-page-body {
   }
 
   /* Single column list on smartphones for optimal product readability */
-  .products-grid {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
 
   .product-card {
     min-height: 134px;
   }
 
-  .card-visual {
-    width: 38%;
-    min-height: 134px;
-  }
-
-  .card-details {
-    width: 62%;
-    padding: 10px 10px 10px 8px;
-  }
-
   .product-name {
     font-size: 0.85rem;
-  }
-
-  .product-price {
-    font-size: 1.12rem;
-  }
-
-  .product-volume {
-    font-size: 0.66rem;
-  }
-
-  .product-abv {
-    font-size: 0.64rem;
-  }
-
-  .availability-badge {
-    font-size: 0.6rem;
   }
 
   /* Call Store Popup */
@@ -4283,21 +3950,8 @@ body.error-page-body {
     width: 28px;
   }
 
-  .card-visual {
-    width: 36%;
-  }
-
-  .card-details {
-    width: 64%;
-    padding: 8px 8px 8px 6px;
-  }
-
   .product-name {
     font-size: 0.8rem;
-  }
-
-  .product-price {
-    font-size: 1.05rem;
   }
 
   .modal-backdrop {
@@ -4316,4 +3970,15 @@ body.error-page-body {
   .modal-product-img {
     max-height: 150px;
   }
+}
+
+/* Shared Picture Wrapper & Banner Link */
+.wb-pic {
+  display: contents;
+}
+
+.experience-banner-link {
+  display: block;
+  text-decoration: none;
+  cursor: pointer;
 }
