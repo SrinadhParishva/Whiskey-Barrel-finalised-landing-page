@@ -1361,6 +1361,12 @@
 }
 
 /* Shared Eyebrow & Rendering Utilities */
+#expressions {
+  padding-top: 4rem !important;
+  padding-bottom: 5rem !important;
+  scroll-margin-top: 5rem;
+}
+
 .about-eyebrow,
 [class*="-eyebrow"]:not(.visit-eyebrow) {
   display: inline-block !important;

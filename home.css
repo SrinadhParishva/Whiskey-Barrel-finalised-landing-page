@@ -1663,17 +1663,6 @@
 }
 
 
-/* ==========================================================================
-   10. Experience Section ("MORE THAN A TASTE. A LASTING EXPERIENCE.")
-   ========================================================================== */
-
-.experience-section {
-  position: relative;
-  background-color: #080605;
-  overflow: hidden;
-  scroll-margin-top: 5rem;
-}
-
 /* Home Heading Micro-Animations & Performance Hints */
 .collection-eyebrow { display: inline-block !important; transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s ease, text-shadow 0.25s ease !important; cursor: default !important; }
 .collection-header:hover .collection-eyebrow,
