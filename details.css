@@ -1,0 +1,299 @@
+/* Product Dossier & Rich Enhancement Guides (category.html & product.html) */
+.product-detail-title { display: inline-block !important; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s ease, text-shadow 0.3s ease !important; cursor: default !important; }
+.product-detail-title:hover { transform: translateY(-2px) translateZ(0) !important; color: #ffffff !important; text-shadow: 0 6px 28px rgba(0, 0, 0, 0.95), 0 0 20px rgba(212, 168, 106, 0.4) !important; }
+
+/* 4. Product Detail Page (product.html) */
+.product-detail-bestseller-badge {
+  position: absolute !important;
+  top: 1.25rem !important;
+  left: 1.25rem !important;
+  z-index: 20 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  padding: 6px 14px !important;
+  background: rgba(18, 14, 11, 0.92) !important;
+  border: 1px solid rgba(212, 168, 106, 0.8) !important;
+  border-radius: 9999px !important;
+  font-family: 'Hanken Grotesk', sans-serif !important;
+  font-size: 0.72rem !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+  color: #f7ede1 !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.75), 0 0 14px rgba(212, 168, 106, 0.35) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  pointer-events: none !important;
+}
+
+.bestseller-badge-star {
+  width: 9px !important;
+  height: 9px !important;
+  color: #d4a86a !important;
+  fill: currentColor !important;
+  flex-shrink: 0 !important;
+}
+
+/* ==========================================================================
+   Additive Product & Category Detail Enhancement Styles (Non-Destructive)
+   ========================================================================== */
+
+.wb-spec-strip {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.wb-spec-cell {
+  background: rgba(20, 16, 12, 0.85);
+  border: 1px solid rgba(212, 168, 106, 0.22);
+  border-radius: 4px;
+  padding: 0.75rem 0.9rem;
+}
+
+.wb-spec-label {
+  display: block;
+  font-size: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #a89f91;
+  margin-bottom: 0.25rem;
+}
+
+.wb-spec-value {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #f5efe6;
+  line-height: 1.35;
+}
+
+.wb-guide-wrapper {
+  margin-top: 3.5rem;
+  border-top: 1px solid rgba(212, 168, 106, 0.2);
+  padding-top: 2.75rem;
+}
+
+.wb-guide-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.wb-guide-eyebrow {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: #d4a86a;
+}
+
+.wb-guide-heading {
+  font-family: var(--font-display, "Domine", Georgia, serif);
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 700;
+  color: #f7f3eb;
+  line-height: 1.25;
+}
+
+.wb-guide-lead {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #b8afa3;
+  max-width: 52rem;
+}
+
+.wb-detail-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.wb-highlight-card {
+  background: linear-gradient(180deg, rgba(24, 19, 14, 0.92) 0%, rgba(12, 10, 8, 0.96) 100%);
+  border: 1px solid rgba(212, 168, 106, 0.24);
+  border-radius: 6px;
+  padding: 1.25rem 1.35rem;
+  transition: border-color 0.25s ease;
+}
+
+.wb-highlight-card:hover {
+  border-color: rgba(212, 168, 106, 0.5);
+}
+
+.wb-highlight-kicker {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #d4a86a;
+  margin-bottom: 0.45rem;
+}
+
+.wb-highlight-title {
+  font-family: var(--font-display, "Domine", Georgia, serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #f7f3eb;
+  margin-bottom: 0.5rem;
+  line-height: 1.35;
+}
+
+.wb-highlight-copy {
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: #c4b5a0;
+}
+
+.wb-highlight-list {
+  list-style: none;
+  padding: 0;
+  margin: 0.55rem 0 0;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.wb-highlight-list li {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: #d7cec2;
+}
+
+.wb-highlight-list strong {
+  color: #e8c89b;
+  font-weight: 600;
+}
+
+.wb-accordion-stack {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.wb-accordion {
+  background: rgba(16, 13, 10, 0.92);
+  border: 1px solid rgba(212, 168, 106, 0.24);
+  border-radius: 6px;
+  overflow: hidden;
+  transition: border-color 0.25s ease;
+}
+
+.wb-accordion[open] {
+  border-color: rgba(212, 168, 106, 0.52);
+}
+
+.wb-accordion > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #f5efe6;
+  user-select: none;
+}
+
+.wb-accordion > summary::-webkit-details-marker {
+  display: none;
+}
+
+.wb-accordion > summary::after {
+  content: "+";
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #d4a86a;
+  line-height: 1;
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.wb-accordion[open] > summary::after {
+  content: "−";
+}
+
+.wb-accordion-body {
+  padding: 0 1.25rem 1.2rem;
+  border-top: 1px solid rgba(212, 168, 106, 0.14);
+  padding-top: 0.95rem;
+  font-size: 0.88rem;
+  line-height: 1.68;
+  color: #c4b5a0;
+}
+
+.wb-accordion-body p + p {
+  margin-top: 0.65rem;
+}
+
+.product-modal-accordion {
+  margin-top: 1rem;
+  background: rgba(14, 11, 9, 0.9);
+  border: 1px solid rgba(212, 168, 106, 0.28);
+  border-radius: 6px;
+}
+
+.product-modal-accordion > summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 0.72rem 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #d4a86a;
+  user-select: none;
+}
+
+.product-modal-accordion > summary::-webkit-details-marker {
+  display: none;
+}
+
+.product-modal-accordion > summary::after {
+  content: "+";
+  font-size: 1rem;
+  color: #d4a86a;
+}
+
+.product-modal-accordion[open] > summary::after {
+  content: "−";
+}
+
+.product-modal-accordion-body {
+  padding: 0 0.95rem 0.85rem;
+  border-top: 1px solid rgba(212, 168, 106, 0.15);
+  padding-top: 0.7rem;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: #d2c8ba;
+}
+
+.product-modal-accordion-body strong {
+  color: #e8c89b;
+}
+
+@media (max-width: 1024px) {
+  .wb-detail-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .wb-detail-grid-4,
+  .wb-spec-strip {
+    grid-template-columns: 1fr;
+  }
+}
