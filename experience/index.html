@@ -18,7 +18,8 @@
     gtag('js', new Date());
     gtag('config', 'G-Z5BYZYPMKQ', window.self !== window.top ? { send_page_view: false } : {});
   </script>
-  <link rel="preload" as="image" href="assets/opt/hero_storefront_night-1600.avif" imagesrcset="assets/opt/hero_storefront_night-768.avif 768w, assets/opt/hero_storefront_night-1600.avif 1600w" imagesizes="100vw" type="image/avif" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/opt/hero_storefront_night-768.avif" type="image/avif" media="(max-width: 768px)" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/opt/hero_storefront_night-1600.avif" type="image/avif" media="(min-width: 769px)" fetchpriority="high">
 
   <!-- Google Fonts (Non-render-blocking Asynchronous Load) -->
   <link rel="preload" as="style"
@@ -1050,6 +1051,7 @@
   </div>
 
   <!-- JavaScript -->
+  <script src="products-data.min.js?v=1" defer></script>
   <script src="app.min.js?v=14" defer></script>
 </body>
 

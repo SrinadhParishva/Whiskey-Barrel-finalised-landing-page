@@ -4782,13 +4782,27 @@ div:has(> .wine-card-pill) {
 .category-hero-bg-img {
   position: absolute !important;
   inset: 0 !important;
-  background-image: url('assets/category-barrels-bg.webp') !important;
+  background-image: url('assets/opt/category-barrels-bg-800.webp') !important;
+  background-image: image-set(
+    url('assets/opt/category-barrels-bg-800.avif') type('image/avif'),
+    url('assets/opt/category-barrels-bg-800.webp') type('image/webp')
+  ) !important;
   background-size: cover !important;
   background-position: center 25% !important;
   background-repeat: no-repeat !important;
   opacity: 0.95 !important;
   pointer-events: none !important;
   z-index: 1 !important;
+}
+
+@media (max-width: 768px) {
+  .category-hero-bg-img {
+    background-image: url('assets/opt/category-barrels-bg-480.webp') !important;
+    background-image: image-set(
+      url('assets/opt/category-barrels-bg-480.avif') type('image/avif'),
+      url('assets/opt/category-barrels-bg-480.webp') type('image/webp')
+    ) !important;
+  }
 }
 
 .category-hero-vignette {
@@ -4841,7 +4855,13 @@ div:has(> .wine-card-pill) {
   background-color: #23160d !important;
   background-image: 
     linear-gradient(180deg, rgba(255, 230, 180, 0.12) 0%, rgba(0, 0, 0, 0.15) 30%, rgba(0, 0, 0, 0.65) 100%),
-    url('assets/wood-filter-beam.webp') !important;
+    url('assets/opt/wood-filter-beam-800.webp') !important;
+  background-image: 
+    linear-gradient(180deg, rgba(255, 230, 180, 0.12) 0%, rgba(0, 0, 0, 0.15) 30%, rgba(0, 0, 0, 0.65) 100%),
+    image-set(
+      url('assets/opt/wood-filter-beam-800.avif') type('image/avif'),
+      url('assets/opt/wood-filter-beam-800.webp') type('image/webp')
+    ) !important;
   background-size: cover !important;
   background-position: center !important;
   background-repeat: no-repeat !important;
@@ -4857,6 +4877,20 @@ div:has(> .wine-card-pill) {
     inset 0 1.5px 2px rgba(255, 255, 255, 0.15),
     inset 0 -3px 5px rgba(0, 0, 0, 0.6) !important;
   transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+@media (max-width: 768px) {
+  .cask-filter-beam {
+    background-image:
+      linear-gradient(180deg, rgba(255, 230, 180, 0.12) 0%, rgba(0, 0, 0, 0.15) 30%, rgba(0, 0, 0, 0.65) 100%),
+      url('assets/opt/wood-filter-beam-480.webp') !important;
+    background-image:
+      linear-gradient(180deg, rgba(255, 230, 180, 0.12) 0%, rgba(0, 0, 0, 0.15) 30%, rgba(0, 0, 0, 0.65) 100%),
+      image-set(
+        url('assets/opt/wood-filter-beam-480.avif') type('image/avif'),
+        url('assets/opt/wood-filter-beam-480.webp') type('image/webp')
+      ) !important;
+  }
 }
 
 .cask-filter-beam:hover {
