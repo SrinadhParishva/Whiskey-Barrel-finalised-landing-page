@@ -3323,6 +3323,139 @@ const VODKA_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/vodka-burnetts-whipped-cream.webp", altText: "Burnett's Whipped Cream Vodka bottle with a shot glass" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka32", title: "750ml Bottle", price: { amount: "7.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-33",
+      title: "Cîroc Apple Vodka - 375 mL",
+      handle: "ciroc-apple-vodka-375ml",
+      category: "VODKA",
+      country: "🇫🇷 France",
+      composition: "🍏 Fine French Grapes & Apple",
+      type: "🍸 Apple Flavored Vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Made with 5x distilled vodka from fine French grapes, infused with crisp green apple and other natural flavors. Product of France. 375 mL at 35% alc./vol. (70 Proof).",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ciroc-apple-375ml.webp", altText: "Cîroc Apple Vodka 375ml bottle with shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka33", title: "375ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-34",
+      title: "Chinook Vodka - 1 L",
+      handle: "chinook-vodka-1l",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🌾 Distilled From Grain",
+      type: "🍸 Grain Distilled Vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Chinook Vodka distilled from grain and bottled by Minhas Micro Distillery in Monroe, Wisconsin. 1 L at 40% ALC./VOL. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "11.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-chinook-1l.webp", altText: "Chinook Vodka 1L bottle with shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka34", title: "1L Bottle", price: { amount: "11.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-35",
+      title: "Cîroc Pineapple Vodka - 200 mL",
+      handle: "ciroc-pineapple-vodka-200ml",
+      category: "VODKA",
+      country: "🇫🇷 France",
+      composition: "🍍 Fine French Grapes & Pineapple",
+      type: "🍸 Pineapple Flavored Vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Imported vodka distilled 5 times from fine French grapes and infused with tropical pineapple flavor and other natural flavors. 200 mL at 35% ALC./VOL. (70 Proof).",
+      priceRange: { minVariantPrice: { amount: "11.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ciroc-pineapple-200ml.webp", altText: "Cîroc Pineapple Vodka 200ml bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka35", title: "200ml Bottle", price: { amount: "11.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-36",
+      title: "Chopin Potato Vodka - 750 mL",
+      handle: "chopin-potato-vodka-750ml",
+      category: "VODKA",
+      country: "🇵🇱 Poland",
+      composition: "🥔 Single-Ingredient Polish Potatoes",
+      type: "🍸 Luxury Potato Vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Crafted in Poland from locally sourced single-ingredient potatoes for an exceptionally creamy texture and clean, full-bodied finish. 750 mL at 40% alc./vol. (80 Proof).",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-chopin-potato-750ml.webp", altText: "Chopin Potato Vodka 750ml bottle with shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka36", title: "750ml Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-37",
+      title: "Cîroc Pineapple Vodka - 750 mL",
+      handle: "ciroc-pineapple-vodka-750ml",
+      category: "VODKA",
+      country: "🇫🇷 France",
+      composition: "🍍 Fine French Grapes & Pineapple",
+      type: "🍸 Pineapple Flavored Vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Made with 5x distilled vodka from fine French grapes, infused with tropical pineapple and other natural flavors. Product of France. 750 mL at 35% alc./vol. (70 Proof).",
+      priceRange: { minVariantPrice: { amount: "32.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ciroc-pineapple-750ml.webp", altText: "Cîroc Pineapple Vodka 750ml bottle with shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka37", title: "750ml Bottle", price: { amount: "32.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-38",
+      title: "Cîroc Peach Vodka - 750 mL",
+      handle: "ciroc-peach-vodka-750ml",
+      category: "VODKA",
+      country: "🇫🇷 France",
+      composition: "🍑 Fine French Grapes & Peach",
+      type: "🍸 Peach Flavored Vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Made with 5x distilled vodka from fine French grapes, infused with juicy peach and other natural flavors. Product of France. 750 mL at 35% alc./vol. (70 Proof).",
+      priceRange: { minVariantPrice: { amount: "32.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ciroc-peach-750ml.webp", altText: "Cîroc Peach Vodka 750ml bottle with shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka38", title: "750ml Bottle", price: { amount: "32.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-39",
+      title: "Cîroc Summer Citrus Vodka - 750 mL",
+      handle: "ciroc-summer-citrus-vodka-750ml",
+      category: "VODKA",
+      country: "🇫🇷 France",
+      composition: "🍊 Fine French Grapes & Citrus",
+      type: "🍸 Citrus Flavored Vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Distilled from fine French grapes and made with vodka infused with blood orange and other tangy citrus flavors. Product of France. 750 mL at 35% ALC/VOL (70 Proof).",
+      priceRange: { minVariantPrice: { amount: "32.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ciroc-summer-citrus-750ml.webp", altText: "Cîroc Summer Citrus Vodka 750ml bottle with shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka39", title: "750ml Bottle", price: { amount: "32.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 

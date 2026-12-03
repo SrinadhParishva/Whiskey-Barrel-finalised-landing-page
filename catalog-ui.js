@@ -75,6 +75,13 @@ const NON_BEST_SELLER_HANDLES = new Set([
   "absolut-citron-lemon-vodka-750ml",
   "360-bing-cherry-flavored-vodka-750ml",
   "360-vodka-american-vodka-175l",
+  "ciroc-apple-vodka-375ml",
+  "chinook-vodka-1l",
+  "ciroc-pineapple-vodka-200ml",
+  "chopin-potato-vodka-750ml",
+  "ciroc-pineapple-vodka-750ml",
+  "ciroc-peach-vodka-750ml",
+  "ciroc-summer-citrus-vodka-750ml",
 // Newly Uploaded Whiskeys
   "wild-turkey-american-honey-liqueur-50ml",
   "wild-turkey-american-honey-liqueur-175l",
@@ -325,7 +332,7 @@ function createWineProductCardHTML(p, priceStr, image, ratingBadge, customTags, 
           <span class="product-card-batch-badge" aria-label="Batch ${p.batchLabel}">${p.batchLabel}</span>
         ` : ""}
         <a href="product.html?handle=${p.handle}" onclick="openProductQuickView('${p.handle}', event)" class="h-full w-full block relative z-10 overflow-hidden" aria-label="${p.title}">
-          ${image ? wbResponsiveImg(image.url, "wine-card-img", image.altText ?? p.title, "(max-width: 640px) 46vw, (max-width: 1024px) 30vw, 260px", 'loading="lazy" decoding="async" width="240" height="360"') : `
+          ${image ? wbResponsiveImg(image.url, "wine-card-img", image.altText ?? p.title, "(max-width: 640px) 46vw, (max-width: 1024px) 30vw, 260px", 'loading="lazy" decoding="async"') : `
             <div class="flex h-full items-center justify-center text-xs text-[#78716c]">
               No image
             </div>
@@ -1091,7 +1098,7 @@ async function handleProductPage() {
               <span>BEST SELLER</span>
             </span>
           ` : ""}
-          ${wbResponsiveImg(image.url, "h-[560px] w-full object-cover transition-transform duration-[1400ms] ease-[cubic-bezier(0.16,1,0.3,1)] hover:scale-105", image.altText ?? p.title, "(max-width: 1024px) 92vw, 560px", 'decoding="async" fetchpriority="high"')}
+          ${wbResponsiveImg(image.url, "h-full w-full object-contain transition-transform duration-[1400ms] ease-[cubic-bezier(0.16,1,0.3,1)] hover:scale-105", image.altText ?? p.title, "(max-width: 1024px) 92vw, 560px", 'decoding="async" fetchpriority="high"')}
         `;
       } else {
         imgContainer.innerHTML = `<div class="flex h-[560px] items-center justify-center text-muted-foreground">No image</div>`;
@@ -1345,6 +1352,15 @@ function showQuickViewModalForProduct(p) {
       else { webpSrc.removeAttribute("srcset"); webpSrc.removeAttribute("sizes"); }
     }
     imgEl.src = imageUrl;
+    const modalBase = wbImgBase(imageUrl);
+    if (modalBase) {
+      const [mw, mh] = wbImgDims(modalBase);
+      imgEl.setAttribute("width", String(mw));
+      imgEl.setAttribute("height", String(mh));
+    } else {
+      imgEl.removeAttribute("width");
+      imgEl.removeAttribute("height");
+    }
     imgEl.alt = (p.images?.edges?.[0]?.node?.altText) || (detail.title ? `${detail.title} - ${detail.style || p.category || "Fine Spirits"}` : p.title);
   }
 
