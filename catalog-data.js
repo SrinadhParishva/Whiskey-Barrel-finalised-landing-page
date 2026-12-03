@@ -2411,6 +2411,139 @@ const RUM_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/rum-blackheart-spiced-50ml.webp", altText: "Blackheart Premium Spiced Rum 93 Proof 50ml miniature bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum14", title: "50ml Bottle", price: { amount: "0.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-15",
+      title: "Cruzan Black Cherry Rum - 750 mL",
+      handle: "cruzan-black-cherry-rum",
+      category: "RUM",
+      country: "🇻🇮 U.S. Virgin Islands",
+      composition: "🍒 St. Croix Rum & Natural Black Cherry Flavors",
+      type: "🍹 Flavored Rum",
+      badges: [{ label: "42 PROOF", score: "21% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Premium Cruzan Rum from the island of St. Croix infused with natural black cherry flavors. 21% ALC./VOL. (42 Proof).",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-cruzan-black-cherry.webp", altText: "Cruzan Black Cherry Rum bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum15", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-16",
+      title: "Cruzan Blueberry Lemonade Rum - 750 mL",
+      handle: "cruzan-blueberry-lemonade-rum",
+      category: "RUM",
+      country: "🇻🇮 U.S. Virgin Islands",
+      composition: "🫐 St. Croix Rum, Blueberry & Lemon Flavors",
+      type: "🍹 Flavored Rum",
+      badges: [{ label: "42 PROOF", score: "21% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Premium St. Croix rum crafted with natural blueberry and zesty lemonade flavors, supporting The Island Spirit Fund. 21% ALC./VOL. (42 Proof).",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-cruzan-blueberry-lemonade.webp", altText: "Cruzan Blueberry Lemonade Rum bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum16", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-17",
+      title: "Captain Morgan Original Spiced Rum - 50 mL",
+      handle: "captain-morgan-original-spiced-50ml",
+      category: "RUM",
+      country: "🇻🇮 U.S. Virgin Islands",
+      composition: "🍹 Caribbean Rum with Spice & Natural Flavors",
+      type: "🍹 Spiced Rum",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Captain Morgan Original Spiced Rum 50 mL miniature bottle, premium Caribbean rum crafted with warming spice and natural flavors.",
+      priceRange: { minVariantPrice: { amount: "1.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-captain-morgan-spiced-50ml.webp", altText: "Captain Morgan Original Spiced Rum 50ml miniature bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum17", title: "50ml Bottle", price: { amount: "1.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-18",
+      title: "Captain Morgan Original Spiced Rum - 1.75 L",
+      handle: "captain-morgan-original-spiced-175l",
+      category: "RUM",
+      country: "🇻🇮 U.S. Virgin Islands",
+      composition: "🍹 Caribbean Rum with Spice & Natural Flavors",
+      type: "🍹 Spiced Rum",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Captain Morgan Original Spiced Rum 1.75 L party-size bottle, premium Caribbean rum blended with warming spice and vanilla flavors.",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-captain-morgan-spiced-175l.webp", altText: "Captain Morgan Original Spiced Rum 1.75L bottle with shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum18", title: "1.75L Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-19",
+      title: "Captain Morgan Original Spiced Rum - 200 mL",
+      handle: "captain-morgan-original-spiced-200ml",
+      category: "RUM",
+      country: "🇻🇮 U.S. Virgin Islands",
+      composition: "🍹 Caribbean Rum with Spice & Natural Flavors",
+      type: "🍹 Spiced Rum",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Captain Morgan Original Spiced Rum 200 mL flask bottle, premium Caribbean rum with spice and other natural flavors at 35% ALC/VOL (70 Proof).",
+      priceRange: { minVariantPrice: { amount: "5.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-captain-morgan-spiced-200ml.webp", altText: "Captain Morgan Original Spiced Rum 200ml bottle with shot glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum19", title: "200ml Bottle", price: { amount: "5.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-20",
+      title: "Cruzan Coconut Rum - 750 mL",
+      handle: "cruzan-coconut-rum-750ml",
+      category: "RUM",
+      country: "🇻🇮 U.S. Virgin Islands",
+      composition: "🥥 St. Croix Rum & Natural Coconut Flavors",
+      type: "🍹 Coconut Flavored Rum",
+      badges: [{ label: "42 PROOF", score: "21% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Premium Cruzan Rum from the island of St. Croix infused with natural coconut flavors. 750 mL at 21% ALC./VOL. (42 Proof).",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-cruzan-coconut-750ml.webp", altText: "Cruzan Coconut Rum 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum20", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rum-21",
+      title: "Cruzan Strawberry Rum - 750 mL",
+      handle: "cruzan-strawberry-rum-750ml",
+      category: "RUM",
+      country: "🇻🇮 U.S. Virgin Islands",
+      composition: "🍓 St. Croix Rum & Natural Strawberry Flavors",
+      type: "🍹 Flavored Rum",
+      badges: [{ label: "42 PROOF", score: "21% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Premium St. Croix rum crafted with sweet natural strawberry flavors, supporting The Island Spirit Fund. 750 mL at 21% ALC./VOL. (42 Proof).",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rum-cruzan-strawberry-750ml.webp", altText: "Cruzan Strawberry Rum 750ml bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rum21", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -5371,6 +5504,101 @@ const READY_TO_ENJOY_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "3.49", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/rtd-big-sipz-strawberry-margarita-200ml.webp", altText: "Big Sipz Strawberry Margarita 200ml wine cocktail" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd20", title: "200ml Can", price: { amount: "3.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-21",
+      title: "Carpano Antica Formula Vermouth - 375 mL",
+      handle: "carpano-antica-formula-vermouth-375ml",
+      category: "READY_TO_ENJOY",
+      country: "🇮🇹 Italy",
+      composition: "🍷 Fortified Italian Vermouth, Botanicals & Madagascar Vanilla",
+      type: "🍷 Sweet Vermouth",
+      badges: [{ label: "33 PROOF", score: "16.5% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Antica Ricetta Vermouth Pregiato crafted in Turin, Italy since 1786 by Giuseppe B. Carpano. Product of Italy, numbered 375 mL bottle at 16.5% alc./vol. (33 Proof).",
+      priceRange: { minVariantPrice: { amount: "18.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-carpano-antica-formula-375ml.webp", altText: "Carpano Antica Formula Vermouth 375ml bottle with stemmed glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd21", title: "375ml Bottle", price: { amount: "18.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-22",
+      title: "Captain Morgan Long Island Iced Tea - 1.75 L",
+      handle: "captain-morgan-long-island-iced-tea",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍹 Caribbean Rum, Vodka, Triple Sec & Citrus",
+      type: "🍹 Ready-to-Serve Cocktail",
+      badges: [{ label: "34 PROOF", score: "17% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Captain's Cocktails Pour & Serve Long Island Iced Tea made with Caribbean rum, vodka, triple sec, citrus, natural flavors and caramel color. Just pour over ice. 17% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-captain-morgan-long-island-iced-tea.webp", altText: "Captain Morgan Long Island Iced Tea bottle with a rocks glass on ice" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd22", title: "1.75L Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-23",
+      title: "Captain Morgan Tropical Punch - 1.75 L",
+      handle: "captain-morgan-tropical-punch",
+      category: "READY_TO_ENJOY",
+      country: "🇵🇷 Puerto Rico",
+      composition: "🍍 Rum, Juicy Citrus & Tropical Fruit Flavors",
+      type: "🍹 Ready-to-Serve Cocktail",
+      badges: [{ label: "26 PROOF", score: "13% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Captain's Cocktails Pour & Serve Tropical Punch with juicy citrus and tropical fruit flavors crafted with rum produced in Ponce, Puerto Rico. Just pour over ice. 13% ALC./VOL.",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-captain-morgan-tropical-punch.webp", altText: "Captain Morgan Tropical Punch bottle with a rocks glass on ice" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd23", title: "1.75L Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-24",
+      title: "Chi-Chi's Orange Cream - 1.75 L",
+      handle: "chi-chis-orange-cream-175l",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍊 Vodka, Orange & Vanilla Creamy Blend",
+      type: "🍹 Ready-to-Drink Cocktail",
+      badges: [{ label: "25 PROOF", score: "12.5% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Perfectly blended for a smooth cocktail with a hint of orange, vanilla and creamy flavor made with vodka. Blend with ice. 1.75 L at 12.5% ALC./VOL. (25 Proof).",
+      priceRange: { minVariantPrice: { amount: "14.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-chi-chis-orange-cream-175l.webp", altText: "Chi-Chi's Orange Cream 1.75L bottle with tasting glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd24", title: "1.75L Bottle", price: { amount: "14.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-25",
+      title: "Jose Cuervo Golden Strawberry Margarita - 1.75 L",
+      handle: "jose-cuervo-golden-strawberry-margarita-175l",
+      category: "READY_TO_ENJOY",
+      country: "🇲🇽 Mexico / USA",
+      composition: "🍓 Jose Cuervo Tequila, Triple Sec Liqueur & Pure Agave Nectar",
+      type: "🍹 Ready-to-Serve Margarita",
+      badges: [{ label: "28 PROOF", score: "14% ABV" }],
+      batchLabel: "B5",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Jose Cuervo Golden Strawberry Margarita made with Jose Cuervo tequila, triple sec liqueur and pure agave nectar. 1.75 L at 14% ALC./VOL. (28 Proof).",
+      priceRange: { minVariantPrice: { amount: "21.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-jose-cuervo-golden-strawberry-margarita-175l.webp", altText: "Jose Cuervo Golden Strawberry Margarita 1.75L bottle with coupe glass" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd25", title: "1.75L Bottle", price: { amount: "21.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
