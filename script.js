@@ -1,5 +1,10 @@
 // Responsive optimized image catalog (assets/opt/<name>-<w>.{avif,webp})
-const WB_OPT_PRODUCTS = new Set("whiskey-johnnie-walker-black-label,whiskey-makers-mark-bourbon,whiskey-jim-beam-devils-cut,whiskey-knob-creek-smoked-maple,whiskey-jack-daniels-old-no7,whiskey-fireball-cinnamon,whiskey-blue-note-crossroads,whiskey-woodford-reserve-select,whiskey-bulleit-rye-12-years,whiskey-jameson-triple-distilled,whiskey-elijah-craig-1789,whiskey-four-roses-bourbon,whiskey-crown-royal-kc-edition,whiskey-dewars-white-label,whiskey-wild-turkey-101,whiskey-basil-hayden,whiskey-michters-us1,whiskey-evan-williams,whiskey-angels-envy,whiskey-larceny-small-batch,whiskey-crown-royal-apple,whiskey-crown-royal-deluxe,whiskey-jim-beam-175l,whiskey-jack-daniels-honey,whiskey-gentleman-jack,whiskey-knob-creek-9yr,whiskey-old-forester-100,whiskey-rittenhouse-rye,whiskey-glenfiddich-14,whiskey-bushmills-original,whiskey-monkey-shoulder,whiskey-chivas-regal-12,whiskey-hennessy-vs-cognac,whiskey-bakers-7-year,whiskey-bardstown-origin-high-wheat,whiskey-bardstown-origin-bottled-in-bond,whiskey-balcones-baby-blue,whiskey-balblair-15-year,whiskey-balcones-texas-pot-still,whiskey-backbone-bourbon-uncut,whiskey-bardstown-origin-toasted-cherry-rye,whiskey-2xo-american-oak-bourbon,whiskey-barrell-foundation-bourbon,whiskey-barrell-dovetail,whiskey-compass-box-artist-blend,whiskey-barrell-seagrass-rye,whiskey-widow-jane-baby-jane,whiskey-291-barrel-proof-colorado,whiskey-1792-small-batch-175l,whiskey-aberlour-12-year,whiskey-aberfeldy-12-year,whiskey-ancient-age-bourbon-175l,whiskey-1792-small-batch-bourbon,whiskey-1620-small-batch-bourbon,whiskey-ancient-age-bourbon-750ml,whiskey-angels-envy-triple-oak,whiskey-angels-envy-port-finish-375ml,whiskey-augusta-buckners-10-year,whiskey-augusta-old-route-8-year,whiskey-auchentoshan-american-oak,whiskey-backbone-decade-down-anniversary,whiskey-amaro-montenegro,whiskey-baileys-chocolate-irish-cream-750ml,whiskey-baileys-original-irish-cream-750ml,whiskey-10th-mountain-bourbon,whiskey-baileys-espresso-creme-750ml,whiskey-baileys-original-irish-cream-175l,whiskey-bb-dom-liqueur,whiskey-wild-turkey-american-honey-50ml,whiskey-wild-turkey-american-honey-375ml,whiskey-wild-turkey-american-honey-175l,whiskey-brothers-bond-straight-bourbon-750ml,whiskey-wild-turkey-american-honey-750ml,whiskey-broken-barrel-small-batch-bourbon-750ml,whiskey-buchanans-deluxe-12yr-scotch-750ml,whiskey-breckenridge-port-cask-finish-750ml,whiskey-brothers-bond-blended-rye-750ml,whiskey-breckenridge-px-cask-finish-750ml,whiskey-brothers-bond-cask-strength-750ml,whiskey-bunnahabhain-12yr-scotch-750ml,whiskey-buchanans-master-scotch-750ml,whiskey-bulleit-bourbon-175l,whiskey-bulleit-95-rye-375ml,whiskey-bulleit-95-rye-175l,whiskey-bulleit-bourbon-375ml,whiskey-bulleit-bourbon-750ml,whiskey-canadian-club-12yr-175l,whiskey-canadian-club-reserve-9yr-175l,whiskey-canadian-mist-175l,whiskey-canadian-club-reserve-9yr-750ml,whiskey-punchers-chance-bourbon-750ml,whiskey-canadian-club-12yr-750ml,whiskey-isaac-bowman-port-barrel-750ml,whiskey-bird-dog-blackberry-750ml,whiskey-bird-dog-peach-750ml,whiskey-bird-dog-peanut-butter-750ml,whiskey-bird-dog-strawberry-750ml,whiskey-black-maple-hill-bourbon-750ml,whiskey-black-maple-hill-rye-750ml,whiskey-black-velvet-canadian-175l,whiskey-blue-note-rye-750ml,whiskey-blue-note-juke-joint-750ml,whiskey-black-velvet-reserve-8yr,whiskey-boondocks-8yr-port-barrel-750ml,whiskey-blue-run-emerald-rye-750ml,whiskey-blackened-wes-henderson-bourbon-750ml,whiskey-bowmore-15yr-darkest-750ml,whiskey-bowman-brothers-small-batch-750ml,whiskey-benchmark-old-no-8-50ml,whiskey-basil-hayden-175l,whiskey-benchmark-old-no-8-750ml,whiskey-bradshaw-bourbon-750ml,whiskey-benriach-original-ten-750ml,whiskey-benriach-smoky-twelve-750ml,whiskey-benriach-the-twelve-750ml,whiskey-bird-dog-apple-750ml,whiskey-bib-and-tucker-6yr,whiskey-bernheim-original-7yr-wheat,whiskey-bird-dog-black-cherry-750ml,rum-malibu-black,rum-captain-morgan-spiced,rum-bacardi-rum-punch,rum-bacardi-gold-375ml,rum-bacardi-superior-white-50ml,rum-bacardi-gold-200ml,rum-blackheart-spiced,rum-arak-razzouk-750ml,rum-blue-chair-bay-banana-cream-375ml,rum-angostura-aromatic-bitters-4oz,rum-bumbu-xo,rum-blue-chair-bay-coconut-spiced-cream-750ml,rum-brugal-anejo-superior-750ml,rum-blackheart-spiced-50ml,beer-blue-moon-belgian-white,beer-budweiser-king-of-beers,beer-bud-light-12pack,beer-miller-lite-pilsner,beer-corona-extra,beer-coors-light,beer-michelob-ultra,beer-dos-equis-lager-especial,beer-guinness-extra-stout,beer-modelo-especial,beer-stella-artois-lager,beer-heineken-lager-12pack,beer-victoria-12pack,beer-busch-light-30pack,beer-yuengling-lager-12pack,beer-modelo-negra-12pack,beer-coors-banquet-12pack,beer-truly-hard-seltzer-citrus-12pack,beer-smirnoff-ice-neon-lemonade-12pack,vodka-absolut-swedish-vodka,vodka-grey-goose-france,beer-mikes-harder-party-pack-12pack,vodka-titos-handmade-vodka,vodka-deep-eddy,vodka-ciroc-snap-frost,vodka-new-amsterdam,vodka-smirnoff-no21,vodka-high-noon-black-cherry,vodka-absolut-swedish-vodka-200ml,vodka-absolut-swedish-vodka-175l,vodka-360-georgia-peach-750ml,vodka-absolut-citron-lemon-750ml,vodka-360-bing-cherry-750ml,vodka-360-american-vodka-175l,vodka-99-apples-50ml,vodka-99-watermelons-50ml,vodka-amarula-cream-liqueur-750ml,vodka-absolut-swedish-vodka-375ml,vodka-99-whipped-50ml,vodka-barin-premium-vodka,vodka-99-peaches-50ml,vodka-99-bananas-50ml,vodka-99-grapes-50ml,vodka-99-fruit-punch-50ml,vodka-burnetts-blue-raspberry,vodka-behind-bars,vodka-99-strawberries-50ml,vodka-burnetts-cherry,vodka-burnetts-strawberry-banana,vodka-burnetts-strawberry,vodka-burnetts-whipped-cream,vodka-barton-premium-375ml,wine-apothic-inferno-red,wine-kendall-jackson-chardonnay,wine-sutter-home-rose,wine-bota-box-california,wine-yellow-tail-shiraz,wine-josh-cellars-cabernet,wine-meiomi-pinot-noir,wine-barefoot-on-tap-moscato,wine-josh-cellars-chardonnay,wine-decoy-red-duckhorn,wine-la-marca-prosecco,wine-bota-box-pinot-grigio-3l,wine-barefoot-pinot-grigio,wine-cupcake-vineyards-moscato,wine-apothic-red-winemakers-blend,wine-la-crema-sonoma-chardonnay,wine-kim-crawford-sauvignon-blanc,gin-reserve,wine-boones-farm-blue-hawaiian-750ml,cat-gin,gin-aperol-aperitivo-liqueur-750ml,gin-absente-absinthe-refined-750ml,gin-aperol-aperitivo-liqueur-375ml,gin-aviation-american-gin-750ml,gin-hendricks-750ml,gin-barton-london-extra-dry-375ml,gin-tanqueray-london-dry-750ml,gin-brokers-london-dry-750ml,gin-bombay-sapphire-london-dry-750ml,gin-burnetts-london-dry,gin-beefeater-london-dry-750ml,gin-beefeater-london-dry-175l,gin-bluecoat-american-dry,gin-cadenheads-old-raj-dry-700ml,gin-booths-london-dry-175l,gin-builders-botanical-750ml,gin-bombay-sapphire-london-dry-175l,gin-boodles-british-london-dry-750ml,gin-brooklyn-small-batch-750ml,tequila-sauza-gold,tequila-espolon-blanco,tequila-casamigos-blanco,tequila-patron-reposado,tequila-1800-blanco,tequila-jose-cuervo-silver,tequila-hornitos-plata,tequila-cazadores-reposado,tequila-adictivo-anejo-750ml,tequila-olmeca-altos-anejo-750ml,tequila-olmeca-altos-plata-750ml,tequila-olmeca-altos-reposado-750ml,tequila-asombroso-la-rosa-reposado-750ml,tequila-adictivo-reposado-750ml,tequila-alma-del-jaguar-anejo-750ml,tequila-arette-artesanal-suave-anejo-750ml,tequila-alma-del-jaguar-blanco-750ml,tequila-amatitena-reposado-750ml,tequila-arette-artesanal-suave-blanco-750ml,tequila-arette-reposado-1l,tequila-artenom-seleccion-1579-blanco-750ml,tequila-arette-blanco-1l,tequila-arette-artesanal-suave-reposado-750ml,tequila-100-anos-reposado-750ml,tequila-4-copas-organic-blanco-750ml,tequila-818-anejo-750ml,tequila-818-blanco-750ml,tequila-camarena-silver-200ml,tequila-1800-blanco-375ml,tequila-1800-reposado-375ml,tequila-calirosa-anejo,tequila-camarena-reposado-375ml,tequila-camarena-silver-375ml,tequila-cabo-wabo-reposado-750ml,tequila-cabo-wabo-blanco-750ml,rtd-artigiano-bellini-mango-750ml,tequila-camarena-reposado-200ml,rtd-artigiano-bellini-peach-750ml,rtd-artigiano-bellini-strawberry-750ml,rtd-bacardi-island-punch-175l,rtd-1800-ultimate-margarita-strawberry-175l,rtd-buzzballz-lemon-tea-200ml,rtd-1800-ultimate-margarita-blood-orange-175l,rtd-1800-ultimate-margarita-pineapple-175l,rtd-big-sipz-classic-lime-margarita-200ml,rtd-big-sipz-chocolate-martini-200ml,rtd-bartenders-hot-sex-cocktail-750ml,rtd-bartenders-strong-iced-tea,rtd-buzzballz-lime-rita-200ml,rtd-buzzballz-strawberry-rita-200ml,rtd-buzzballz-chili-mango-200ml,rtd-buzzballz-cookie-nookie-200ml,rtd-buzzballz-choc-tease-200ml,rtd-buzzballz-berry-cherry-limeade-200ml,rtd-big-sipz-purple-punch-200ml,rtd-big-sipz-strawberry-margarita-200ml,beyond-berentzen-apple-liqueur-750ml,beyond-bitter-truth-apricot-liqueur-750ml,beyond-bitter-truth-elderflower-liqueur-750ml,beyond-campari-bitter-375ml,beyond-campari-bitter-750ml,beyond-bitter-truth-grapefruit-bitters-200ml,beyond-bitter-truth-orange-bitters-200ml,beyond-bitter-truth-aromatic-bitters-200ml,cat-whiskey-lux".split(","));
+const WB_OPT_PRODUCTS_STR = "whiskey-johnnie-walker-black-label,whiskey-makers-mark-bourbon,whiskey-jim-beam-devils-cut,whiskey-knob-creek-smoked-maple,whiskey-jack-daniels-old-no7,whiskey-fireball-cinnamon,whiskey-blue-note-crossroads,whiskey-woodford-reserve-select,whiskey-bulleit-rye-12-years,whiskey-jameson-triple-distilled,whiskey-elijah-craig-1789,whiskey-four-roses-bourbon,whiskey-crown-royal-kc-edition,whiskey-dewars-white-label,whiskey-wild-turkey-101,whiskey-basil-hayden,whiskey-michters-us1,whiskey-evan-williams,whiskey-angels-envy,whiskey-larceny-small-batch,whiskey-crown-royal-apple,whiskey-crown-royal-deluxe,whiskey-jim-beam-175l,whiskey-jack-daniels-honey,whiskey-gentleman-jack,whiskey-knob-creek-9yr,whiskey-old-forester-100,whiskey-rittenhouse-rye,whiskey-glenfiddich-14,whiskey-bushmills-original,whiskey-monkey-shoulder,whiskey-chivas-regal-12,whiskey-hennessy-vs-cognac,whiskey-bakers-7-year,whiskey-bardstown-origin-high-wheat,whiskey-bardstown-origin-bottled-in-bond,whiskey-balcones-baby-blue,whiskey-balblair-15-year,whiskey-balcones-texas-pot-still,whiskey-backbone-bourbon-uncut,whiskey-bardstown-origin-toasted-cherry-rye,whiskey-2xo-american-oak-bourbon,whiskey-barrell-foundation-bourbon,whiskey-barrell-dovetail,whiskey-compass-box-artist-blend,whiskey-barrell-seagrass-rye,whiskey-widow-jane-baby-jane,whiskey-291-barrel-proof-colorado,whiskey-1792-small-batch-175l,whiskey-aberlour-12-year,whiskey-aberfeldy-12-year,whiskey-ancient-age-bourbon-175l,whiskey-1792-small-batch-bourbon,whiskey-1620-small-batch-bourbon,whiskey-ancient-age-bourbon-750ml,whiskey-angels-envy-triple-oak,whiskey-angels-envy-port-finish-375ml,whiskey-augusta-buckners-10-year,whiskey-augusta-old-route-8-year,whiskey-auchentoshan-american-oak,whiskey-backbone-decade-down-anniversary,whiskey-amaro-montenegro,whiskey-baileys-chocolate-irish-cream-750ml,whiskey-baileys-original-irish-cream-750ml,whiskey-10th-mountain-bourbon,whiskey-baileys-espresso-creme-750ml,whiskey-baileys-original-irish-cream-175l,whiskey-bb-dom-liqueur,whiskey-wild-turkey-american-honey-50ml,whiskey-wild-turkey-american-honey-375ml,whiskey-wild-turkey-american-honey-175l,whiskey-brothers-bond-straight-bourbon-750ml,whiskey-wild-turkey-american-honey-750ml,whiskey-broken-barrel-small-batch-bourbon-750ml,whiskey-buchanans-deluxe-12yr-scotch-750ml,whiskey-breckenridge-port-cask-finish-750ml,whiskey-brothers-bond-blended-rye-750ml,whiskey-breckenridge-px-cask-finish-750ml,whiskey-brothers-bond-cask-strength-750ml,whiskey-bunnahabhain-12yr-scotch-750ml,whiskey-buchanans-master-scotch-750ml,whiskey-bulleit-bourbon-175l,whiskey-bulleit-95-rye-375ml,whiskey-bulleit-95-rye-175l,whiskey-bulleit-bourbon-375ml,whiskey-bulleit-bourbon-750ml,whiskey-canadian-club-12yr-175l,whiskey-canadian-club-reserve-9yr-175l,whiskey-canadian-mist-175l,whiskey-canadian-club-reserve-9yr-750ml,whiskey-punchers-chance-bourbon-750ml,whiskey-canadian-club-12yr-750ml,whiskey-isaac-bowman-port-barrel-750ml,whiskey-bird-dog-blackberry-750ml,whiskey-bird-dog-peach-750ml,whiskey-bird-dog-peanut-butter-750ml,whiskey-bird-dog-strawberry-750ml,whiskey-black-maple-hill-bourbon-750ml,whiskey-black-maple-hill-rye-750ml,whiskey-black-velvet-canadian-175l,whiskey-blue-note-rye-750ml,whiskey-blue-note-juke-joint-750ml,whiskey-black-velvet-reserve-8yr,whiskey-boondocks-8yr-port-barrel-750ml,whiskey-blue-run-emerald-rye-750ml,whiskey-blackened-wes-henderson-bourbon-750ml,whiskey-bowmore-15yr-darkest-750ml,whiskey-bowman-brothers-small-batch-750ml,whiskey-benchmark-old-no-8-50ml,whiskey-basil-hayden-175l,whiskey-benchmark-old-no-8-750ml,whiskey-bradshaw-bourbon-750ml,whiskey-benriach-original-ten-750ml,whiskey-benriach-smoky-twelve-750ml,whiskey-benriach-the-twelve-750ml,whiskey-bird-dog-apple-750ml,whiskey-bib-and-tucker-6yr,whiskey-bernheim-original-7yr-wheat,whiskey-bird-dog-black-cherry-750ml,rum-malibu-black,rum-captain-morgan-spiced,rum-bacardi-rum-punch,rum-bacardi-gold-375ml,rum-bacardi-superior-white-50ml,rum-bacardi-gold-200ml,rum-blackheart-spiced,rum-arak-razzouk-750ml,rum-blue-chair-bay-banana-cream-375ml,rum-angostura-aromatic-bitters-4oz,rum-bumbu-xo,rum-blue-chair-bay-coconut-spiced-cream-750ml,rum-brugal-anejo-superior-750ml,rum-blackheart-spiced-50ml,beer-blue-moon-belgian-white,beer-budweiser-king-of-beers,beer-bud-light-12pack,beer-miller-lite-pilsner,beer-corona-extra,beer-coors-light,beer-michelob-ultra,beer-dos-equis-lager-especial,beer-guinness-extra-stout,beer-modelo-especial,beer-stella-artois-lager,beer-heineken-lager-12pack,beer-victoria-12pack,beer-busch-light-30pack,beer-yuengling-lager-12pack,beer-modelo-negra-12pack,beer-coors-banquet-12pack,beer-truly-hard-seltzer-citrus-12pack,beer-smirnoff-ice-neon-lemonade-12pack,vodka-absolut-swedish-vodka,vodka-grey-goose-france,beer-mikes-harder-party-pack-12pack,vodka-titos-handmade-vodka,vodka-deep-eddy,vodka-ciroc-snap-frost,vodka-new-amsterdam,vodka-smirnoff-no21,vodka-high-noon-black-cherry,vodka-absolut-swedish-vodka-200ml,vodka-absolut-swedish-vodka-175l,vodka-360-georgia-peach-750ml,vodka-absolut-citron-lemon-750ml,vodka-360-bing-cherry-750ml,vodka-360-american-vodka-175l,vodka-99-apples-50ml,vodka-99-watermelons-50ml,vodka-amarula-cream-liqueur-750ml,vodka-absolut-swedish-vodka-375ml,vodka-99-whipped-50ml,vodka-barin-premium-vodka,vodka-99-peaches-50ml,vodka-99-bananas-50ml,vodka-99-grapes-50ml,vodka-99-fruit-punch-50ml,vodka-burnetts-blue-raspberry,vodka-behind-bars,vodka-99-strawberries-50ml,vodka-burnetts-cherry,vodka-burnetts-strawberry-banana,vodka-burnetts-strawberry,vodka-burnetts-whipped-cream,vodka-barton-premium-375ml,wine-apothic-inferno-red,wine-kendall-jackson-chardonnay,wine-sutter-home-rose,wine-bota-box-california,wine-yellow-tail-shiraz,wine-josh-cellars-cabernet,wine-meiomi-pinot-noir,wine-barefoot-on-tap-moscato,wine-josh-cellars-chardonnay,wine-decoy-red-duckhorn,wine-la-marca-prosecco,wine-bota-box-pinot-grigio-3l,wine-barefoot-pinot-grigio,wine-cupcake-vineyards-moscato,wine-apothic-red-winemakers-blend,wine-la-crema-sonoma-chardonnay,wine-kim-crawford-sauvignon-blanc,gin-reserve,wine-boones-farm-blue-hawaiian-750ml,cat-gin,gin-aperol-aperitivo-liqueur-750ml,gin-absente-absinthe-refined-750ml,gin-aperol-aperitivo-liqueur-375ml,gin-aviation-american-gin-750ml,gin-hendricks-750ml,gin-barton-london-extra-dry-375ml,gin-tanqueray-london-dry-750ml,gin-brokers-london-dry-750ml,gin-bombay-sapphire-london-dry-750ml,gin-burnetts-london-dry,gin-beefeater-london-dry-750ml,gin-beefeater-london-dry-175l,gin-bluecoat-american-dry,gin-cadenheads-old-raj-dry-700ml,gin-booths-london-dry-175l,gin-builders-botanical-750ml,gin-bombay-sapphire-london-dry-175l,gin-boodles-british-london-dry-750ml,gin-brooklyn-small-batch-750ml,tequila-sauza-gold,tequila-espolon-blanco,tequila-casamigos-blanco,tequila-patron-reposado,tequila-1800-blanco,tequila-jose-cuervo-silver,tequila-hornitos-plata,tequila-cazadores-reposado,tequila-adictivo-anejo-750ml,tequila-olmeca-altos-anejo-750ml,tequila-olmeca-altos-plata-750ml,tequila-olmeca-altos-reposado-750ml,tequila-asombroso-la-rosa-reposado-750ml,tequila-adictivo-reposado-750ml,tequila-alma-del-jaguar-anejo-750ml,tequila-arette-artesanal-suave-anejo-750ml,tequila-alma-del-jaguar-blanco-750ml,tequila-amatitena-reposado-750ml,tequila-arette-artesanal-suave-blanco-750ml,tequila-arette-reposado-1l,tequila-artenom-seleccion-1579-blanco-750ml,tequila-arette-blanco-1l,tequila-arette-artesanal-suave-reposado-750ml,tequila-100-anos-reposado-750ml,tequila-4-copas-organic-blanco-750ml,tequila-818-anejo-750ml,tequila-818-blanco-750ml,tequila-camarena-silver-200ml,tequila-1800-blanco-375ml,tequila-1800-reposado-375ml,tequila-calirosa-anejo,tequila-camarena-reposado-375ml,tequila-camarena-silver-375ml,tequila-cabo-wabo-reposado-750ml,tequila-cabo-wabo-blanco-750ml,rtd-artigiano-bellini-mango-750ml,tequila-camarena-reposado-200ml,rtd-artigiano-bellini-peach-750ml,rtd-artigiano-bellini-strawberry-750ml,rtd-bacardi-island-punch-175l,rtd-1800-ultimate-margarita-strawberry-175l,rtd-buzzballz-lemon-tea-200ml,rtd-1800-ultimate-margarita-blood-orange-175l,rtd-1800-ultimate-margarita-pineapple-175l,rtd-big-sipz-classic-lime-margarita-200ml,rtd-big-sipz-chocolate-martini-200ml,rtd-bartenders-hot-sex-cocktail-750ml,rtd-bartenders-strong-iced-tea,rtd-buzzballz-lime-rita-200ml,rtd-buzzballz-strawberry-rita-200ml,rtd-buzzballz-chili-mango-200ml,rtd-buzzballz-cookie-nookie-200ml,rtd-buzzballz-choc-tease-200ml,rtd-buzzballz-berry-cherry-limeade-200ml,rtd-big-sipz-purple-punch-200ml,rtd-big-sipz-strawberry-margarita-200ml,beyond-berentzen-apple-liqueur-750ml,beyond-bitter-truth-apricot-liqueur-750ml,beyond-bitter-truth-elderflower-liqueur-750ml,beyond-campari-bitter-375ml,beyond-campari-bitter-750ml,beyond-bitter-truth-grapefruit-bitters-200ml,beyond-bitter-truth-orange-bitters-200ml,beyond-bitter-truth-aromatic-bitters-200ml,cat-whiskey-lux";
+let WB_OPT_PRODUCTS_SET = null;
+function getWbOptProducts() {
+  if (!WB_OPT_PRODUCTS_SET) WB_OPT_PRODUCTS_SET = new Set(WB_OPT_PRODUCTS_STR.split(","));
+  return WB_OPT_PRODUCTS_SET;
+}
 const WB_OPT_DIMS = { "gin-reserve": [800, 800, 768], "cat-gin": [447, 800, 447], "cat-whiskey-lux": [800, 447, 768] };
 
 function wbImgBase(url) {
@@ -8,7 +13,7 @@ function wbImgBase(url) {
   const m = clean.match(/^assets\/([^/]+)\.webp$/i);
   if (!m) return null;
   const base = m[1];
-  return WB_OPT_PRODUCTS.has(base) ? base : null;
+  return getWbOptProducts().has(base) ? base : null;
 }
 
 function wbImgDims(base) {
@@ -409,20 +414,23 @@ window.handleWishlistToggle = function(handle, variantId) {
 // Page Specific Route Logics
 function handleIndexPage() {
   try {
-    // Bind Category Filter Tabs & Chamfer Cards to redirect to category.html
-    const categoryTabs = document.querySelectorAll(".category-tab");
-    categoryTabs.forEach((tab) => {
-      tab.addEventListener("click", (e) => {
+    // Delegated listener for Category Filter Tabs & Chamfer Cards
+    const container = document.getElementById("expressions") || document;
+    if (container.dataset.boundIndexCats === "true") return;
+    if (container.dataset) container.dataset.boundIndexCats = "true";
+
+    container.addEventListener("click", (e) => {
+      const tab = e.target.closest(".category-tab");
+      if (tab) {
         e.preventDefault();
         e.stopPropagation();
         const cat = tab.getAttribute("data-category");
         window.location.href = `category.html?category=${cat}`;
-      });
-    });
+        return;
+      }
 
-    const categoryCards = document.querySelectorAll(".category-card");
-    categoryCards.forEach((card) => {
-      card.addEventListener("click", (e) => {
+      const card = e.target.closest(".category-card");
+      if (card) {
         if (e.target.closest(".whiskey-card-action-btn, .whiskey-card-quick-actions, a, button")) {
           return;
         }
@@ -430,7 +438,7 @@ function handleIndexPage() {
         e.stopPropagation();
         const cat = card.getAttribute("data-category-card");
         window.location.href = `category.html?category=${cat}`;
-      });
+      }
     });
   } catch (error) {
     console.error("Failed to bind category cards:", error);
@@ -503,7 +511,7 @@ function initFilterRedirections() {
   const staffPickBtn = document.getElementById("filter-staff-pick");
   const newArrivalsBtn = document.getElementById("filter-new-arrivals");
   const onSaleBtn = document.getElementById("filter-on-sale");
-  const dropdownItems = document.querySelectorAll(".price-dropdown-item");
+  const priceDropdown = document.getElementById("price-dropdown");
 
   if (staffPickBtn) {
     staffPickBtn.addEventListener("click", (e) => {
@@ -526,14 +534,16 @@ function initFilterRedirections() {
     });
   }
 
-  dropdownItems.forEach((item) => {
-    item.addEventListener("click", (e) => {
+  if (priceDropdown) {
+    priceDropdown.addEventListener("click", (e) => {
+      const item = e.target.closest(".price-dropdown-item");
+      if (!item) return;
       e.preventDefault();
       e.stopPropagation();
       const range = item.getAttribute("data-price-range") || "all";
       window.location.href = `category.html?price=${range}`;
     });
-  });
+  }
 }
 
 // Ultra-Fast Scroll Reveal Animations with Generous Margin (350px) for Zero Perceived Lag
@@ -560,21 +570,11 @@ function initRevealAnimations() {
     threshold: 0.01
   });
 
-  const winHeight = window.innerHeight || 800;
-  const immediateReveal = [];
-  const deferredObserve = [];
-  revealElements.forEach((el) => {
-    const rect = el.getBoundingClientRect();
-    if (rect.top <= winHeight + 350) {
-      immediateReveal.push(el);
-    } else {
-      deferredObserve.push(el);
-    }
+  // Observe asynchronously via IntersectionObserver without synchronous getBoundingClientRect() forced reflow
+  requestAnimationFrame(() => {
+    revealElements.forEach((el) => observer.observe(el));
+    document.documentElement.classList.add("reveal-init");
   });
-  immediateReveal.forEach((el) => el.classList.add("is-revealed"));
-  deferredObserve.forEach((el) => observer.observe(el));
-
-  document.documentElement.classList.add("reveal-init");
 }
 
 // Mobile Menu Drawer Handler for Instant Tactile Navigation
@@ -601,11 +601,11 @@ function initMobileMenu() {
     toggle();
   });
 
-  // Close when clicking internal navigation links in drawer
-  drawer.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => {
+  // Close when clicking internal navigation links in drawer (delegated)
+  drawer.addEventListener("click", (e) => {
+    if (e.target.closest("a")) {
       toggle(false);
-    });
+    }
   });
 
   // Close when clicking outside
@@ -681,9 +681,13 @@ function initHeroTransitions() {
     cachedHeroWidth = rect.width || window.innerWidth;
   };
 
-  requestAnimationFrame(updateHeroDimensions);
+  let heroDimsMeasured = false;
+  const ensureHeroDimensions = () => {
+    if (!heroDimsMeasured) { heroDimsMeasured = true; updateHeroDimensions(); }
+  };
+  heroSection.addEventListener("mouseenter", ensureHeroDimensions, { once: true, passive: true });
+  window.addEventListener("scroll", ensureHeroDimensions, { once: true, passive: true });
   window.addEventListener("resize", updateHeroDimensions, { passive: true });
-  updateHeroDimensions();
 
   // 2. Event-Driven Mouse Spotlight & 3D Depth (Only on Desktop with Fine Pointer)
   if (isFinePointer) {
@@ -958,7 +962,6 @@ function initVisitTransitions() {
       }
     };
     window.addEventListener("resize", updateBannerDimensions, { passive: true });
-    updateBannerDimensions();
 
     function updateVisitPhysics() {
       if (!isVisitVisible || isReducedMotion()) {
@@ -1455,60 +1458,54 @@ function initAgeGate() {
   }
 }
 
-// Global initialization
-window.addEventListener("DOMContentLoaded", () => {
-  // 0. Initialize Mandatory 21+ Age Gate
+// Cooperative main-thread yield helper to prevent long tasks (>50ms)
+function yieldToMain() {
+  if (typeof window !== "undefined" && window.scheduler && typeof window.scheduler.yield === "function") {
+    return window.scheduler.yield();
+  }
+  return new Promise((resolve) => setTimeout(resolve, 0));
+}
+
+// Global initialization broken into small non-blocking tasks
+window.addEventListener("DOMContentLoaded", async () => {
+  // 0. Critical interaction & Hero entrance
   initAgeGate();
-
-  // 1. Initialize Instant Smooth Anchor Navigation
-  initSmoothAnchorNavigation();
-
-  // 1b. Initialize Instant Page-to-Page Prefetching
-  initInstantPagePrefetch();
-
-  // 2. Initialize Wishlist & Cart
-  Cart.init();
-
-  // 2b. Initialize Mobile Navigation Menu
-  initMobileMenu();
-
-  // 3. Initialize Reveal Animations
-  initRevealAnimations();
-
-  // 3b. Initialize Hero Transitions
   initHeroTransitions();
 
-  // 3c. Initialize Collection Transitions
-  initCollectionTransitions();
+  await yieldToMain();
 
-  // 3d. Initialize Visit Transitions
-  initVisitTransitions();
-
-  // 4. Initialize About Toggle
+  // 1. Navigation, Wishlist & UI controls
+  initMobileMenu();
+  Cart.init();
+  initSmoothAnchorNavigation();
   initAboutToggle();
-
-  // 4b. Initialize Price Filter Dropdown
   initPriceFilterDropdown();
-
-  // 4c. Initialize Filter Redirections
   initFilterRedirections();
 
-  // 5. Render Lucide icons
-  if (window.lucide) {
-    window.lucide.createIcons();
-  }
+  await yieldToMain();
 
-  // 6. Run page-specific logic
-  const isCategoryPage = window.location.pathname.includes("category.html") || window.location.pathname.includes("/category");
-  const isProductPage = window.location.pathname.includes("product.html") || window.location.pathname.includes("/product");
-  const isVisitPage = window.location.pathname.includes("visit.html") || window.location.pathname.includes("/visit");
+  // 2. Page-specific route handlers & scroll/pointer transitions
+  const pathName = window.location.pathname;
+  const isCategoryPage = pathName.includes("category.html") || pathName.includes("/category");
+  const isProductPage = pathName.includes("product.html") || pathName.includes("/product");
+  const isVisitPage = pathName.includes("visit.html") || pathName.includes("/visit");
 
   if (isCategoryPage) {
     if (typeof window.handleCategoryPage === "function") window.handleCategoryPage();
   } else if (isProductPage) {
     if (typeof window.handleProductPage === "function") window.handleProductPage();
   } else if (!isVisitPage) {
-    // default to index
     handleIndexPage();
+  }
+
+  initRevealAnimations();
+  initCollectionTransitions();
+  initVisitTransitions();
+
+  // 3. Defer non-critical link prefetching until browser idle
+  if (typeof window.requestIdleCallback === "function") {
+    window.requestIdleCallback(() => initInstantPagePrefetch(), { timeout: 1500 });
+  } else {
+    setTimeout(initInstantPagePrefetch, 150);
   }
 });
