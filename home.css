@@ -1,4 +1,19 @@
 /* Home Page Stylesheet (index.html only) */
+#about {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 380px;
+}
+
+#expressions {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1200px;
+}
+
+#visit {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1200px;
+}
+
 /* About Section Custom Sizing & Upward Alignment */
 #about {
   padding-top: 4.5rem !important;

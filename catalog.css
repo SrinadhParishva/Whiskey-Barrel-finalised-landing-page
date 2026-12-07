@@ -96,7 +96,9 @@ section#category-hero-banner + section#expressions {
               box-shadow 0.45s ease,
               background-color 0.4s ease !important;
   animation: productCardCascade 0.5s cubic-bezier(0.16, 1, 0.3, 1) backwards;
-  animation-delay: calc(var(--prod-index, 0) * 45ms);
+  animation-delay: calc(min(var(--prod-index, 0), 12) * 35ms);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 440px;
   position: relative !important;
 }
 

@@ -425,7 +425,7 @@ function createWineProductCardHTML(p, priceStr, image, ratingBadge, customTags, 
           <span class="product-card-batch-badge" aria-label="Batch ${p.batchLabel}">${p.batchLabel}</span>
         ` : ""}
         <a href="product.html?handle=${p.handle}" onclick="openProductQuickView('${p.handle}', event)" class="h-full w-full block relative z-10 overflow-hidden" aria-label="${p.title}">
-          ${image ? wbResponsiveImg(image.url, "wine-card-img", image.altText ?? p.title, "(max-width: 640px) 46vw, (max-width: 1024px) 30vw, 260px", 'loading="lazy" decoding="async"') : `
+          ${image ? wbResponsiveImg(image.url, "wine-card-img", image.altText ?? p.title, "(max-width: 640px) 46vw, (max-width: 1024px) 30vw, 260px", index < 2 ? 'decoding="async" fetchpriority="high"' : (index < 4 ? 'decoding="async"' : 'loading="lazy" decoding="async" fetchpriority="low"')) : `
             <div class="flex h-full items-center justify-center text-xs text-[#78716c]">
               No image
             </div>
@@ -808,8 +808,10 @@ async function handleCategoryPage() {
   };
 
   let currentCategoryProducts = [];
+  let activeRenderToken = 0;
 
   const filterAndRenderProducts = (filteredList) => {
+    const token = ++activeRenderToken;
     window.activeCategoryProducts = Array.isArray(filteredList) ? filteredList : [];
     if (!productsGrid) return;
     if (productsLoading) productsLoading.classList.add("hidden");
@@ -828,10 +830,30 @@ async function handleCategoryPage() {
 
     productsEmpty?.classList.add("hidden");
     productsGrid.classList.remove("hidden");
-    productsGrid.innerHTML = filteredList.map((product, idx) => createProductCardHTML(product, idx)).join("");
-    if (window.lucide) {
-      window.lucide.createIcons({ root: productsGrid });
+
+    const FIRST_CHUNK = 16;
+    const BATCH_SIZE = 24;
+    if (filteredList.length <= FIRST_CHUNK) {
+      productsGrid.innerHTML = filteredList.map((product, idx) => createProductCardHTML(product, idx)).join("");
+      return;
     }
+
+    productsGrid.innerHTML = filteredList.slice(0, FIRST_CHUNK).map((product, idx) => createProductCardHTML(product, idx)).join("");
+    let offset = FIRST_CHUNK;
+    const appendBatch = () => {
+      if (token !== activeRenderToken || offset >= filteredList.length) return;
+      const end = Math.min(offset + BATCH_SIZE, filteredList.length);
+      let chunkHtml = "";
+      for (let i = offset; i < end; i++) {
+        chunkHtml += createProductCardHTML(filteredList[i], i);
+      }
+      productsGrid.insertAdjacentHTML("beforeend", chunkHtml);
+      offset = end;
+      if (offset < filteredList.length) {
+        setTimeout(appendBatch, 0);
+      }
+    };
+    setTimeout(appendBatch, 0);
   };
 
   const renderCategory = (catKey, updateUrl = false) => {

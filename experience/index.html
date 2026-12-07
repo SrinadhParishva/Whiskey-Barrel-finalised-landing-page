@@ -11,12 +11,26 @@
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z5BYZYPMKQ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-Z5BYZYPMKQ', window.self !== window.top ? { send_page_view: false } : {});
+    (function(){
+      var loaded = false;
+      function loadGtag(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-Z5BYZYPMKQ';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){
+        window.addEventListener(ev, loadGtag, { once: true, passive: true });
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGtag, 6000); }, { once: true });
+    })();
   </script>
   <link rel="preload" as="image" href="assets/opt/hero_storefront_night-768.avif" type="image/avif" media="(max-width: 768px)" fetchpriority="high">
   <link rel="preload" as="image" href="assets/opt/hero_storefront_night-1600.avif" type="image/avif" media="(min-width: 769px)" fetchpriority="high">

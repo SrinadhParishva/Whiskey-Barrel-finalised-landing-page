@@ -11,12 +11,26 @@
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
   <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Z5BYZYPMKQ"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-Z5BYZYPMKQ');
+    (function(){
+      var loaded = false;
+      function loadGtag(){
+        if (loaded) return;
+        loaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-Z5BYZYPMKQ';
+        document.head.appendChild(s);
+      }
+      ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){
+        window.addEventListener(ev, loadGtag, { once: true, passive: true });
+      });
+      window.addEventListener('load', function(){ setTimeout(loadGtag, 6000); }, { once: true });
+    })();
   </script>
 
   <!-- Google Fonts (Non-render-blocking Asynchronous Load) -->

@@ -1547,6 +1547,7 @@ footer {
 
 
 /* ==================== MANDATORY 21+ AGE VERIFICATION MODAL ==================== */
+html:not(.wb-age-verified) body,
 body.age-gate-locked {
   overflow: hidden !important;
 }

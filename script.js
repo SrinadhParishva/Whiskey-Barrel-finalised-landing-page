@@ -1272,10 +1272,10 @@ function initAgeGate() {
     modal.style.display = 'flex';
     switchView(viewDenied);
   } else {
-    // First visit / unverified: display modal & lock scroll
-    document.body.classList.add('age-gate-locked');
-    modal.style.display = 'flex';
-    switchView(viewQuestion);
+    // First visit / unverified: modal and initial view are visible by CSS default without forcing synchronous reflow
+    if (!document.body.classList.contains('age-gate-locked')) {
+      document.body.classList.add('age-gate-locked');
+    }
   }
 
   // YES button clicked -> Require user to enter Date of Birth (2-step verification)
