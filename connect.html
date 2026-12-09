@@ -29,12 +29,12 @@
   <!-- Google tag (gtag.js) - Deferred off critical path while preserving dataLayer queue -->
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
     gtag('config', 'G-Z5BYZYPMKQ');
-    (function(){
+    (function () {
       var loaded = false;
-      function loadGtag(){
+      function loadGtag() {
         if (loaded) return;
         loaded = true;
         var s = document.createElement('script');
@@ -42,31 +42,424 @@
         s.src = 'https://www.googletagmanager.com/gtag/js?id=G-Z5BYZYPMKQ';
         document.head.appendChild(s);
       }
-      ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){
+      ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(function (ev) {
         window.addEventListener(ev, loadGtag, { once: true, passive: true });
       });
-      window.addEventListener('load', function(){ setTimeout(loadGtag, 6000); }, { once: true });
+      window.addEventListener('load', function () { setTimeout(loadGtag, 4500); }, { once: true });
     })();
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    rel="preload"
+  <link rel="preload"
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
-    as="style"
-    onload="this.onload=null;this.rel='stylesheet'">
+    as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
   </noscript>
 
   <!-- Critical Above-the-Fold CSS -->
-  <style id="critical-css">:root{--wb-black: #000000;--wb-dark: #111111;--wb-surface: #14110e;--wb-surface-hover: #1b1612;--wb-gold: #D4A24D;--wb-gold-soft: #e6bf78;--wb-gold-border: rgba(212,162,77,.28);--wb-gold-border-bright: rgba(212,162,77,.72);--wb-white: #FFFFFF;--wb-ivory: #f5efe6;--wb-muted: #b3a89a;--wb-font-display: "Cormorant Garamond",Georgia,serif;--wb-font-sans: "Hanken Grotesk","Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--wb-ease: cubic-bezier(.16,1,.3,1)}*,*:before,*:after{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;background-color:var(--wb-black);color:var(--wb-white);font-family:var(--wb-font-sans);-webkit-font-smoothing:antialiased}body{min-height:100vh;background:radial-gradient(ellipse 80% 50% at 50% 0%,rgba(212,162,77,.14) 0%,transparent 60%),radial-gradient(ellipse 65% 45% at 50% 100%,rgba(212,162,77,.08) 0%,transparent 65%),linear-gradient(180deg,var(--wb-black) 0%,var(--wb-dark) 48%,#070605 100%);color:var(--wb-ivory);line-height:1.6}a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer}.connect-topbar{position:sticky;top:0;z-index:40;background:#080706d1;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(212,162,77,.18)}.connect-topbar-inner{max-width:1200px;margin:0 auto;padding:.9rem 1.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}.connect-topbar-brand{display:inline-flex;align-items:center;gap:.75rem}.connect-topbar-logo{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid rgba(212,162,77,.55)}.connect-topbar-name{font-family:var(--wb-font-sans);font-size:.84rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--wb-white)}.connect-topbar-back{display:inline-flex;align-items:center;gap:.5rem;padding:.5rem 1rem;border-radius:9999px;border:1px solid rgba(212,162,77,.35);background:#14110eb3;color:var(--wb-gold-soft);font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;transition:all .25s var(--wb-ease)}.connect-topbar-back:hover{border-color:var(--wb-gold);background:#d4a24d24;color:var(--wb-white);transform:translateY(-1px)}.connect-main{max-width:1200px;margin:0 auto;padding:3.25rem 1.5rem 4.5rem}.connect-hero{text-align:center;max-width:720px;margin:0 auto 3.5rem;animation:connectFadeUp .65s var(--wb-ease) both}.connect-logo-emblem{width:96px;height:96px;margin:0 auto 1.35rem;border-radius:50%;padding:4px;background:linear-gradient(135deg,#d4a24de6,#d4a24d33);box-shadow:0 12px 34px #000c,0 0 28px #d4a24d3d}.connect-logo-emblem img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}.connect-brand-title{font-family:var(--wb-font-display);font-size:clamp(2.1rem,4.5vw,3.1rem);font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--wb-white);line-height:1.1}.connect-brand-tagline{margin-top:.55rem;font-size:.92rem;font-weight:500;letter-spacing:.08em;color:var(--wb-gold)}.connect-divider{width:72px;height:1px;margin:1.85rem auto;background:linear-gradient(90deg,transparent,var(--wb-gold),transparent)}.connect-intro-heading{font-size:.84rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--wb-gold-soft);margin-bottom:.85rem}.connect-intro-desc{font-size:clamp(.98rem,1.8vw,1.08rem);color:var(--wb-muted);max-width:600px;margin:0 auto}.connect-grid-section{margin-bottom:4.25rem}.connect-cards-grid{display:grid;grid-template-columns:1fr;gap:1.35rem}@media (min-width: 680px){.connect-cards-grid{grid-template-columns:repeat(2,1fr)}}@media (min-width: 1040px){.connect-cards-grid{grid-template-columns:repeat(3,1fr);gap:1.5rem}}.connect-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;padding:1.85rem 1.65rem;border-radius:14px;background:linear-gradient(165deg,#181410f2,#0e0c0afa);border:1px solid rgba(212,162,77,.22);box-shadow:0 14px 34px #000000a6;overflow:hidden;transition:transform .35s var(--wb-ease),border-color .3s ease,box-shadow .35s ease;animation:connectFadeUp .65s var(--wb-ease) both}.connect-card:before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--wb-gold),transparent);opacity:0;transform:scaleX(.35);transition:opacity .35s ease,transform .45s var(--wb-ease)}.connect-card:hover{transform:translateY(-5px);border-color:var(--wb-gold-border-bright);box-shadow:0 22px 46px #000000d9,0 0 28px #d4a24d24}.connect-card:hover:before{opacity:1;transform:scaleX(1)}.connect-card-head{display:flex;align-items:center;gap:1rem;margin-bottom:1rem}.connect-icon-wrap{width:50px;height:50px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:#d4a24d1a;border:1px solid rgba(212,162,77,.35);color:var(--wb-gold);flex-shrink:0;transition:transform .35s var(--wb-ease),background-color .3s ease,border-color .3s ease}.connect-card:hover .connect-icon-wrap{transform:scale(1.06);background:#d4a24d2e;border-color:var(--wb-gold)}.connect-icon-svg{width:24px;height:24px}.connect-icon-brand-img{width:34px;height:34px;border-radius:50%;object-fit:cover}.connect-card-titles{min-width:0}.connect-platform-name{font-family:var(--wb-font-display);font-size:1.45rem;font-weight:700;color:var(--wb-white);line-height:1.15}.connect-platform-handle{font-size:.76rem;font-weight:600;letter-spacing:.06em;color:var(--wb-gold);margin-top:.2rem}.connect-platform-desc{font-size:.92rem;color:var(--wb-muted);margin-bottom:1.5rem;line-height:1.55}.connect-card-actions{display:flex;flex-direction:column;gap:.65rem}.connect-btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;width:100%;min-height:44px;padding:.72rem 1.2rem;border-radius:8px;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-align:center;transition:all .28s var(--wb-ease)}.connect-btn-primary{background:linear-gradient(135deg,#d4a24d,#b88430);border:1px solid #d4a24d;color:#0b0907;box-shadow:0 6px 18px #d4a24d38}.connect-btn-primary:hover{background:linear-gradient(135deg,#e7be73,#d4a24d);transform:translateY(-1px);box-shadow:0 10px 24px #d4a24d57}.connect-btn-outline{background:#ffffff08;border:1px solid rgba(212,162,77,.48);color:var(--wb-ivory)}.connect-btn-outline:hover{background:#d4a24d24;border-color:var(--wb-gold);color:var(--wb-white);transform:translateY(-1px)}.connect-btn.is-unconfigured{opacity:.65;cursor:not-allowed;border-style:dashed;background:#ffffff05;color:var(--wb-muted)}.connect-btn.is-unconfigured:hover{transform:none;background:#ffffff05}@keyframes connectFadeUp{0%{transform:translateY(10px)}to{transform:translateY(0)}}.wb-pic{display:contents}</style>
+  <style id="critical-css">
+    :root {
+      --wb-black: #000000;
+      --wb-dark: #111111;
+      --wb-surface: #14110e;
+      --wb-surface-hover: #1b1612;
+      --wb-gold: #D4A24D;
+      --wb-gold-soft: #e6bf78;
+      --wb-gold-border: rgba(212, 162, 77, .28);
+      --wb-gold-border-bright: rgba(212, 162, 77, .72);
+      --wb-white: #FFFFFF;
+      --wb-ivory: #f5efe6;
+      --wb-muted: #b3a89a;
+      --wb-font-display: "Cormorant Garamond", Georgia, serif;
+      --wb-font-sans: "Hanken Grotesk", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --wb-ease: cubic-bezier(.16, 1, .3, 1)
+    }
+
+    *,
+    *:before,
+    *:after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--wb-black);
+      color: var(--wb-white);
+      font-family: var(--wb-font-sans);
+      -webkit-font-smoothing: antialiased
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(ellipse 80% 50% at 50% 0%, rgba(212, 162, 77, .14) 0%, transparent 60%), radial-gradient(ellipse 65% 45% at 50% 100%, rgba(212, 162, 77, .08) 0%, transparent 65%), linear-gradient(180deg, var(--wb-black) 0%, var(--wb-dark) 48%, #070605 100%);
+      color: var(--wb-ivory);
+      line-height: 1.6
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer
+    }
+
+    .connect-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: #080706d1;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(212, 162, 77, .18)
+    }
+
+    .connect-topbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: .9rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem
+    }
+
+    .connect-topbar-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .75rem
+    }
+
+    .connect-topbar-logo {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid rgba(212, 162, 77, .55)
+    }
+
+    .connect-topbar-name {
+      font-family: var(--wb-font-sans);
+      font-size: .84rem;
+      font-weight: 700;
+      letter-spacing: .24em;
+      text-transform: uppercase;
+      color: var(--wb-white)
+    }
+
+    .connect-topbar-back {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .5rem 1rem;
+      border-radius: 9999px;
+      border: 1px solid rgba(212, 162, 77, .35);
+      background: #14110eb3;
+      color: var(--wb-gold-soft);
+      font-size: .7rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      transition: all .25s var(--wb-ease)
+    }
+
+    .connect-topbar-back:hover {
+      border-color: var(--wb-gold);
+      background: #d4a24d24;
+      color: var(--wb-white);
+      transform: translateY(-1px)
+    }
+
+    .connect-main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 3.25rem 1.5rem 4.5rem
+    }
+
+    .connect-hero {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 3.5rem;
+      animation: connectFadeUp .65s var(--wb-ease) both
+    }
+
+    .connect-logo-emblem {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 1.35rem;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(135deg, #d4a24de6, #d4a24d33);
+      box-shadow: 0 12px 34px #000c, 0 0 28px #d4a24d3d
+    }
+
+    .connect-logo-emblem img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block
+    }
+
+    .connect-brand-title {
+      font-family: var(--wb-font-display);
+      font-size: clamp(2.1rem, 4.5vw, 3.1rem);
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--wb-white);
+      line-height: 1.1
+    }
+
+    .connect-brand-tagline {
+      margin-top: .55rem;
+      font-size: .92rem;
+      font-weight: 500;
+      letter-spacing: .08em;
+      color: var(--wb-gold)
+    }
+
+    .connect-divider {
+      width: 72px;
+      height: 1px;
+      margin: 1.85rem auto;
+      background: linear-gradient(90deg, transparent, var(--wb-gold), transparent)
+    }
+
+    .connect-intro-heading {
+      font-size: .84rem;
+      font-weight: 700;
+      letter-spacing: .28em;
+      text-transform: uppercase;
+      color: var(--wb-gold-soft);
+      margin-bottom: .85rem
+    }
+
+    .connect-intro-desc {
+      font-size: clamp(.98rem, 1.8vw, 1.08rem);
+      color: var(--wb-muted);
+      max-width: 600px;
+      margin: 0 auto
+    }
+
+    .connect-grid-section {
+      margin-bottom: 4.25rem
+    }
+
+    .connect-cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.35rem
+    }
+
+    @media (min-width: 680px) {
+      .connect-cards-grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media (min-width: 1040px) {
+      .connect-cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.5rem
+      }
+    }
+
+    .connect-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 1.85rem 1.65rem;
+      border-radius: 14px;
+      background: linear-gradient(165deg, #181410f2, #0e0c0afa);
+      border: 1px solid rgba(212, 162, 77, .22);
+      box-shadow: 0 14px 34px #000000a6;
+      overflow: hidden;
+      transition: transform .35s var(--wb-ease), border-color .3s ease, box-shadow .35s ease;
+      animation: connectFadeUp .65s var(--wb-ease) both
+    }
+
+    .connect-card:before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--wb-gold), transparent);
+      opacity: 0;
+      transform: scaleX(.35);
+      transition: opacity .35s ease, transform .45s var(--wb-ease)
+    }
+
+    .connect-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--wb-gold-border-bright);
+      box-shadow: 0 22px 46px #000000d9, 0 0 28px #d4a24d24
+    }
+
+    .connect-card:hover:before {
+      opacity: 1;
+      transform: scaleX(1)
+    }
+
+    .connect-card-head {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1rem
+    }
+
+    .connect-icon-wrap {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #d4a24d1a;
+      border: 1px solid rgba(212, 162, 77, .35);
+      color: var(--wb-gold);
+      flex-shrink: 0;
+      transition: transform .35s var(--wb-ease), background-color .3s ease, border-color .3s ease
+    }
+
+    .connect-card:hover .connect-icon-wrap {
+      transform: scale(1.06);
+      background: #d4a24d2e;
+      border-color: var(--wb-gold)
+    }
+
+    .connect-icon-svg {
+      width: 24px;
+      height: 24px
+    }
+
+    .connect-icon-brand-img {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      object-fit: cover
+    }
+
+    .connect-card-titles {
+      min-width: 0
+    }
+
+    .connect-platform-name {
+      font-family: var(--wb-font-display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--wb-white);
+      line-height: 1.15
+    }
+
+    .connect-platform-handle {
+      font-size: .76rem;
+      font-weight: 600;
+      letter-spacing: .06em;
+      color: var(--wb-gold);
+      margin-top: .2rem
+    }
+
+    .connect-platform-desc {
+      font-size: .92rem;
+      color: var(--wb-muted);
+      margin-bottom: 1.5rem;
+      line-height: 1.55
+    }
+
+    .connect-card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: .65rem
+    }
+
+    .connect-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .55rem;
+      width: 100%;
+      min-height: 44px;
+      padding: .72rem 1.2rem;
+      border-radius: 8px;
+      font-size: .74rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-align: center;
+      transition: all .28s var(--wb-ease)
+    }
+
+    .connect-btn-primary {
+      background: linear-gradient(135deg, #d4a24d, #b88430);
+      border: 1px solid #d4a24d;
+      color: #0b0907;
+      box-shadow: 0 6px 18px #d4a24d38
+    }
+
+    .connect-btn-primary:hover {
+      background: linear-gradient(135deg, #e7be73, #d4a24d);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px #d4a24d57
+    }
+
+    .connect-btn-outline {
+      background: #ffffff08;
+      border: 1px solid rgba(212, 162, 77, .48);
+      color: var(--wb-ivory)
+    }
+
+    .connect-btn-outline:hover {
+      background: #d4a24d24;
+      border-color: var(--wb-gold);
+      color: var(--wb-white);
+      transform: translateY(-1px)
+    }
+
+    .connect-btn.is-unconfigured {
+      opacity: .65;
+      cursor: not-allowed;
+      border-style: dashed;
+      background: #ffffff05;
+      color: var(--wb-muted)
+    }
+
+    .connect-btn.is-unconfigured:hover {
+      transform: none;
+      background: #ffffff05
+    }
+
+    @keyframes connectFadeUp {
+      0% {
+        transform: translateY(10px)
+      }
+
+      to {
+        transform: translateY(0)
+      }
+    }
+
+    .wb-pic {
+      display: contents
+    }
+  </style>
 
   <!-- Non-Blocking Full Stylesheet -->
   <link rel="preload" as="style" href="./connect.min.css">
   <link rel="stylesheet" href="./connect.min.css" media="print" onload="this.onload=null;this.media='all'">
-  <noscript><link rel="stylesheet" href="./connect.min.css"></noscript>
+  <noscript>
+    <link rel="stylesheet" href="./connect.min.css">
+  </noscript>
 </head>
 
 <body>
@@ -74,7 +467,13 @@
   <header class="connect-topbar">
     <div class="connect-topbar-inner">
       <a href="index.html" class="connect-topbar-brand" aria-label="Whiskey Barrel Home">
-        <picture class="wb-pic"><source type="image/avif" srcset="assets/opt/wb-icon-96.avif 96w, assets/opt/wb-icon-192.avif 192w" sizes="38px"><source type="image/webp" srcset="assets/opt/wb-icon-96.webp 96w, assets/opt/wb-icon-192.webp 192w" sizes="38px"><img src="assets/wb-icon.webp?v=9" alt="Whiskey Barrel Logo" class="connect-topbar-logo" width="38" height="38" decoding="async"></picture>
+        <picture class="wb-pic">
+          <source type="image/avif" srcset="assets/opt/wb-icon-96.avif 96w, assets/opt/wb-icon-192.avif 192w"
+            sizes="38px">
+          <source type="image/webp" srcset="assets/opt/wb-icon-96.webp 96w, assets/opt/wb-icon-192.webp 192w"
+            sizes="38px"><img src="assets/wb-icon.webp?v=9" alt="Whiskey Barrel Logo" class="connect-topbar-logo"
+            width="38" height="38" decoding="async">
+        </picture>
         <span class="connect-topbar-name">Whiskey Barrel</span>
       </a>
       <a href="index.html" class="connect-topbar-back">
@@ -87,7 +486,13 @@
     <!-- Section 1: Header & Section 2: Introduction -->
     <section class="connect-hero" aria-labelledby="connect-brand-heading">
       <div class="connect-logo-emblem">
-        <picture class="wb-pic"><source type="image/avif" srcset="assets/opt/wb-icon-96.avif 96w, assets/opt/wb-icon-192.avif 192w" sizes="96px"><source type="image/webp" srcset="assets/opt/wb-icon-96.webp 96w, assets/opt/wb-icon-192.webp 192w" sizes="96px"><img src="assets/wb-icon.webp?v=9" alt="Whiskey Barrel Official Emblem Logo" width="96" height="96" fetchpriority="high" decoding="async"></picture>
+        <picture class="wb-pic">
+          <source type="image/avif" srcset="assets/opt/wb-icon-96.avif 96w, assets/opt/wb-icon-192.avif 192w"
+            sizes="96px">
+          <source type="image/webp" srcset="assets/opt/wb-icon-96.webp 96w, assets/opt/wb-icon-192.webp 192w"
+            sizes="96px"><img src="assets/wb-icon.webp?v=9" alt="Whiskey Barrel Official Emblem Logo" width="96"
+            height="96" fetchpriority="high" decoding="async">
+        </picture>
       </div>
       <h1 id="connect-brand-heading" class="connect-brand-title">WHISKEY BARREL</h1>
       <p class="connect-brand-tagline">Your Local Destination for Exceptional Spirits.</p>
@@ -96,7 +501,8 @@
 
       <h2 class="connect-intro-heading">STAY CONNECTED WITH US</h2>
       <p class="connect-intro-desc">
-        Explore Whiskey Barrel across your favorite platforms. Follow us, discover our collection, find our store, or get in touch with us.
+        Explore Whiskey Barrel across your favorite platforms. Follow us, discover our collection, find our store, or
+        get in touch with us.
       </p>
     </section>
 
@@ -109,7 +515,8 @@
           <div>
             <div class="connect-card-head">
               <div class="connect-icon-wrap" aria-hidden="true">
-                <svg class="connect-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="connect-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
                   <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
@@ -125,11 +532,8 @@
             </p>
           </div>
           <div class="connect-card-actions">
-            <a
-              href="https://www.instagram.com/whiskeybarrelusa?stkn=MTczeDAzcjF1Z2FpdA=="
-              target="_blank"
-              rel="noopener noreferrer"
-              class="connect-btn connect-btn-primary"
+            <a href="https://www.instagram.com/whiskeybarrelusa?stkn=MTczeDAzcjF1Z2FpdA==" target="_blank"
+              rel="noopener noreferrer" class="connect-btn connect-btn-primary"
               aria-label="Follow Us on Instagram (opens in a new tab)">
               <span>Follow Us on Instagram</span>
             </a>
@@ -141,7 +545,8 @@
           <div>
             <div class="connect-card-head">
               <div class="connect-icon-wrap" aria-hidden="true">
-                <svg class="connect-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <svg class="connect-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
                 </svg>
               </div>
@@ -155,12 +560,8 @@
             </p>
           </div>
           <div class="connect-card-actions">
-            <a
-              href="https://www.facebook.com/profile.php?id=61596083529437"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="connect-btn connect-btn-primary"
-              aria-label="Visit Our Facebook (opens in a new tab)">
+            <a href="https://www.facebook.com/profile.php?id=61596083529437" target="_blank" rel="noopener noreferrer"
+              class="connect-btn connect-btn-primary" aria-label="Visit Our Facebook (opens in a new tab)">
               <span>Visit Our Facebook</span>
             </a>
           </div>
@@ -172,7 +573,9 @@
             <div class="connect-card-head">
               <div class="connect-icon-wrap" aria-hidden="true">
                 <svg class="connect-icon-svg" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298 0 .593.048.875.142V9.4a6.33 6.33 0 0 0-.875-.062A6.34 6.34 0 0 0 3.14 15.68 6.34 6.34 0 0 0 9.48 22a6.34 6.34 0 0 0 6.34-6.34V8.81a8.2 8.2 0 0 0 4.77 1.52V6.88c-.34 0-.67-.07-1-.19z"></path>
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298 0 .593.048.875.142V9.4a6.33 6.33 0 0 0-.875-.062A6.34 6.34 0 0 0 3.14 15.68 6.34 6.34 0 0 0 9.48 22a6.34 6.34 0 0 0 6.34-6.34V8.81a8.2 8.2 0 0 0 4.77 1.52V6.88c-.34 0-.67-.07-1-.19z">
+                  </path>
                 </svg>
               </div>
               <div class="connect-card-titles">
@@ -185,12 +588,8 @@
             </p>
           </div>
           <div class="connect-card-actions">
-            <a
-              href="https://www.tiktok.com/@whiskey.barrel0"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="connect-btn connect-btn-primary"
-              aria-label="Follow Us on TikTok (opens in a new tab)">
+            <a href="https://www.tiktok.com/@whiskey.barrel0" target="_blank" rel="noopener noreferrer"
+              class="connect-btn connect-btn-primary" aria-label="Follow Us on TikTok (opens in a new tab)">
               <span>Follow Us on TikTok</span>
             </a>
           </div>
@@ -201,7 +600,13 @@
           <div>
             <div class="connect-card-head">
               <div class="connect-icon-wrap" aria-hidden="true">
-                <picture class="wb-pic"><source type="image/avif" srcset="assets/opt/wb-icon-96.avif 96w, assets/opt/wb-icon-192.avif 192w" sizes="34px"><source type="image/webp" srcset="assets/opt/wb-icon-96.webp 96w, assets/opt/wb-icon-192.webp 192w" sizes="34px"><img src="assets/wb-icon.webp?v=9" alt="Whiskey Barrel Emblem" class="connect-icon-brand-img" width="34" height="34" loading="lazy" decoding="async"></picture>
+                <picture class="wb-pic">
+                  <source type="image/avif" srcset="assets/opt/wb-icon-96.avif 96w, assets/opt/wb-icon-192.avif 192w"
+                    sizes="34px">
+                  <source type="image/webp" srcset="assets/opt/wb-icon-96.webp 96w, assets/opt/wb-icon-192.webp 192w"
+                    sizes="34px"><img src="assets/wb-icon.webp?v=9" alt="Whiskey Barrel Emblem"
+                    class="connect-icon-brand-img" width="34" height="34" loading="lazy" decoding="async">
+                </picture>
               </div>
               <div class="connect-card-titles">
                 <h3 class="connect-platform-name">Official Website</h3>
@@ -209,14 +614,12 @@
               </div>
             </div>
             <p class="connect-platform-desc">
-              Explore our full catalog of whiskey, vodka, tequila, rum, fine wine, craft beer, and ready-to-enjoy drinks.
+              Explore our full catalog of whiskey, vodka, tequila, rum, fine wine, craft beer, and ready-to-enjoy
+              drinks.
             </p>
           </div>
           <div class="connect-card-actions">
-            <a
-              href="https://whiskeybarrel.store"
-              target="_blank"
-              rel="noopener noreferrer"
+            <a href="https://whiskeybarrel.store" target="_blank" rel="noopener noreferrer"
               class="connect-btn connect-btn-primary"
               aria-label="Visit Our Website whiskeybarrel.store (opens in a new tab)">
               <span>Visit Our Website</span>
@@ -230,7 +633,9 @@
             <div class="connect-card-head">
               <div class="connect-icon-wrap" aria-hidden="true">
                 <svg class="connect-icon-svg" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"></path>
+                  <path
+                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z">
+                  </path>
                 </svg>
               </div>
               <div class="connect-card-titles">
@@ -243,19 +648,13 @@
             </p>
           </div>
           <div class="connect-card-actions">
-            <a
-              href="https://www.google.com/maps/place/Whiskey+Barrel/@39.0143816,-94.7279887,15z/data=!4m15!1m8!3m7!1s0x87c0ed9157f883f7:0xc38d104d634d33ed!2sWhiskey+Barrel!8m2!3d39.0141541!4d-94.727787!10e5!16s%2Fg%2F11spn4_7qy!3m5!1s0x87c0ed9157f883f7:0xc38d104d634d33ed!8m2!3d39.0141541!4d-94.727787!16s%2Fg%2F11spn4_7qy"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="connect-btn connect-btn-primary"
+            <a href="https://www.google.com/maps/place/Whiskey+Barrel/@39.0143816,-94.7279887,15z/data=!4m15!1m8!3m7!1s0x87c0ed9157f883f7:0xc38d104d634d33ed!2sWhiskey+Barrel!8m2!3d39.0141541!4d-94.727787!10e5!16s%2Fg%2F11spn4_7qy!3m5!1s0x87c0ed9157f883f7:0xc38d104d634d33ed!8m2!3d39.0141541!4d-94.727787!16s%2Fg%2F11spn4_7qy"
+              target="_blank" rel="noopener noreferrer" class="connect-btn connect-btn-primary"
               aria-label="Find Us on Google Maps (opens in a new tab)">
               <span>Find Us on Google Maps</span>
             </a>
-            <a
-              id="connect-google-review-btn"
-              class="connect-btn connect-btn-outline is-unconfigured"
-              aria-disabled="true"
-              aria-label="Leave Us a Google Review">
+            <a id="connect-google-review-btn" class="connect-btn connect-btn-outline is-unconfigured"
+              aria-disabled="true" aria-label="Leave Us a Google Review">
               <span>Leave Us a Google Review</span>
             </a>
           </div>
@@ -267,7 +666,9 @@
             <div class="connect-card-head">
               <div class="connect-icon-wrap" aria-hidden="true">
                 <svg class="connect-icon-svg" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.885-9.885 9.885m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.456 5.711 1.457h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.484-8.414z"></path>
+                  <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.885-9.885 9.885m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.456 5.711 1.457h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.484-8.414z">
+                  </path>
                 </svg>
               </div>
               <div class="connect-card-titles">
@@ -280,12 +681,8 @@
             </p>
           </div>
           <div class="connect-card-actions">
-            <a
-              href="https://wa.me/19134002339"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="connect-btn connect-btn-primary"
-              aria-label="Chat With Us on WhatsApp (opens in a new tab)">
+            <a href="https://wa.me/19134002339" target="_blank" rel="noopener noreferrer"
+              class="connect-btn connect-btn-primary" aria-label="Chat With Us on WhatsApp (opens in a new tab)">
               <span>Chat With Us</span>
             </a>
           </div>
@@ -304,16 +701,17 @@
 
         <div class="connect-qr-preview-col">
           <div class="connect-qr-frame">
-            <picture class="wb-pic"><source type="image/avif" srcset="assets/opt/wb-connect-qr-296.avif 296w, assets/opt/wb-connect-qr-592.avif 592w" sizes="(max-width: 640px) 220px, 296px"><source type="image/webp" srcset="assets/opt/wb-connect-qr-296.webp 296w, assets/opt/wb-connect-qr-592.webp 592w" sizes="(max-width: 640px) 220px, 296px"><img
-              id="connect-qr-img"
-              class="connect-qr-canvas"
-              src="assets/wb-connect-qr.webp?v=2"
-              alt="Scannable Whiskey Barrel QR Code with Whiskey Barrel emblem in the centre"
-              width="560"
-              height="560"
-              loading="lazy"
-              fetchpriority="low"
-              decoding="async"></picture>
+            <picture class="wb-pic">
+              <source type="image/avif"
+                srcset="assets/opt/wb-connect-qr-296.avif 296w, assets/opt/wb-connect-qr-592.avif 592w"
+                sizes="(max-width: 640px) 220px, 296px">
+              <source type="image/webp"
+                srcset="assets/opt/wb-connect-qr-296.webp 296w, assets/opt/wb-connect-qr-592.webp 592w"
+                sizes="(max-width: 640px) 220px, 296px"><img id="connect-qr-img" class="connect-qr-canvas"
+                src="assets/wb-connect-qr.webp?v=2"
+                alt="Scannable Whiskey Barrel QR Code with Whiskey Barrel emblem in the centre" width="560" height="560"
+                loading="lazy" fetchpriority="low" decoding="async">
+            </picture>
           </div>
         </div>
       </div>
@@ -322,7 +720,8 @@
 
   <footer class="connect-footer">
     <p>&copy; 2026 Whiskey Barrel &bull; Shawnee, Kansas</p>
-    <p class="connect-footer-meta">12205 Shawnee Mission PKWY, Shawnee, KS 66216 &bull; 21+ Only &bull; Please Enjoy Responsibly</p>
+    <p class="connect-footer-meta">12205 Shawnee Mission PKWY, Shawnee, KS 66216 &bull; 21+ Only &bull; Please Enjoy
+      Responsibly</p>
   </footer>
 
   <script src="connect.min.js?v=1" defer></script>

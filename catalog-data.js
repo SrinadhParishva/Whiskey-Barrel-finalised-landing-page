@@ -2740,6 +2740,424 @@ const WHISKEY_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/whiskey-crown-royal-chocolate-750ml.webp", altText: "Crown Royal Chocolate Flavored Whisky - 750 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey150", title: "750ml Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-151",
+      title: "Dewar’s 12 Year Old Double Aged Blended Scotch Whisky - 750 mL",
+      handle: "dewars-12-year-blended-scotch-whisky",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt Scotch whisky from malted barley, blended with grain Scotch whisky",
+      type: "🥃 12-year-old blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Dewar’s uses a two-stage aging process for its 12-year-old blend.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-dewars-12yr-scotch.webp", altText: "Dewar’s 12 Year Old Double Aged Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey151", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-152",
+      title: "Dewar’s White Label Blended Scotch Whisky - 50 mL",
+      handle: "dewars-white-label-blended-scotch-whisky-50ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt Scotch whisky from malted barley, blended with grain Scotch whisky",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Dewar’s bottles the White Label blend at 80 proof. This SKU is a 50 mL miniature.",
+      priceRange: { minVariantPrice: { amount: "2.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-dewars-white-label-50ml.webp", altText: "Dewar’s White Label Blended Scotch Whisky - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey152", title: "50ml Bottle", price: { amount: "2.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-153",
+      title: "Dewar’s Caribbean Smooth 8 Year Old Rum Cask Finish Scotch Whisky - 750 mL",
+      handle: "dewars-caribbean-smooth-8-year-rum-cask-finish",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt Scotch whisky from malted barley, blended with grain Scotch whisky",
+      type: "🥃 Rum-cask-finished blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Caribbean Smooth blend is aged for at least eight years and finished in Caribbean rum casks.",
+      priceRange: { minVariantPrice: { amount: "23.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-dewars-caribbean-smooth-8yr.webp", altText: "Dewar’s Caribbean Smooth 8 Year Old Rum Cask Finish Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey153", title: "750ml Bottle", price: { amount: "23.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-154",
+      title: "Evan Williams 1783 Small Batch Bourbon - 1.75 L",
+      handle: "evan-williams-1783-small-batch-bourbon-175l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Small-batch Kentucky straight bourbon",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Clover abbreviates the size as 1.7 L. The UPC identifies 1.75 L. The producer’s current 1783 Small Batch is 90 proof.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-evan-williams-1783-175l.webp", altText: "Evan Williams 1783 Small Batch Bourbon - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey154", title: "1.75L Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-155",
+      title: "Dough Ball Cookie Dough Whiskey - 750 mL",
+      handle: "dough-ball-cookie-dough-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Whiskey, natural flavors and caramel color",
+      type: "🥃 Cookie-dough-flavored whiskey",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US bottle identifies Frank-Lin in Fairfield as the producer and bottler. It is bottled at 70 proof.",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-dough-ball-cookie-dough-750ml.webp", altText: "Dough Ball Cookie Dough Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey155", title: "750ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-156",
+      title: "Early Times Kentucky Whisky - 750 mL",
+      handle: "early-times-kentucky-whisky-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 American grain whisky made with a corn-led mash",
+      type: "🥃 Kentucky whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 80-proof Kentucky whisky uses oak aging. Early Times also makes a separately labeled bottled-in-bond bourbon.",
+      priceRange: { minVariantPrice: { amount: "9.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-early-times-kentucky-750ml.webp", altText: "Early Times Kentucky Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey156", title: "750ml Bottle", price: { amount: "9.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-157",
+      title: "Doc Swinson's Alter Ego Solera Method Rye Whiskey - 750 mL",
+      handle: "doc-swinsons-alter-ego-straight-rye-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Blend of Indiana rye whiskies from two rye-based grain mash bills",
+      type: "🥃 Rum-cask-finished straight rye whiskey",
+      badges: [{ label: "95 PROOF", score: "47.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The UPC identifies the Solera Method straight rye finished in rum casks. The producer’s sales sheet gives 95 proof.",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-doc-swinsons-alter-ego-rye-750ml.webp", altText: "Doc Swinson's Alter Ego Solera Method Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey157", title: "750ml Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-158",
+      title: "Duke Double Barrel Founder's Reserve Rye Whiskey - 750 mL",
+      handle: "duke-double-barrel-founders-reserve-rye-whiskey",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 95% rye and 5% malted barley",
+      type: "🥃 Double-barrel-finished rye whiskey",
+      badges: [{ label: "98 PROOF", score: "49% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Duke’s Founder’s Reserve is 98 proof. It is finished in French oak barrels previously used for wine and bourbon.",
+      priceRange: { minVariantPrice: { amount: "99.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-duke-double-barrel-founders-reserve-rye.webp", altText: "Duke Double Barrel Founder's Reserve Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey158", title: "750ml Bottle", price: { amount: "99.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-159",
+      title: "Deanston 12 Year Old Highland Single Malt Scotch Whisky - 750 mL",
+      handle: "deanston-12-year-highland-single-malt-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malted barley",
+      type: "🥃 Highland single malt Scotch whisky",
+      badges: [{ label: "92.6 PROOF", score: "46.3% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies Deanston’s 12-year-old single malt. The distillery bottles it at 46.3% ABV.",
+      priceRange: { minVariantPrice: { amount: "44.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-deanston-12yr-single-malt-750ml.webp", altText: "Deanston 12 Year Old Highland Single Malt Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey159", title: "750ml Bottle", price: { amount: "44.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-160",
+      title: "Doc Swinson's Blender's Cut Cask Strength Bourbon - 750 mL",
+      handle: "doc-swinsons-blenders-cut-straight-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Blend of two corn-based bourbon mash bills with rye and malted barley",
+      type: "🥃 Cask-strength straight bourbon whiskey",
+      badges: [{ label: "115 PROOF", score: "57.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer’s five-year Blender’s Cut combines two high-rye bourbons at 115 proof.",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-doc-swinsons-blenders-cut-bourbon-750ml.webp", altText: "Doc Swinson's Blender's Cut Cask Strength Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey160", title: "750ml Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-161",
+      title: "Duke Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "duke-kentucky-straight-bourbon-small-batch",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and six-row barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "88 PROOF", score: "44% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The standard Duke bourbon is bottled at 88 proof and matured for at least five years.",
+      priceRange: { minVariantPrice: { amount: "36.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-duke-small-batch-bourbon.webp", altText: "Duke Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey161", title: "750ml Bottle", price: { amount: "36.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-162",
+      title: "Eight & Sand Blended Bourbon Whiskey - 750 mL",
+      handle: "eight-and-sand-blended-bourbon-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Blend of straight bourbon with corn, rye and light whiskies",
+      type: "🥃 Blended bourbon whiskey",
+      badges: [{ label: "88 PROOF", score: "44% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "MGP released Eight & Sand as part of its Rack House Series at 88 proof.",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-eight-and-sand-blended-bourbon-750ml.webp", altText: "Eight & Sand Blended Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey162", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-163",
+      title: "Dewar's White Label Blended Scotch Whisky - 1.75 L",
+      handle: "dewars-white-label-blended-scotch-whisky-175l",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Single malt Scotch whiskies from malted barley, blended with grain whiskies",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The White Label blend contains up to 30 malt and grain whiskies. Its US bottling is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "41.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-dewars-white-label-175l.webp", altText: "Dewar's White Label Blended Scotch Whisky - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey163", title: "1.75L Bottle", price: { amount: "41.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-164",
+      title: "Elvis The King Straight Rye Whiskey - 750 mL",
+      handle: "elvis-the-king-straight-rye-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Rye-led grain whiskey",
+      type: "🥃 Straight rye whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. listing identifies a sourced rye bottled in Tennessee at 90 proof.",
+      priceRange: { minVariantPrice: { amount: "43.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-elvis-the-king-straight-rye-750ml.webp", altText: "Elvis The King Straight Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey164", title: "750ml Bottle", price: { amount: "43.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-165",
+      title: "Early Times Kentucky Whisky - 1.75 L",
+      handle: "early-times-kentucky-whisky-175l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 American grain whisky made with a corn-led mash",
+      type: "🥃 Kentucky whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 80-proof Kentucky whisky uses oak aging. Early Times also makes a separately labeled bottled-in-bond bourbon.",
+      priceRange: { minVariantPrice: { amount: "17.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-early-times-kentucky-175l.webp", altText: "Early Times Kentucky Whisky - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey165", title: "1.75L Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-166",
+      title: "Evan Williams Black Label Kentucky Straight Bourbon - 1.75 L",
+      handle: "evan-williams-black-label-bourbon",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 78% corn, 10% rye and 12% malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 1.75 L SKU is Evan Williams Black Label, bottled at 86 proof.",
+      priceRange: { minVariantPrice: { amount: "24.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-evan-williams-black-label.webp", altText: "Evan Williams Black Label Kentucky Straight Bourbon - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey166", title: "1.75L Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-167",
+      title: "Evan Williams Bottled-in-Bond Bourbon - 1.75 L",
+      handle: "evan-williams-bottled-in-bond-bourbon",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Bottled-in-bond Kentucky straight bourbon",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Iowa matches this UPC to the 1.75 L White Label, bottled in bond at 100 proof. Clover abbreviates both size and proof.",
+      priceRange: { minVariantPrice: { amount: "36.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-evan-williams-bottled-in-bond.webp", altText: "Evan Williams Bottled-in-Bond Bourbon - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey167", title: "1.75L Bottle", price: { amount: "36.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-168",
+      title: "Ezra Brooks 99 Kentucky Straight Bourbon - 50 mL",
+      handle: "ezra-brooks-99-proof-bourbon-50ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "99 PROOF", score: "49.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This UPC identifies the 50 mL Ezra Brooks 99 miniature. The producer lists the standard Kentucky straight bourbon at 99 proof.",
+      priceRange: { minVariantPrice: { amount: "0.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-ezra-brooks-99-50ml.webp", altText: "Ezra Brooks 99 Kentucky Straight Bourbon - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey168", title: "50ml Bottle", price: { amount: "0.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-169",
+      title: "Evan Williams Black Label Kentucky Straight Bourbon - 200 mL",
+      handle: "evan-williams-black-label-hip-flask",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 78% corn, 10% rye and 12% malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 200 mL SKU is Evan Williams Black Label, bottled at 86 proof.",
+      priceRange: { minVariantPrice: { amount: "5.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-evan-williams-hip-flask.webp", altText: "Evan Williams Black Label Kentucky Straight Bourbon - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey169", title: "200ml Bottle", price: { amount: "5.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-170",
+      title: "Evan Williams Black Label Kentucky Straight Bourbon - 375 mL",
+      handle: "evan-williams-black-label-traveler-flask",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 78% corn, 10% rye and 12% malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 375 mL SKU is Evan Williams Black Label, bottled at 86 proof.",
+      priceRange: { minVariantPrice: { amount: "8.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-evan-williams-traveler-flask.webp", altText: "Evan Williams Black Label Kentucky Straight Bourbon - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey170", title: "375ml Bottle", price: { amount: "8.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-171",
+      title: "Evan Williams Black Label Kentucky Straight Bourbon - 50 mL",
+      handle: "evan-williams-black-label-50ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 78% corn, 10% rye and 12% malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 50 mL SKU is Evan Williams Black Label, bottled at 86 proof.",
+      priceRange: { minVariantPrice: { amount: "1.09", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-evan-williams-50ml.webp", altText: "Evan Williams Black Label Kentucky Straight Bourbon - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey171", title: "50ml Bottle", price: { amount: "1.09", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-172",
+      title: "Ezra Brooks 99 Port Wine Cask Finish Bourbon - 750 mL",
+      handle: "ezra-brooks-99-port-wine-cask-finish",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Port wine cask-finished bourbon",
+      badges: [{ label: "99 PROOF", score: "49.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies the 99-proof Port Wine Cask Finish. Clover’s abbreviated name omits the finish.",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-ezra-brooks-99-port-cask.webp", altText: "Ezra Brooks 99 Port Wine Cask Finish Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey172", title: "750ml Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -4178,6 +4596,101 @@ const VODKA_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/vodka-ciroc-summer-citrus-750ml.webp", altText: "Cîroc Summer Citrus Vodka 750ml bottle with shot glass" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka39", title: "750ml Bottle", price: { amount: "37.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-40",
+      title: "Deep Eddy Lemon Vodka - 1.75 L",
+      handle: "deep-eddy-lemon-vodka-175l",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🍋 Corn-distilled vodka and real lemon juice",
+      type: "🍸 Lemon vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 1.75 L bottle is 70 proof.",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-deep-eddy-lemon-175l.webp", altText: "Deep Eddy Lemon Vodka - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka40", title: "1.75L Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-41",
+      title: "Deep Eddy Lemon Vodka - 100 mL",
+      handle: "deep-eddy-lemon-vodka-50ml",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🍋 Corn-distilled vodka and real lemon juice",
+      type: "🍸 Lemon vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 100 mL bottle is 70 proof.",
+      priceRange: { minVariantPrice: { amount: "2.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-deep-eddy-lemon-50ml.webp", altText: "Deep Eddy Lemon Vodka - 100 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka41", title: "100ml Bottle", price: { amount: "2.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-42",
+      title: "Deep Eddy Lime Vodka - 1.75 L",
+      handle: "deep-eddy-lime-vodka-175l",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🍋 Corn-distilled vodka and real lime juice",
+      type: "🍸 Lime vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 1.75 L bottle is 70 proof.",
+      priceRange: { minVariantPrice: { amount: "27.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-deep-eddy-lime-175l.webp", altText: "Deep Eddy Lime Vodka - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka42", title: "1.75L Bottle", price: { amount: "27.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-43",
+      title: "Deep Eddy Ruby Red Grapefruit Vodka - 1.75 L",
+      handle: "deep-eddy-ruby-red-vodka-175l",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn-distilled vodka and real ruby red grapefruit juice",
+      type: "🍸 Grapefruit vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 1.75 L bottle is 70 proof.",
+      priceRange: { minVariantPrice: { amount: "27.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-deep-eddy-ruby-red-175l.webp", altText: "Deep Eddy Ruby Red Grapefruit Vodka - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka43", title: "1.75L Bottle", price: { amount: "27.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-44",
+      title: "Deep Eddy Sweet Tea Vodka - 1.75 L",
+      handle: "deep-eddy-sweet-tea-vodka-175l",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn-distilled vodka, organic tea leaves and honey",
+      type: "🍸 Sweet tea vodka",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Deep Eddy identifies honey as the sweetener for this 70-proof vodka.",
+      priceRange: { minVariantPrice: { amount: "25.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-deep-eddy-sweet-tea-175l.webp", altText: "Deep Eddy Sweet Tea Vodka - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka44", title: "1.75L Bottle", price: { amount: "25.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -5082,6 +5595,63 @@ const GIN_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/gin-caorunn-small-batch-scottish-gin.webp", altText: "Caorunn Small Batch Scottish Gin bottle with a tasting glass" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin36", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-37",
+      title: "Empress 1908 Cucumber Lemon Gin - 750 mL",
+      handle: "empress-1908-cucumber-lemon-gin-750ml",
+      category: "GIN",
+      country: "🇨🇦 Canada",
+      composition: "🍋 Distilled spirit with juniper, cucumber, lemon peel, jasmine and other botanicals",
+      type: "🍸 Cucumber and lemon gin",
+      badges: [{ label: "85 PROOF", score: "42.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "A clear, eight-botanical gin made by Victoria Distillers and bottled at 85 proof.",
+      priceRange: { minVariantPrice: { amount: "41.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-empress-1908-cucumber-lemon-750ml.webp", altText: "Empress 1908 Cucumber Lemon Gin - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin37", title: "750ml Bottle", price: { amount: "41.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-38",
+      title: "Empress 1908 Elderflower Rose Gin - 750 mL",
+      handle: "empress-1908-elderflower-rose-gin-750ml",
+      category: "GIN",
+      country: "🇨🇦 Canada",
+      composition: "🌿 Juniper, elderflower, red rose petals, black carrot and other botanicals",
+      type: "🍸 Elderflower and rose gin",
+      badges: [{ label: "85 PROOF", score: "42.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Rose petals and black carrot give the nine-botanical gin its red color.",
+      priceRange: { minVariantPrice: { amount: "41.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-empress-1908-elderflower-rose-750ml.webp", altText: "Empress 1908 Elderflower Rose Gin - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin38", title: "750ml Bottle", price: { amount: "41.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-39",
+      title: "Empress 1908 Indigo Gin - 750 mL",
+      handle: "empress-1908-indigo-gin-750ml",
+      category: "GIN",
+      country: "🇨🇦 Canada",
+      composition: "🌿 Corn spirit, juniper, black tea, butterfly pea blossom and other botanicals",
+      type: "🍸 Indigo gin",
+      badges: [{ label: "85 PROOF", score: "42.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Butterfly pea blossom gives this original eight-botanical gin its indigo color.",
+      priceRange: { minVariantPrice: { amount: "41.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-empress-1908-indigo-750ml.webp", altText: "Empress 1908 Indigo Gin - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin39", title: "750ml Bottle", price: { amount: "41.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
@@ -6401,6 +6971,614 @@ const TEQUILA_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/tequila-clase-azul-reposado-750ml.webp", altText: "Clase Azul Tequila Reposado 750ml ceramic decanter bottle with Glencairn glass" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila71", title: "750ml Bottle", price: { amount: "199.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-72",
+      title: "Familia Camarena Reposado Tequila - 750 mL",
+      handle: "camarena-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Camarena ages this reposado for 60 days in Tennessee whiskey barrels.",
+      priceRange: { minVariantPrice: { amount: "25.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-camarena-reposado-750ml.webp", altText: "Familia Camarena Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila72", title: "750ml Bottle", price: { amount: "25.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-73",
+      title: "Familia Camarena Silver Tequila - 1.75 L",
+      handle: "camarena-silver-tequila-175l",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Silver (blanco) tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Clover says 1.5 L. The matching barcode identifies Silver in the 1.75 L bottle. Camarena bottles this agave tequila unaged.",
+      priceRange: { minVariantPrice: { amount: "44.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-camarena-silver-175l.webp", altText: "Familia Camarena Silver Tequila - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila73", title: "1.75L Bottle", price: { amount: "44.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-74",
+      title: "Familia Camarena Silver Tequila - 750 mL",
+      handle: "camarena-silver-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Silver (blanco) tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Camarena bottles this agave tequila unaged.",
+      priceRange: { minVariantPrice: { amount: "24.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-camarena-silver-750ml.webp", altText: "Familia Camarena Silver Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila74", title: "750ml Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-75",
+      title: "Herradura Double Barrel Reposado Tequila - 750 mL",
+      handle: "herradura-double-barrel-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Double-barrel reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The UPC identifies Herradura Double Barrel Reposado. It spends 11 months in the first barrel and one month in a fresh barrel. Store selections can carry individual barrel markings.",
+      priceRange: { minVariantPrice: { amount: "47.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-herradura-double-barrel-reposado-750ml.webp", altText: "Herradura Double Barrel Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila75", title: "750ml Bottle", price: { amount: "47.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-76",
+      title: "Centinela Eterno Añejo Cristalino Tequila - 750 mL",
+      handle: "centinela-eterno-anejo-cristalino-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Cristalino añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Mexcor and North Carolina identify this bottle as Eterno Añejo Cristalino. North Carolina lists it at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-centinela-eterno-anejo-cristalino-750ml.webp", altText: "Centinela Eterno Añejo Cristalino Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila76", title: "750ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-77",
+      title: "DeLeón Blanco Tequila - 750 mL",
+      handle: "deleon-blanco-tequila",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 750 mL bottle is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "38.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-deleon-blanco.webp", altText: "DeLeón Blanco Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila77", title: "750ml Bottle", price: { amount: "38.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-78",
+      title: "DeLeón Reposado Tequila - 750 mL",
+      handle: "deleon-reposado-tequila",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 750 mL bottle is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "38.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-deleon-reposado.webp", altText: "DeLeón Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila78", title: "750ml Bottle", price: { amount: "38.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-79",
+      title: "Don Julio Añejo Tequila - 375 mL",
+      handle: "don-julio-anejo-tequila-375ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 375 mL Añejo is aged at least 18 months in American white oak ex-bourbon barrels.",
+      priceRange: { minVariantPrice: { amount: "31.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-don-julio-anejo-375ml.webp", altText: "Don Julio Añejo Tequila - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila79", title: "375ml Bottle", price: { amount: "31.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-80",
+      title: "Don Julio Añejo Tequila - 750 mL",
+      handle: "don-julio-anejo-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL Añejo is aged at least 18 months in American white oak ex-bourbon barrels.",
+      priceRange: { minVariantPrice: { amount: "64.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-don-julio-anejo-750ml.webp", altText: "Don Julio Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila80", title: "750ml Bottle", price: { amount: "64.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-81",
+      title: "Don Julio Blanco Tequila - 750 mL",
+      handle: "don-julio-blanco-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Don Julio’s unaged blanco is bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-don-julio-blanco-750ml.webp", altText: "Don Julio Blanco Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila81", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-82",
+      title: "Don Julio Primavera Reposado Tequila - 750 mL",
+      handle: "don-julio-primavera-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Orange-wine-cask-finished reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Don Julio finishes this limited-edition reposado in European casks that previously held orange-peel-infused wine.",
+      priceRange: { minVariantPrice: { amount: "134.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-don-julio-primavera-reposado-750ml.webp", altText: "Don Julio Primavera Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila82", title: "750ml Bottle", price: { amount: "134.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-83",
+      title: "Don Julio Rosado Reposado Tequila - 750 mL",
+      handle: "don-julio-rosado-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Ruby-port-cask-finished reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Ruby Port casks from Portugal give the tequila a pink hue. The US 750 mL UPC is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "129.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-don-julio-rosado-reposado-750ml.webp", altText: "Don Julio Rosado Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila83", title: "750ml Bottle", price: { amount: "129.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-84",
+      title: "Don Nerón Reposado Tequila - 750 mL",
+      handle: "don-neron-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Reposado front label states 100% blue agave, 750 mL, and 80 proof.",
+      priceRange: { minVariantPrice: { amount: "61.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-don-neron-reposado-750ml.webp", altText: "Don Nerón Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila84", title: "750ml Bottle", price: { amount: "61.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-85",
+      title: "Don Nerón Silver Tequila - 750 mL",
+      handle: "don-neron-silver-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Silver (blanco) tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Silver front label states 100% blue agave, 750 mL, and 80 proof.",
+      priceRange: { minVariantPrice: { amount: "56.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-don-neron-silver-750ml.webp", altText: "Don Nerón Silver Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila85", title: "750ml Bottle", price: { amount: "56.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-86",
+      title: "El Jimador Reposado Tequila - 1.75 L",
+      handle: "el-jimador-reposado-tequila-175l",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The state registration for this UPC gives 1.75 L. Clover describes it as 1.5 L. The Batch 6 image uses the barcode size.",
+      priceRange: { minVariantPrice: { amount: "33.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-el-jimador-reposado-175l.webp", altText: "El Jimador Reposado Tequila - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila86", title: "1.75L Bottle", price: { amount: "33.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-87",
+      title: "El Jimador Silver Tequila - 1.75 L",
+      handle: "el-jimador-silver-tequila-175l",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Silver (blanco) tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The state registration for this UPC gives 1.75 L. Clover describes it as 1.5 L. The Batch 6 image uses the barcode size.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-el-jimador-silver-175l.webp", altText: "El Jimador Silver Tequila - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila87", title: "1.75L Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-88",
+      title: "El Jimador Silver Tequila - 750 mL",
+      handle: "el-jimador-blanco-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Silver (blanco) tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "An unaged, double-distilled tequila made at Casa Herradura.",
+      priceRange: { minVariantPrice: { amount: "25.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-el-jimador-blanco-750ml.webp", altText: "El Jimador Silver Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila88", title: "750ml Bottle", price: { amount: "25.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-89",
+      title: "ElVelo Reposado Tequila - 1 L",
+      handle: "elvelo-reposado-tequila-1l",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "89 PROOF", score: "44.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The supplier’s 1 L specification identifies this expression as 89 proof, rested for five months.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-elvelo-reposado-1l.webp", altText: "ElVelo Reposado Tequila - 1 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila89", title: "1L Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-90",
+      title: "El Jimador Reposado Tequila - 750 mL",
+      handle: "el-jimador-reposado-tequila",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Double-distilled and rested in oak at Casa Herradura.",
+      priceRange: { minVariantPrice: { amount: "20.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-el-jimador-reposado.webp", altText: "El Jimador Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila90", title: "750ml Bottle", price: { amount: "20.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-91",
+      title: "El Patriarca Reposado Tequila - 750 mL",
+      handle: "el-patriarca-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The importer identifies this aged 750 mL reposado as an 80-proof tequila.",
+      priceRange: { minVariantPrice: { amount: "46.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-el-patriarca-reposado-750ml.webp", altText: "El Patriarca Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila91", title: "750ml Bottle", price: { amount: "46.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-92",
+      title: "Espolòn Reposado Flor de Oro Tequila - 750 mL",
+      handle: "espolon-flor-de-oro-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 Blue Weber agave reposado and organic marigold extract",
+      type: "🌵 Marigold-flavored reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Limited-release Flor de Oro uses marigold extract. North Carolina matches this UPC to the 750 mL, 80-proof bottle.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-espolon-flor-de-oro-750ml.webp", altText: "Espolòn Reposado Flor de Oro Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila92", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-93",
+      title: "El Patriarca Blanco Tequila - 750 mL",
+      handle: "el-patriarca-blanco-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue agave",
+      type: "🌵 Blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The importer lists the 750 mL blanco at 40% ABV.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-el-patriarca-blanco-750ml.webp", altText: "El Patriarca Blanco Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila93", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-94",
+      title: "Espolòn Blanco Tequila - 1.75 L",
+      handle: "espolon-tequila-blanco-175l",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 1.75 L blanco is the unaged expression, bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "56.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-espolon-blanco-175l.webp", altText: "Espolòn Blanco Tequila - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila94", title: "1.75L Bottle", price: { amount: "56.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-95",
+      title: "Espolòn Reposado Tequila - 375 mL",
+      handle: "espolon-tequila-reposado-375ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 375 mL reposado is oak-rested and bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "17.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-espolon-reposado-375ml.webp", altText: "Espolòn Reposado Tequila - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila95", title: "375ml Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-96",
+      title: "Espolòn Reposado Tequila - 1.75 L",
+      handle: "espolon-tequila-reposado-175l",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The tequila rests in American oak for at least two months. State records confirm the listed bottle at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "59.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-espolon-reposado-175l.webp", altText: "Espolòn Reposado Tequila - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila96", title: "1.75L Bottle", price: { amount: "59.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-97",
+      title: "Espolòn Reposado Tequila - 750 mL",
+      handle: "espolon-tequila-reposado-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The tequila rests in American oak for at least two months. State records confirm the listed bottle at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "30.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-espolon-reposado-750ml.webp", altText: "Espolòn Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila97", title: "750ml Bottle", price: { amount: "30.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-98",
+      title: "El Mayor Añejo Tequila - 750 mL",
+      handle: "el-mayor-anejo-tequila",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The añejo rests in white oak barrels before bottling at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "32.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-el-mayor-anejo.webp", altText: "El Mayor Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila98", title: "750ml Bottle", price: { amount: "32.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-99",
+      title: "Excellia Añejo Tequila - 750 mL",
+      handle: "excellia-anejo-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Maison Villevert identifies Excellia Añejo as a 40% agave tequila matured in former Cognac and Sauternes casks.",
+      priceRange: { minVariantPrice: { amount: "79.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-excellia-anejo-750ml.webp", altText: "Excellia Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila99", title: "750ml Bottle", price: { amount: "79.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-100",
+      title: "Excellia Blanco Tequila - 750 mL",
+      handle: "excellia-blanco-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Clover reads 7500 mL. The product barcode maps to the 750 mL Blanco in US catalogs.",
+      priceRange: { minVariantPrice: { amount: "44.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-excellia-blanco-750ml.webp", altText: "Excellia Blanco Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila100", title: "750ml Bottle", price: { amount: "44.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-101",
+      title: "Excellia Reposado Tequila - 750 mL",
+      handle: "excellia-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Excellia Reposado is matured in used Cognac and Sauternes casks. The US product catalog identifies this SKU as 750 mL.",
+      priceRange: { minVariantPrice: { amount: "67.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-excellia-reposado-750ml.webp", altText: "Excellia Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila101", title: "750ml Bottle", price: { amount: "67.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-102",
+      title: "Exotico Reposado Tequila - 750 mL",
+      handle: "exotico-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Exotico rests the spirit in white oak bourbon barrels for six months. North Carolina confirms the 750 mL UPC at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "18.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-exotico-reposado-750ml.webp", altText: "Exotico Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila102", title: "750ml Bottle", price: { amount: "18.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-103",
+      title: "Familia Camarena Reposado Tequila - 1.75 L",
+      handle: "camarena-reposado-tequila-175l",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Clover says 1.5 L. The matching barcode identifies Reposado in the 1.75 L bottle. Camarena ages this reposado for 60 days in Tennessee whiskey barrels.",
+      priceRange: { minVariantPrice: { amount: "45.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-camarena-reposado-175l.webp", altText: "Familia Camarena Reposado Tequila - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila103", title: "1.75L Bottle", price: { amount: "45.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -7082,6 +8260,82 @@ const READY_TO_ENJOY_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/rtd-carolans-irish-cream-175l.webp", altText: "Carolans Original Irish Cream - 750 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd36", title: "750ml Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-37",
+      title: "Delola Bella Berry Vodka Spritz - 750 mL",
+      handle: "delola-spritz-bella-berry-750ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍸 Vodka, berries and hibiscus",
+      type: "🍹 Sparkling vodka cocktail",
+      badges: [{ label: "21 PROOF", score: "10.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. label approval for the 10.5% Bella Berry Vodka Spritz identifies the applicant in Clermont, Kentucky.",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-delola-spritz-bella-berry-750ml.webp", altText: "Delola Bella Berry Vodka Spritz - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd37", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-38",
+      title: "Evan Williams Spiced Apple Cider - 750 mL",
+      handle: "evan-williams-spiced-cider",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍏 Apple cider liqueur blended with aged bourbon whiskey",
+      type: "🍹 Bourbon and spiced apple cider cocktail",
+      badges: [{ label: "34 PROOF", score: "17% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Evan Williams lists its seasonal spiced apple cider at 34 proof. North Carolina confirms the 750 mL SKU.",
+      priceRange: { minVariantPrice: { amount: "9.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-evan-williams-spiced-cider.webp", altText: "Evan Williams Spiced Apple Cider - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd38", title: "750ml Bottle", price: { amount: "9.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-39",
+      title: "Daily’s Blue Hawaiian Frozen Cocktail Pouch - 295 mL",
+      handle: "dailys-blue-hawaiian-frozen-cocktail-295ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍸 Wine with pineapple, coconut and citrus flavors",
+      type: "🍹 Frozen wine cocktail",
+      badges: [{ label: "10 PROOF", score: "5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Daily’s lists 1% juice and a serving of one 295 mL pouch.",
+      priceRange: { minVariantPrice: { amount: "3.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-dailys-blue-hawaiian-295ml.webp", altText: "Daily’s Blue Hawaiian Frozen Cocktail Pouch - 295 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd39", title: "295ml Bottle", price: { amount: "3.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-40",
+      title: "Daily’s Strawberry Daiquiri Frozen Cocktail Pouch - 295 mL",
+      handle: "dailys-strawberry-daiquiri-frozen-cocktail-295ml",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍓 Wine with strawberry flavor",
+      type: "🍹 Frozen wine cocktail",
+      badges: [{ label: "10 PROOF", score: "5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Daily’s lists 1% juice and a serving of one 295 mL pouch.",
+      priceRange: { minVariantPrice: { amount: "3.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-dailys-strawberry-daiquiri-295ml.webp", altText: "Daily’s Strawberry Daiquiri Frozen Cocktail Pouch - 295 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd40", title: "295ml Bottle", price: { amount: "3.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -7294,6 +8548,652 @@ const BEYOND_THE_CLASSICS_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "10.99", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/beyond-christian-brothers-vs-750ml.webp", altText: "The Christian Brothers VS Very Smooth Brandy 750ml bottle with snifter glass" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond11", title: "750ml Bottle", price: { amount: "10.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-12",
+      title: "Dolin Dry Vermouth de Chambéry - 750 mL",
+      handle: "dolin-dry-vermouth-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🍇 Ugni blanc wine, fortifying spirit and a blend of botanicals and spices",
+      type: "🥃 Dry French vermouth",
+      badges: [{ label: "35 PROOF", score: "17.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Dolin describes a blend of 15 botanicals and spices. The US importer lists the 750 mL bottle at 17.5%.",
+      priceRange: { minVariantPrice: { amount: "15.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dolin-dry-vermouth-750ml.webp", altText: "Dolin Dry Vermouth de Chambéry - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond12", title: "750ml Bottle", price: { amount: "15.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-13",
+      title: "Dolin Rouge Vermouth de Chambéry - 750 mL",
+      handle: "dolin-rouge-vermouth-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🍇 Ugni blanc wine, fortifying spirit, sugar and botanicals including coriander, hyssop and rhubarb",
+      type: "🥃 Sweet red French vermouth",
+      badges: [{ label: "32 PROOF", score: "16% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer lists more than 30 plants and spices. The US importer identifies this sweet vermouth as Rouge.",
+      priceRange: { minVariantPrice: { amount: "15.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dolin-rouge-vermouth-750ml.webp", altText: "Dolin Rouge Vermouth de Chambéry - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond13", title: "750ml Bottle", price: { amount: "15.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-14",
+      title: "Del Maguey Vida Clásico Mezcal - 750 mL",
+      handle: "del-maguey-vida-clasico-mezcal-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇲🇽 Mexico",
+      composition: "🍇 Espadín agave (Agave angustifolia)",
+      type: "🥃 Espadín mezcal",
+      badges: [{ label: "84 PROOF", score: "42% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Del Maguey lists the original Vida Clásico from this village at 42% ABV.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-del-maguey-vida-clasico-750ml.webp", altText: "Del Maguey Vida Clásico Mezcal - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond14", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-15",
+      title: "Dr. McGillicuddy's Butterscotch Liqueur - 750 mL",
+      handle: "dr-mcgillicuddys-butterscotch-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇨🇦 Canada",
+      composition: "🍇 Sweetened spirit with butterscotch flavor",
+      type: "🥃 Butterscotch liqueur",
+      badges: [{ label: "42 PROOF", score: "21% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US listing identifies Canadian origin. The Quebec liquor board lists the 750 mL product at 21%.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dr-mcgillicuddys-butterscotch-750ml.webp", altText: "Dr. McGillicuddy's Butterscotch Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond15", title: "750ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-16",
+      title: "Dr. McGillicuddy's Cherry Liqueur - 750 mL",
+      handle: "dr-mcgillicuddys-cherry-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇨🇦 Canada",
+      composition: "🍒 Sweetened spirit with cherry flavor",
+      type: "🥃 Cherry schnapps liqueur",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina matches the 750 mL US barcode to 30 proof.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dr-mcgillicuddys-cherry-750ml.webp", altText: "Dr. McGillicuddy's Cherry Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond16", title: "750ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-17",
+      title: "Dr. McGillicuddy's Mentholmint Liqueur - 750 mL",
+      handle: "dr-mcgillicuddys-mentholmint-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇨🇦 Canada",
+      composition: "🍇 Sweetened spirit with menthol and mint flavor",
+      type: "🥃 Mint schnapps liqueur",
+      badges: [{ label: "48 PROOF", score: "24% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL US bottle states Product of Canada and 48 proof.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dr-mcgillicuddys-mentholmint-750ml.webp", altText: "Dr. McGillicuddy's Mentholmint Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond17", title: "750ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-18",
+      title: "Dr. McGillicuddy's Root Beer Liqueur - 750 mL",
+      handle: "dr-mcgillicuddys-root-beer-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇨🇦 Canada",
+      composition: "🍇 Sweetened spirit with root beer flavor",
+      type: "🥃 Root-beer-flavored liqueur",
+      badges: [{ label: "42 PROOF", score: "21% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Clover name omits the bottle size. North Carolina lists this UPC as 750 mL and 42 proof.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dr-mcgillicuddys-root-beer-750ml.webp", altText: "Dr. McGillicuddy's Root Beer Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond18", title: "750ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-19",
+      title: "El Dorado Golden Rum Cream Liqueur - 750 mL",
+      handle: "el-dorado-rum-cream-liquor-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇬🇾 Guyana",
+      composition: "🍇 Aged Demerara rum blended with dairy cream",
+      type: "🥃 Rum cream liqueur",
+      badges: [{ label: "33 PROOF", score: "16.5% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina confirms 33 proof for this 750 mL UPC. Contains dairy.",
+      priceRange: { minVariantPrice: { amount: "21.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-el-dorado-rum-cream-750ml.webp", altText: "El Dorado Golden Rum Cream Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond19", title: "750ml Bottle", price: { amount: "21.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-20",
+      title: "Amaretto di Amore Liqueur - 750 mL",
+      handle: "di-amore-amaretto-superiore-liqueur",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇹 Italy",
+      composition: "🍇 Sweetened spirit with apricot essence and an almond flavor",
+      type: "🥃 Amaretto liqueur",
+      badges: [{ label: "42 PROOF", score: "21% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 750 mL bottle is 42 proof.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-di-amore-amaretto.webp", altText: "Amaretto di Amore Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond20", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-21",
+      title: "D’USSÉ VSOP Cognac - 200 mL",
+      handle: "dusse-vsop-cognac",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🍇 Oak-aged eaux-de-vie distilled from grape wine",
+      type: "🥃 VSOP cognac",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "D’USSÉ produces this VSOP at Château de Cognac. The US 200 mL bottle is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dusse-vsop-cognac.webp", altText: "D’USSÉ VSOP Cognac - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond21", title: "200ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-22",
+      title: "DeKuyper Buttershots Butterscotch Schnapps - 375 mL",
+      handle: "dekuyper-buttershots-schnapps-375ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Sweetened spirit with butterscotch flavor",
+      type: "🥃 Butterscotch schnapps liqueur",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 375 mL US bottle is 30 proof.",
+      priceRange: { minVariantPrice: { amount: "6.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dekuyper-buttershots-375ml.webp", altText: "DeKuyper Buttershots Butterscotch Schnapps - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond22", title: "375ml Bottle", price: { amount: "6.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-23",
+      title: "DeKuyper Dark Crème de Cacao Liqueur - 750 mL",
+      handle: "dekuyper-creme-de-cocoa-liqueur",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍫 Sweetened spirit with African cacao and Madagascar vanilla",
+      type: "🥃 Dark chocolate liqueur",
+      badges: [{ label: "48 PROOF", score: "24% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies the dark crème de cacao. North Carolina lists the 750 mL bottle at 48 proof.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dekuyper-creme-de-cocoa.webp", altText: "DeKuyper Dark Crème de Cacao Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond23", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-24",
+      title: "DeKuyper Triple Sec - 1 L",
+      handle: "dekuyper-triple-sec-liqueur-1l",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍊 Sweetened spirit with orange flavor",
+      type: "🥃 Orange liqueur (triple sec)",
+      badges: [{ label: "48 PROOF", score: "24% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 1 L bottle label states 48 proof.",
+      priceRange: { minVariantPrice: { amount: "12.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dekuyper-triple-sec-1l.webp", altText: "DeKuyper Triple Sec - 1 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond24", title: "1L Bottle", price: { amount: "12.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-25",
+      title: "DeKuyper Watermelon Pucker Schnapps - 750 mL",
+      handle: "dekuyper-pucker-watermelon-schnapps-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍉 Sweetened spirit with watermelon flavor",
+      type: "🥃 Watermelon schnapps liqueur",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies the 750 mL plastic (PET) bottle at 30 proof.",
+      priceRange: { minVariantPrice: { amount: "12.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dekuyper-pucker-watermelon-750ml.webp", altText: "DeKuyper Watermelon Pucker Schnapps - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond25", title: "750ml Bottle", price: { amount: "12.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-26",
+      title: "DeKuyper Triple Sec - 375 mL",
+      handle: "dekuyper-triple-sec-liqueur-375ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍊 Sweetened spirit with orange flavor",
+      type: "🥃 Orange liqueur (triple sec)",
+      badges: [{ label: "48 PROOF", score: "24% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 375 mL bottle label states 48 proof.",
+      priceRange: { minVariantPrice: { amount: "6.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dekuyper-triple-sec-375ml.webp", altText: "DeKuyper Triple Sec - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond26", title: "375ml Bottle", price: { amount: "6.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-27",
+      title: "E&J XO Brandy - 750 mL",
+      handle: "ej-xo-brandy",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Oak-aged distillate of California grape wine",
+      type: "🥃 American XO grape brandy",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The black-label XO is the brand’s extra-smooth expression.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-ej-xo-brandy.webp", altText: "E&J XO Brandy - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond27", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-28",
+      title: "E&J Peach Flavored Brandy - 750 mL",
+      handle: "ej-peach-flavored-brandy-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍑 California grape brandy with peach flavor",
+      type: "🥃 Peach-flavored brandy",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina lists this exact 750 mL peach UPC at 60 proof.",
+      priceRange: { minVariantPrice: { amount: "12.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-ej-peach-brandy-750ml.webp", altText: "E&J Peach Flavored Brandy - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond28", title: "750ml Bottle", price: { amount: "12.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-29",
+      title: "Dorda Double Chocolate Liqueur - 750 mL",
+      handle: "dorda-double-chocolate-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇵🇱 Poland",
+      composition: "🍫 Dark chocolate, milk and Chopin Rye Vodka",
+      type: "🥃 Chocolate liqueur",
+      badges: [{ label: "36 PROOF", score: "18% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer’s US technical sheet lists milk in this 36-proof chocolate liqueur.",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dorda-double-chocolate-750ml.webp", altText: "Dorda Double Chocolate Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond29", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-30",
+      title: "D'USSÉ VSOP Cognac - 1.75 L",
+      handle: "dusse-vsop-cognac-175l",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🍇 Grape wine distilled into eaux-de-vie, then aged in oak",
+      type: "🥃 VSOP Cognac",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The VSOP blend ages at least four and a half years in the château’s cellars.",
+      priceRange: { minVariantPrice: { amount: "99.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dusse-vsop-cognac-175l.webp", altText: "D'USSÉ VSOP Cognac - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond30", title: "1.75L Bottle", price: { amount: "99.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-31",
+      title: "E&J VS Brandy - 750 mL",
+      handle: "ej-vs-brandy",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Distillate of wine made from California grapes",
+      type: "🥃 American VS grape brandy",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 750 mL original VS bottling is aged in oak and bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "10.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-ej-vs-brandy.webp", altText: "E&J VS Brandy - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond31", title: "750ml Bottle", price: { amount: "10.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-32",
+      title: "E&J VSOP Grand Blue Brandy - 750 mL",
+      handle: "ej-grand-blue-vsop-brandy",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Oak-aged distillate of California grape wine",
+      type: "🥃 American VSOP grape brandy",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Grand Blue is E&J’s VSOP expression, bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "12.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-ej-grand-blue-vsop-brandy.webp", altText: "E&J VSOP Grand Blue Brandy - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond32", title: "750ml Bottle", price: { amount: "12.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-33",
+      title: "Dr. McGillicuddy's Apple Pie Liqueur - 750 mL",
+      handle: "dr-mcgillicuddys-apple-pie-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇨🇦 Canada",
+      composition: "🍏 Sweetened spirit with apple and cinnamon flavors",
+      type: "🥃 Apple-pie-flavored liqueur",
+      badges: [{ label: "42 PROOF", score: "21% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The apple pie expression is bottled at 42 proof.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dr-mcgillicuddys-apple-pie-750ml.webp", altText: "Dr. McGillicuddy's Apple Pie Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond33", title: "750ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-34",
+      title: "E&J VS Brandy - 375 mL",
+      handle: "ej-vs-brandy-375ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Distillate of wine made from California grapes",
+      type: "🥃 American VS grape brandy",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 375 mL original VS bottling is aged in oak and bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "6.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-ej-vs-brandy-375ml.webp", altText: "E&J VS Brandy - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond34", title: "375ml Bottle", price: { amount: "6.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-35",
+      title: "Disaronno Originale Amaretto - 375 mL",
+      handle: "disaronno-originale-amaretto-375ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇹 Italy",
+      composition: "🍇 Alcohol, water, sugar, flavoring, glucose syrup and caramel",
+      type: "🥃 Amaretto liqueur",
+      badges: [{ label: "56 PROOF", score: "28% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Disaronno Originale in the 375 mL bottle. The maker describes an almond and vanilla aroma.",
+      priceRange: { minVariantPrice: { amount: "20.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-disaronno-originale-375ml.webp", altText: "Disaronno Originale Amaretto - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond35", title: "375ml Bottle", price: { amount: "20.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-36",
+      title: "Disaronno Originale Amaretto - 200 mL",
+      handle: "disaronno-originale-amaretto-200ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇹 Italy",
+      composition: "🍇 Alcohol, water, sugar, flavoring, glucose syrup and caramel",
+      type: "🥃 Amaretto liqueur",
+      badges: [{ label: "56 PROOF", score: "28% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Disaronno Originale in the 200 mL bottle. The maker describes an almond and vanilla aroma.",
+      priceRange: { minVariantPrice: { amount: "12.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-disaronno-originale-200ml.webp", altText: "Disaronno Originale Amaretto - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond36", title: "200ml Bottle", price: { amount: "12.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-37",
+      title: "Disaronno Originale Amaretto - 750 mL",
+      handle: "disaronno-originale-amaretto-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇹 Italy",
+      composition: "🍇 Alcohol, water, sugar, flavoring, glucose syrup and caramel",
+      type: "🥃 Amaretto liqueur",
+      badges: [{ label: "56 PROOF", score: "28% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Disaronno Originale in the 750 mL bottle. The maker describes an almond and vanilla aroma.",
+      priceRange: { minVariantPrice: { amount: "32.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-disaronno-originale-750ml.webp", altText: "Disaronno Originale Amaretto - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond37", title: "750ml Bottle", price: { amount: "32.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-38",
+      title: "DeKuyper Green Crème de Menthe Liqueur - 750 mL",
+      handle: "dekuyper-creme-de-menthe-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Sweetened spirit flavored with mint leaves",
+      type: "🥃 Green mint liqueur",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies green crème de menthe. The US listing is 60 proof.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dekuyper-creme-de-menthe-750ml.webp", altText: "DeKuyper Green Crème de Menthe Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond38", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-39",
+      title: "DeKuyper Hot Damn! Cinnamon Schnapps - 750 mL",
+      handle: "dekuyper-hot-damn-cinnamon-schnapps-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Sweetened spirit with cinnamon flavor",
+      type: "🥃 Cinnamon schnapps liqueur",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina identifies this Hot Damn! expression as 30 proof.",
+      priceRange: { minVariantPrice: { amount: "12.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dekuyper-hot-damn-750ml.webp", altText: "DeKuyper Hot Damn! Cinnamon Schnapps - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond39", title: "750ml Bottle", price: { amount: "12.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-40",
+      title: "DeKuyper Peachtree Peach Schnapps - 750 mL",
+      handle: "dekuyper-peachtree-schnapps-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍑 Sweetened spirit with peach flavor",
+      type: "🥃 Peach schnapps liqueur",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL US bottle is 30 proof.",
+      priceRange: { minVariantPrice: { amount: "12.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dekuyper-peachtree-750ml.webp", altText: "DeKuyper Peachtree Peach Schnapps - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond40", title: "750ml Bottle", price: { amount: "12.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-41",
+      title: "DeKuyper Sour Apple Pucker Schnapps - 750 mL",
+      handle: "dekuyper-pucker-sour-apple-schnapps-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍏 Sweetened spirit with tart green apple flavor",
+      type: "🥃 Sour apple schnapps liqueur",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL US bottle is 30 proof.",
+      priceRange: { minVariantPrice: { amount: "14.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-dekuyper-pucker-sour-apple-750ml.webp", altText: "DeKuyper Sour Apple Pucker Schnapps - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond41", title: "750ml Bottle", price: { amount: "14.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-42",
+      title: "Everclear 190 Proof Grain Alcohol - 200 mL",
+      handle: "everclear-190-proof-grain-alcohol",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Neutral alcohol distilled from American grain",
+      type: "🥃 Neutral grain spirit",
+      badges: [{ label: "190 PROOF", score: "95% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Luxco’s product specifications identify the 200 mL SKU as the 190-proof version.",
+      priceRange: { minVariantPrice: { amount: "6.29", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-everclear-190-grain-alcohol.webp", altText: "Everclear 190 Proof Grain Alcohol - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond42", title: "200ml Bottle", price: { amount: "6.29", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-43",
+      title: "Everclear 190 Proof Grain Alcohol - 375 mL",
+      handle: "everclear-190-proof-grain-alcohol-flask",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Neutral alcohol distilled from American grain",
+      type: "🥃 Neutral grain spirit",
+      badges: [{ label: "190 PROOF", score: "95% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Luxco’s product specifications identify the 375 mL SKU as the 190-proof version.",
+      priceRange: { minVariantPrice: { amount: "11.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-everclear-190-grain-alcohol-flask.webp", altText: "Everclear 190 Proof Grain Alcohol - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond43", title: "375ml Bottle", price: { amount: "11.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-44",
+      title: "Fee Brothers Cherry Bitters - 150 mL",
+      handle: "fee-brothers-cherry-bitters-150ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍒 Water, vegetable glycerin, cherry and other flavorings, nutmeg extract and citric acid",
+      type: "🥃 Cherry cocktail bitters",
+      badges: [{ label: "9.6 PROOF", score: "4.8% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Fee Brothers publishes 4.8% ABV for its 150 mL cherry bitters.",
+      priceRange: { minVariantPrice: { amount: "10.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-fee-brothers-cherry-bitters-150ml.webp", altText: "Fee Brothers Cherry Bitters - 150 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond44", title: "150ml Bottle", price: { amount: "10.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-45",
+      title: "Fee Brothers Cranberry Bitters - 150 mL",
+      handle: "fee-brothers-cranberry-bitters-150ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Water, glycerin, cranberry and other flavorings, and citric acid",
+      type: "🥃 Cranberry cocktail bitters",
+      badges: [{ label: "8.2 PROOF", score: "4.1% ABV" }],
+      batchLabel: "B6",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Fee Brothers publishes 4.1% ABV for its 150 mL cranberry bitters.",
+      priceRange: { minVariantPrice: { amount: "10.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-fee-brothers-cranberry-bitters-150ml.webp", altText: "Fee Brothers Cranberry Bitters - 150 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond45", title: "150ml Bottle", price: { amount: "10.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
