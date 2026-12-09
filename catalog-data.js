@@ -3158,6 +3158,994 @@ const WHISKEY_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/whiskey-ezra-brooks-99-port-cask.webp", altText: "Ezra Brooks 99 Port Wine Cask Finish Bourbon - 750 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey172", title: "750ml Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-173",
+      title: "Horse Soldier Straight Bourbon Whiskey - 750 mL",
+      handle: "horse-soldier-straight-bourbon-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Straight bourbon whiskey",
+      badges: [{ label: "87 PROOF", score: "43.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The original Horse Soldier bourbon is the 87-proof expression. The producer describes it as a four-year straight bourbon.",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-horse-soldier-straight-bourbon-750ml.webp", altText: "Horse Soldier Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey173", title: "750ml Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-174",
+      title: "Stellum Black Fibonacci Blend No. 1 Rye Whiskey - 750 mL",
+      handle: "stellum-fibonacci-blend-1-rye-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Six rye whiskey blends combined in Fibonacci proportions",
+      type: "🥃 Cask-strength blend of straight rye whiskeys",
+      badges: [{ label: "115.12 PROOF", score: "57.56% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The UPC identifies Fibonacci Blend No. 1. This release was bottled at 115.12 proof.",
+      priceRange: { minVariantPrice: { amount: "99.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-stellum-fibonacci-rye-750ml.webp", altText: "Stellum Black Fibonacci Blend No. 1 Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey174", title: "750ml Bottle", price: { amount: "99.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-175",
+      title: "The GlenDronach Original 12 Year Old Highland Single Malt Scotch Whisky - 750 mL",
+      handle: "the-glendronach-12-year-original-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malted barley",
+      type: "🥃 12-year Highland single malt Scotch whisky",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "GlenDronach matures the whisky in Spanish Pedro Ximénez and Oloroso sherry casks.",
+      priceRange: { minVariantPrice: { amount: "63.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-glendronach-12yr-750ml.webp", altText: "The GlenDronach Original 12 Year Old Highland Single Malt Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey175", title: "750ml Bottle", price: { amount: "63.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-176",
+      title: "The Glenlivet 12 Year Old Single Malt Scotch Whisky - 375 mL",
+      handle: "the-glenlivet-12-year-double-oak-375ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malted barley",
+      type: "🥃 12-year Speyside single malt Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US barcode identifies the 375 mL, 80-proof bottle of The Glenlivet 12.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-glenlivet-12yr-375ml.webp", altText: "The Glenlivet 12 Year Old Single Malt Scotch Whisky - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey176", title: "375ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-177",
+      title: "Green Spot Single Pot Still Irish Whiskey - 750 mL",
+      handle: "green-spot-single-pot-still-irish-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🌾 Malted and unmalted barley",
+      type: "🥃 Single pot still Irish whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Triple-distilled in copper pot stills.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-green-spot-irish-750ml.webp", altText: "Green Spot Single Pot Still Irish Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey177", title: "750ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-178",
+      title: "Gunnar’s Wheated Bourbon - 750 mL",
+      handle: "gunnars-wheated-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 63% corn, 34% wheat, 3% barley",
+      type: "🥃 Wheated bourbon whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The brand spells its name Gunnar’s. The standard wheated bourbon is 90 proof.",
+      priceRange: { minVariantPrice: { amount: "38.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-gunnars-wheated-bourbon-750ml.webp", altText: "Gunnar’s Wheated Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey178", title: "750ml Bottle", price: { amount: "38.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-179",
+      title: "Hand Barrel Double Oak Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "hand-barrel-kentucky-straight-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 64% corn, 24% rye, 12% malted barley",
+      type: "🥃 Double-oaked Kentucky straight bourbon whiskey",
+      badges: [{ label: "105 PROOF", score: "52.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Distilled, aged and bottled in Kentucky. Finished in a second new charred American white oak barrel.",
+      priceRange: { minVariantPrice: { amount: "74.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-hand-barrel-bourbon-750ml.webp", altText: "Hand Barrel Double Oak Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey179", title: "750ml Bottle", price: { amount: "74.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-180",
+      title: "Hard Truth High Road Sweet Mash Rye Whiskey - 750 mL",
+      handle: "hard-truth-high-road-sweet-mash-rye",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 55% rye, 36% corn, 9% malted barley",
+      type: "🥃 Sweet mash straight rye whiskey",
+      badges: [{ label: "93 PROOF", score: "46.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bottled at 93 proof.",
+      priceRange: { minVariantPrice: { amount: "41.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-hard-truth-high-road-rye.webp", altText: "Hard Truth High Road Sweet Mash Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey180", title: "750ml Bottle", price: { amount: "41.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-181",
+      title: "Hard Truth Sweet Mash Bourbon - 750 mL",
+      handle: "hard-truth-sweet-mash-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 73% corn, 19% rye, 8% malted barley",
+      type: "🥃 Sweet mash bourbon whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Made from grain to glass in Brown County and bottled at 90 proof.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-hard-truth-sweet-mash-bourbon-750ml.webp", altText: "Hard Truth Sweet Mash Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey181", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-182",
+      title: "Hard Truth Sweet Mash Rye Whiskey - 750 mL",
+      handle: "hard-truth-sweet-mash-rye-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 94% rye, 6% malted barley (mash bill 1)",
+      type: "🥃 Barrel-strength sweet mash straight rye whiskey",
+      badges: [{ label: "115.2 PROOF", score: "57.6% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer bottles at barrel strength. NC lists 112 proof, Ohio lists 115 proof and batch 001 records 115.2 proof under the same UPC. Read the proof on the shelf bottle.",
+      priceRange: { minVariantPrice: { amount: "79.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-hard-truth-sweet-mash-rye-750ml.webp", altText: "Hard Truth Sweet Mash Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey182", title: "750ml Bottle", price: { amount: "79.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-183",
+      title: "Hatozaki Finest Whisky - 750 mL",
+      handle: "hatozaki-finest-japanese-whisky-750ml",
+      category: "WHISKEY",
+      country: "🇯🇵 Japan",
+      composition: "🌾 Malt and grain whiskies, with at least 40% malt whisky",
+      type: "🥃 Blended whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "UPC identifies Hatozaki Finest. The producer confirms use of world and Scotch whiskies.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-hatozaki-finest-japanese-750ml.webp", altText: "Hatozaki Finest Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey183", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-184",
+      title: "Heaven Hill 7 Year Old Bottled-in-Bond Bourbon - 750 mL",
+      handle: "heaven-hill-bottled-in-bond-7-year-bourbon",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 78% corn, 12% malted barley, 10% rye",
+      type: "🥃 7-year-old bottled-in-bond Kentucky straight bourbon",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies the seven-year, 100-proof bottled-in-bond expression.",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-heaven-hill-bib-7yr.webp", altText: "Heaven Hill 7 Year Old Bottled-in-Bond Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey184", title: "750ml Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-185",
+      title: "High West Bourbon Whiskey - 750 mL",
+      handle: "high-west-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Blend of straight bourbon whiskeys",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "High West lists two corn, rye and malted barley recipes. Details of other blending components are proprietary.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-high-west-bourbon-750ml.webp", altText: "High West Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey185", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-186",
+      title: "Heaven’s Door Revelation Double Barrel Whiskey - 750 mL",
+      handle: "heavens-door-revelation-double-barrel-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Two straight bourbons and one straight rye whiskey",
+      type: "🥃 Double-barrel blended whiskey",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The label identifies three distillation origins. The whiskey is blended and rested again in oak.",
+      priceRange: { minVariantPrice: { amount: "59.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-heavens-door-revelation-750ml.webp", altText: "Heaven’s Door Revelation Double Barrel Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey186", title: "750ml Bottle", price: { amount: "59.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-187",
+      title: "Heaven’s Door Refuge Straight Rye Whiskey - 750 mL",
+      handle: "heavens-door-refuge-straight-rye-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 100% rye",
+      type: "🥃 Sherry-cask-finished straight rye whiskey",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Nova Scotia’s liquor authority classifies Refuge as American. A published bottle review reports Canadian distillation. Confirm the distillation statement on the shelf bottle.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-heavens-door-refuge-rye-750ml.webp", altText: "Heaven’s Door Refuge Straight Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey187", title: "750ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-188",
+      title: "High n' Wicked 5 Year Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "high-n-wicked-kentucky-straight-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 51% corn, 39% rye and 10% malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "104 PROOF", score: "52% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode matches the standard 104-proof, five-year sweet-mash bourbon.",
+      priceRange: { minVariantPrice: { amount: "79.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-high-n-wicked-bourbon-750ml.webp", altText: "High n' Wicked 5 Year Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey188", title: "750ml Bottle", price: { amount: "79.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-189",
+      title: "Heaven’s Door Ascension Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "heavens-door-ascension-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Two corn-based Kentucky straight bourbons, one high-rye and one traditional",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The blend includes whiskey distilled at Heaven’s Door’s Six Mile Creek facility.",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-heavens-door-ascension-750ml.webp", altText: "Heaven’s Door Ascension Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey189", title: "750ml Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-190",
+      title: "High n' Wicked 5 Year Cask Strength Kentucky Straight Rye Whiskey - 750 mL",
+      handle: "high-n-wicked-5yr-cask-strength-rye",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 91% rye, 9% malted barley",
+      type: "🥃 Cask-strength Kentucky straight rye whiskey",
+      badges: [{ label: "124 PROOF", score: "62% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This UPC identifies the cask-strength rye. The producer lists 124 proof for its published release. Check the shelf bottle for its batch proof.",
+      priceRange: { minVariantPrice: { amount: "72.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-high-n-wicked-cask-strength-rye.webp", altText: "High n' Wicked 5 Year Cask Strength Kentucky Straight Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey190", title: "750ml Bottle", price: { amount: "72.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-191",
+      title: "High n' Wicked No. 7 Foursquare Mark X 2007 Finish Single Grain Irish Whiskey - 750 mL",
+      handle: "high-n-wicked-foursquare-single-grain-irish-750ml",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🌾 95% French maize and 5% Irish malted barley",
+      type: "🥃 Rum-cask-finished single grain Irish whiskey",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Singular Limited Release No. 7 was finished for six months in Foursquare Mark X 2007 Barbados rum casks.",
+      priceRange: { minVariantPrice: { amount: "77.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-high-n-wicked-foursquare-irish-750ml.webp", altText: "High n' Wicked No. 7 Foursquare Mark X 2007 Finish Single Grain Irish Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey191", title: "750ml Bottle", price: { amount: "77.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-192",
+      title: "High West Campfire Whiskey - 750 mL",
+      handle: "high-west-campfire-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Bourbon and rye whiskeys made with corn, rye and malted grains, plus peated malt Scotch whisky",
+      type: "🥃 Blend of bourbon, rye and malt Scotch whiskies",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "High West combines American bourbon and rye with peated malt Scotch whisky.",
+      priceRange: { minVariantPrice: { amount: "79.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-high-west-campfire-750ml.webp", altText: "High West Campfire Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey192", title: "750ml Bottle", price: { amount: "79.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-193",
+      title: "High West Double Rye Whiskey - 750 mL",
+      handle: "high-west-double-rye-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Blend of straight rye whiskeys made from rye, malted rye and malted barley",
+      type: "🥃 Blend of straight rye whiskeys",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Double Rye combines column- and pot-distilled rye whiskeys aged at least two years.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-high-west-double-rye-750ml.webp", altText: "High West Double Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey193", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-194",
+      title: "Highland Park 12 Year Old Single Malt Scotch Whisky - 750 mL",
+      handle: "highland-park-12-year-single-malt-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malted barley",
+      type: "🥃 12-year single malt Scotch whisky",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. 750 mL SKU is 86 proof. The distillery matures this single malt in sherry-seasoned oak.",
+      priceRange: { minVariantPrice: { amount: "62.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-highland-park-12yr-750ml.webp", altText: "Highland Park 12 Year Old Single Malt Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey194", title: "750ml Bottle", price: { amount: "62.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-195",
+      title: "High West Rendezvous Rye Whiskey - 750 mL",
+      handle: "high-west-rendezvous-rye-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Blend of straight rye whiskeys made from rye, malted rye and malted barley",
+      type: "🥃 Blend of straight rye whiskeys",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies the 92-proof Rendezvous Rye.",
+      priceRange: { minVariantPrice: { amount: "67.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-high-west-rendezvous-rye-750ml.webp", altText: "High West Rendezvous Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey195", title: "750ml Bottle", price: { amount: "67.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-196",
+      title: "HM The King Blended Scotch Whisky - 750 mL",
+      handle: "hm-the-king-blended-scotch-whisky-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Highland malt whiskies and Scottish grain whiskies",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The matching barcode identifies HM The King blended Scotch, bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-hm-the-king-scotch-750ml.webp", altText: "HM The King Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey196", title: "750ml Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-197",
+      title: "Fireball Torch’d Vanilla Whisky - 200 mL",
+      handle: "fireball-torchd-vanilla-whisky-200ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Whisky with vanilla and cinnamon flavors",
+      type: "🥃 Vanilla and cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Iowa identifies the 200 mL size at 66 proof. Fireball reports U.S. and Canadian production sites.",
+      priceRange: { minVariantPrice: { amount: "4.59", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-torchd-vanilla-200ml.webp", altText: "Fireball Torch’d Vanilla Whisky - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey197", title: "200ml Bottle", price: { amount: "4.59", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-198",
+      title: "Fireball Torch’d Vanilla Whisky PET - 750 mL",
+      handle: "fireball-torchd-vanilla-whisky",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Whisky with vanilla and cinnamon flavors",
+      type: "🥃 Vanilla and cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Iowa identifies the 750 mL PET bottle at 66 proof. Fireball reports U.S. and Canadian production sites.",
+      priceRange: { minVariantPrice: { amount: "14.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-torchd-vanilla.webp", altText: "Fireball Torch’d Vanilla Whisky PET - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey198", title: "750ml Bottle", price: { amount: "14.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-199",
+      title: "Horse Soldier Small Batch Straight Bourbon Whiskey - 750 mL",
+      handle: "horse-soldier-signature-small-batch-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, wheat and malted barley",
+      type: "🥃 Small-batch wheated straight bourbon",
+      badges: [{ label: "95 PROOF", score: "47.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Horse Soldier identifies this as its 95-proof wheated bourbon.",
+      priceRange: { minVariantPrice: { amount: "74.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-horse-soldier-signature-750ml.webp", altText: "Horse Soldier Small Batch Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey199", title: "750ml Bottle", price: { amount: "74.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-200",
+      title: "Four Roses Small Batch Select Bourbon - 750 mL",
+      handle: "four-roses-small-batch-select-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Small batch Kentucky straight bourbon",
+      badges: [{ label: "104 PROOF", score: "52% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Four Roses blends six recipes for this non-chill-filtered 104-proof Small Batch Select.",
+      priceRange: { minVariantPrice: { amount: "51.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-four-roses-small-batch-select-750ml.webp", altText: "Four Roses Small Batch Select Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey200", title: "750ml Bottle", price: { amount: "51.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-201",
+      title: "Fireball Cinnamon Whisky 10 Pack - 10 x 50 mL",
+      handle: "fireball-cinnamon-whisky-10-pack-50ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌶️ Whisky with natural cinnamon flavor",
+      type: "🥃 Cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The UPC identifies a 10 × 50 mL pack. Clover lists 50 mL at $0.99, the same price as the single mini (#511). Confirm the selling unit and price on the shelf before using this listing.",
+      priceRange: { minVariantPrice: { amount: "0.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-10pack-50ml.webp", altText: "Fireball Cinnamon Whisky 10 Pack - 10 x 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey201", title: "10 x 50ml Pack", price: { amount: "0.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-202",
+      title: "Gentleman’s Cut Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "gentlemans-cut-kentucky-straight-bourbon",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 75% corn, 21% rye and 4% malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Gentleman’s Cut matures this bourbon for five to seven years and bottles it at 90 proof.",
+      priceRange: { minVariantPrice: { amount: "84.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-gentlemans-cut-bourbon.webp", altText: "Gentleman’s Cut Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey202", title: "750ml Bottle", price: { amount: "84.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-203",
+      title: "Four Roses Small Batch Bourbon - 750 mL",
+      handle: "four-roses-small-batch-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Small batch Kentucky straight bourbon",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Four Roses blends four bourbon recipes and bottles its Small Batch at 90 proof.",
+      priceRange: { minVariantPrice: { amount: "35.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-four-roses-small-batch-750ml.webp", altText: "Four Roses Small Batch Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey203", title: "750ml Bottle", price: { amount: "35.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-204",
+      title: "Four Roses Single Barrel Bourbon - 750 mL",
+      handle: "four-roses-single-barrel-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Single barrel Kentucky straight bourbon",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The standard Single Barrel bottle is 100 proof. Individual barrels carry their own warehouse and barrel numbers.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-four-roses-single-barrel-750ml.webp", altText: "Four Roses Single Barrel Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey204", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-205",
+      title: "George Dickel 15 Year Old Single Barrel Tennessee Whisky - 750 mL",
+      handle: "george-dickel-15-year-single-barrel-whisky-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 84% corn, 8% rye and 8% malted barley",
+      type: "🥃 15-year single-barrel Tennessee whisky",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The front reference shows 50% ABV. The producer lists 40–52.3% depending on the barrel. Read the store bottle for its exact proof.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-george-dickel-15yr-single-barrel-750ml.webp", altText: "George Dickel 15 Year Old Single Barrel Tennessee Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey205", title: "750ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-206",
+      title: "Glenmorangie The Quinta Ruban 14 Year Old Single Malt Scotch Whisky - 750 mL",
+      handle: "glenmorangie-quinta-ruban-14-year-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malted barley",
+      type: "🥃 14-year port-cask Highland single malt Scotch whisky",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies Quinta Ruban. This 14-year-old expression matures in bourbon and Portuguese port casks.",
+      priceRange: { minVariantPrice: { amount: "74.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-glenmorangie-quinta-ruban-14yr-750ml.webp", altText: "Glenmorangie The Quinta Ruban 14 Year Old Single Malt Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey206", title: "750ml Bottle", price: { amount: "74.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-207",
+      title: "Green River 1885 Kentucky Straight Bourbon Whiskey - 1 L",
+      handle: "green-river-1885-kentucky-straight-bourbon-1l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 76% corn, 15% rye and 9% malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "85 PROOF", score: "42.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Green River’s 1885 is aged four years and bottled at 85 proof. The producer identifies this UPC as the 1 L bottle.",
+      priceRange: { minVariantPrice: { amount: "22.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-green-river-1885-bourbon-1l.webp", altText: "Green River 1885 Kentucky Straight Bourbon Whiskey - 1 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey207", title: "1L Bottle", price: { amount: "22.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-208",
+      title: "Gilbert’s Kentucky Straight Bourbon Whiskey - 1 L",
+      handle: "gilberts-kentucky-straight-bourbon-1l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn-based bourbon grain mash",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 1 L label identifies Allen’s, Ltd. as the bottler and gives 80 proof.",
+      priceRange: { minVariantPrice: { amount: "15.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-gilberts-bourbon-1l.webp", altText: "Gilbert’s Kentucky Straight Bourbon Whiskey - 1 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey208", title: "1L Bottle", price: { amount: "15.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-209",
+      title: "Glenmorangie The Lasanta 12 Year Old Single Malt Scotch Whisky - 750 mL",
+      handle: "glenmorangie-lasanta-12-year-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malted barley",
+      type: "🥃 12-year sherry-cask Highland single malt Scotch whisky",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies the 12-year-old Lasanta, matured in bourbon and sherry casks.",
+      priceRange: { minVariantPrice: { amount: "64.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-glenmorangie-lasanta-12yr-750ml.webp", altText: "Glenmorangie The Lasanta 12 Year Old Single Malt Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey209", title: "750ml Bottle", price: { amount: "64.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-210",
+      title: "Glenglassaugh 12 Year Old Highland Single Malt Scotch Whisky - 700 mL",
+      handle: "glenglassaugh-12-year-highland-scotch-700ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malted barley",
+      type: "🥃 12-year Highland single malt Scotch whisky",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies the 700 mL bottle at 45% ABV. Clover lists 750 mL. Check the shelf size before publishing.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-glenglassaugh-12yr-700ml.webp", altText: "Glenglassaugh 12 Year Old Highland Single Malt Scotch Whisky - 700 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey210", title: "700ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-211",
+      title: "George Dickel Rye Whisky - 750 mL",
+      handle: "george-dickel-chill-filtered-rye-whisky",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 95% rye and 5% malted barley",
+      type: "🥃 Rye whisky",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 90-proof rye undergoes chill charcoal filtration.",
+      priceRange: { minVariantPrice: { amount: "28.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-george-dickel-rye.webp", altText: "George Dickel Rye Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey211", title: "750ml Bottle", price: { amount: "28.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-212",
+      title: "George Dickel Bottled in Bond Tennessee Whisky - 750 mL",
+      handle: "george-dickel-bottled-in-bond-13-year-whisky",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 84% corn, 8% rye and 8% malted barley",
+      type: "🥃 Bottled-in-bond Tennessee whisky",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The UPC and reference show the Fall 2008 distilling season, aged 13 years and bottled at 100 proof.",
+      priceRange: { minVariantPrice: { amount: "44.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-george-dickel-bib-13yr.webp", altText: "George Dickel Bottled in Bond Tennessee Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey212", title: "750ml Bottle", price: { amount: "44.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-213",
+      title: "Green River Full Proof Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "green-river-full-proof-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 70% corn, 21% rye, 9% malted barley",
+      type: "🥃 Full-proof Kentucky straight bourbon whiskey",
+      badges: [{ label: "117.3 PROOF", score: "58.65% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Producer’s specification for this UPC lists 117.3 proof.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-green-river-full-proof-750ml.webp", altText: "Green River Full Proof Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey213", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-214",
+      title: "Green River Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "green-river-kentucky-straight-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 70% corn, 21% rye, 9% malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Distilled and bottled by Green River Distilling Co.",
+      priceRange: { minVariantPrice: { amount: "35.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-green-river-bourbon-750ml.webp", altText: "Green River Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey214", title: "750ml Bottle", price: { amount: "35.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-215",
+      title: "Green River Kentucky Straight Rye Whiskey - 750 mL",
+      handle: "green-river-kentucky-straight-rye-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 95% rye, 5% malted barley",
+      type: "🥃 Kentucky straight rye whiskey",
+      badges: [{ label: "95 PROOF", score: "47.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The distillery specifies 95 proof.",
+      priceRange: { minVariantPrice: { amount: "35.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-green-river-rye-750ml.webp", altText: "Green River Kentucky Straight Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey215", title: "750ml Bottle", price: { amount: "35.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-216",
+      title: "Green Spot Château Montelena Single Pot Still Irish Whiskey - 750 mL",
+      handle: "green-spot-chateau-montelena-irish-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🌾 Malted and unmalted barley",
+      type: "🥃 Wine-cask-finished single pot still Irish whiskey",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "First aged in sherry and bourbon casks, then finished for 12 months in Château Montelena Zinfandel casks.",
+      priceRange: { minVariantPrice: { amount: "129.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-green-spot-chateau-montelena-750ml.webp", altText: "Green Spot Château Montelena Single Pot Still Irish Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey216", title: "750ml Bottle", price: { amount: "129.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-217",
+      title: "Fireball Cinnamon Whisky - 100 mL",
+      handle: "fireball-cinnamon-whisky-slim-flask",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌶️ Whisky with natural cinnamon flavor",
+      type: "🥃 Cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 100 mL SKU is the 66-proof whisky. Sazerac reports distilling and bottling in Canada, Kentucky and Maine.",
+      priceRange: { minVariantPrice: { amount: "1.85", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-cinnamon-slim-flask.webp", altText: "Fireball Cinnamon Whisky - 100 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey217", title: "100ml Bottle", price: { amount: "1.85", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-218",
+      title: "Fireball Blazin’ Apple Whisky - 750 mL",
+      handle: "fireball-blazin-apple-whisky",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍏 Whisky with green apple and cinnamon flavors",
+      type: "🥃 Apple and cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. label names Sazerac Company in Louisville. The 750 mL Blazin’ Apple expression is 66 proof.",
+      priceRange: { minVariantPrice: { amount: "14.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-blazin-apple.webp", altText: "Fireball Blazin’ Apple Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey218", title: "750ml Bottle", price: { amount: "14.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-219",
+      title: "Fireball Cinnamon Whisky - 200 mL",
+      handle: "fireball-cinnamon-whisky-pocket-flask",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌶️ Whisky with natural cinnamon flavor",
+      type: "🥃 Cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 200 mL SKU is the 66-proof whisky. Sazerac reports distilling and bottling in Canada, Kentucky and Maine.",
+      priceRange: { minVariantPrice: { amount: "4.59", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-cinnamon-pocket-flask.webp", altText: "Fireball Cinnamon Whisky - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey219", title: "200ml Bottle", price: { amount: "4.59", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-220",
+      title: "Fireball Blazin’ Apple Whisky - 50 mL",
+      handle: "fireball-blazin-apple-whisky-flask",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍏 Whisky with green apple and cinnamon flavors",
+      type: "🥃 Apple and cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. label names Sazerac Company in Louisville. The 50 mL Blazin’ Apple expression is 66 proof.",
+      priceRange: { minVariantPrice: { amount: "0.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-blazin-apple-flask.webp", altText: "Fireball Blazin’ Apple Whisky - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey220", title: "50ml Bottle", price: { amount: "0.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-221",
+      title: "Fireball Cinnamon Whisky - 50 mL",
+      handle: "fireball-cinnamon-whisky-50ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌶️ Whisky with natural cinnamon flavor",
+      type: "🥃 Cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 50 mL SKU is the 66-proof whisky. Sazerac reports distilling and bottling in Canada, Kentucky and Maine.",
+      priceRange: { minVariantPrice: { amount: "0.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-cinnamon-50ml.webp", altText: "Fireball Cinnamon Whisky - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey221", title: "50ml Bottle", price: { amount: "0.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-222",
+      title: "Fireball Cinnamon Whisky - 375 mL",
+      handle: "fireball-cinnamon-whisky-flask",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌶️ Whisky with natural cinnamon flavor",
+      type: "🥃 Cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 375 mL SKU is the 66-proof whisky. Sazerac reports distilling and bottling in Canada, Kentucky and Maine.",
+      priceRange: { minVariantPrice: { amount: "7.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-cinnamon-flask.webp", altText: "Fireball Cinnamon Whisky - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey222", title: "375ml Bottle", price: { amount: "7.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-223",
+      title: "FEW Chicago Smokeworks Cherrywood Smoked Malt Whiskey - 750 mL",
+      handle: "few-chicago-smokeworks-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍒 Cherrywood-smoked malted barley and rye grain",
+      type: "🥃 Cherrywood-smoked malt whiskey",
+      badges: [{ label: "93 PROOF", score: "46.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "FEW released Chicago Smokeworks at 93 proof to commemorate the Great Chicago Fire.",
+      priceRange: { minVariantPrice: { amount: "45.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-few-chicago-smokeworks-750ml.webp", altText: "FEW Chicago Smokeworks Cherrywood Smoked Malt Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey223", title: "750ml Bottle", price: { amount: "45.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-224",
+      title: "Fireball Cinnamon Whisky - 750 mL",
+      handle: "fireball-cinnamon-whisky-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌶️ Whisky with natural cinnamon flavor",
+      type: "🥃 Cinnamon flavored whisky",
+      badges: [{ label: "66 PROOF", score: "33% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 750 mL SKU is the 66-proof whisky. Sazerac reports distilling and bottling in Canada, Kentucky and Maine.",
+      priceRange: { minVariantPrice: { amount: "14.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-fireball-cinnamon-750ml.webp", altText: "Fireball Cinnamon Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey224", title: "750ml Bottle", price: { amount: "14.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -4691,6 +5679,82 @@ const VODKA_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/vodka-deep-eddy-sweet-tea-175l.webp", altText: "Deep Eddy Sweet Tea Vodka - 1.75 L bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka44", title: "1.75L Bottle", price: { amount: "25.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-45",
+      title: "Grey Goose Vodka - 200 mL",
+      handle: "grey-goose-vodka-200ml",
+      category: "VODKA",
+      country: "🇫🇷 France",
+      composition: "🌾 French soft winter wheat and spring water from Gensac-la-Pallue",
+      type: "🍸 French vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Distilled in Picardy and bottled in Gensac-la-Pallue, in the Cognac region.",
+      priceRange: { minVariantPrice: { amount: "9.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-grey-goose-200ml.webp", altText: "Grey Goose Vodka - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka45", title: "200ml Bottle", price: { amount: "9.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-46",
+      title: "Grey Goose Vodka - 375 mL",
+      handle: "grey-goose-vodka-375ml",
+      category: "VODKA",
+      country: "🇫🇷 France",
+      composition: "🌾 French soft winter wheat and spring water from Gensac-la-Pallue",
+      type: "🍸 French vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Distilled in Picardy and bottled in Gensac-la-Pallue, in the Cognac region.",
+      priceRange: { minVariantPrice: { amount: "18.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-grey-goose-375ml.webp", altText: "Grey Goose Vodka - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka46", title: "375ml Bottle", price: { amount: "18.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-47",
+      title: "Grey Goose Vodka - 1.75 L",
+      handle: "grey-goose-vodka-175l",
+      category: "VODKA",
+      country: "🇫🇷 France",
+      composition: "🌾 French soft winter wheat and spring water from Gensac-la-Pallue",
+      type: "🍸 French vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Distilled in Picardy and bottled in Gensac-la-Pallue, in the Cognac region.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-grey-goose-175l.webp", altText: "Grey Goose Vodka - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka47", title: "1.75L Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-48",
+      title: "Grey Goose Vodka - 50 mL",
+      handle: "grey-goose-vodka-50ml",
+      category: "VODKA",
+      country: "🇫🇷 France",
+      composition: "🌾 French soft winter wheat and spring water from Gensac-la-Pallue",
+      type: "🍸 French vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "UPC identifies the blue aluminum 50 mL miniature.",
+      priceRange: { minVariantPrice: { amount: "2.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-grey-goose-50ml.webp", altText: "Grey Goose Vodka - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka48", title: "50ml Bottle", price: { amount: "2.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -5652,6 +6716,101 @@ const GIN_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "41.99", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/gin-empress-1908-indigo-750ml.webp", altText: "Empress 1908 Indigo Gin - 750 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin39", title: "750ml Bottle", price: { amount: "41.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-40",
+      title: "Hendrick’s Gin - 1.75 L",
+      handle: "hendricks-gin-175l",
+      category: "GIN",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌿 Eleven botanicals including juniper, with cucumber and rose infusions",
+      type: "🍸 Scottish gin",
+      badges: [{ label: "88 PROOF", score: "44% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. bottling is 88 proof.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-hendricks-175l.webp", altText: "Hendrick’s Gin - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin40", title: "1.75L Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-41",
+      title: "Fleischmann’s Extra Dry Gin - 1.75 L",
+      handle: "fleischmanns-extra-dry-gin",
+      category: "GIN",
+      country: "🇺🇸 United States",
+      composition: "🌿 Gin with juniper and other natural flavorings",
+      type: "🍸 Extra dry gin",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The UPC identifies a 1.75 L PET bottle at 80 proof. The back label names Fleischmann Distilling Company as bottler.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-fleischmanns-extra-dry.webp", altText: "Fleischmann’s Extra Dry Gin - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin41", title: "1.75L Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-42",
+      title: "Gordon’s London Dry Gin - 1.75 L",
+      handle: "gordons-london-dry-gin",
+      category: "GIN",
+      country: "🇨🇦 Canada",
+      composition: "🌿 Grain neutral spirits with juniper and other botanicals",
+      type: "🍸 London dry gin",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 1.75 L US-market label states “Product of Canada,” 100% grain neutral spirits and 80 proof.",
+      priceRange: { minVariantPrice: { amount: "20.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-gordons-london-dry.webp", altText: "Gordon’s London Dry Gin - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin42", title: "1.75L Bottle", price: { amount: "20.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-43",
+      title: "Hendrick’s Gin - 50 mL",
+      handle: "hendricks-gin-50ml",
+      category: "GIN",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌿 Eleven botanicals including juniper, with cucumber and rose infusions",
+      type: "🍸 Scottish gin",
+      badges: [{ label: "88 PROOF", score: "44% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. bottling is 88 proof.",
+      priceRange: { minVariantPrice: { amount: "4.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-hendricks-50ml.webp", altText: "Hendrick’s Gin - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin43", title: "50ml Bottle", price: { amount: "4.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-44",
+      title: "Glendalough Wild Botanical Irish Gin - 750 mL",
+      handle: "glendalough-wild-botanical-irish-gin-750ml",
+      category: "GIN",
+      country: "🇮🇪 Ireland",
+      composition: "🌿 Spirit distilled with juniper and seasonally foraged Wicklow botanicals",
+      type: "🍸 Irish botanical gin",
+      badges: [{ label: "82 PROOF", score: "41% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Freshly foraged plants from the Wicklow landscape provide the botanical blend.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-glendalough-wild-botanical-750ml.webp", altText: "Glendalough Wild Botanical Irish Gin - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin44", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
@@ -7579,6 +8738,329 @@ const TEQUILA_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/tequila-camarena-reposado-175l.webp", altText: "Familia Camarena Reposado Tequila - 1.75 L bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila103", title: "1.75L Bottle", price: { amount: "45.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-104",
+      title: "Hornitos Black Barrel Añejo Tequila - 750 mL",
+      handle: "hornitos-black-barrel-anejo-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Triple-aged añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The UPC resolves the shortened Clover description to the 750 mL Black Barrel Añejo.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-hornitos-black-barrel-750ml.webp", altText: "Hornitos Black Barrel Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila104", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-105",
+      title: "Hornitos Cristalino Añejo Tequila - 750 mL",
+      handle: "hornitos-cristalino-anejo-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Cristalino añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The aged tequila is filtered to remove its color. North Carolina confirms the 750 mL U.S. SKU at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-hornitos-cristalino-750ml.webp", altText: "Hornitos Cristalino Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila105", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-106",
+      title: "Hornitos Plata Tequila - 375 mL",
+      handle: "hornitos-plata-tequila-375ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Silver tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina confirms the 375 mL Plata at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-hornitos-plata-375ml.webp", altText: "Hornitos Plata Tequila - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila106", title: "375ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-107",
+      title: "Hornitos Plata Tequila - 200 mL",
+      handle: "hornitos-plata-tequila-flask",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Silver tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Maine Spirits catalog identifies the 200 mL Plata at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "11.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-hornitos-plata-flask.webp", altText: "Hornitos Plata Tequila - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila107", title: "200ml Bottle", price: { amount: "11.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-108",
+      title: "Hornitos Añejo Tequila - 750 mL",
+      handle: "hornitos-anejo-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Hornitos ages the añejo at least one year in white oak.",
+      priceRange: { minVariantPrice: { amount: "37.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-hornitos-anejo-750ml.webp", altText: "Hornitos Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila108", title: "750ml Bottle", price: { amount: "37.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-109",
+      title: "Hornitos Reposado Tequila - 750 mL",
+      handle: "hornitos-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Rested in American white oak. The 750 mL SKU is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-hornitos-reposado-750ml.webp", altText: "Hornitos Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila109", title: "750ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-110",
+      title: "Flecha Azul Blanco Tequila - 750 mL",
+      handle: "flecha-azul-blanco-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Flecha Azul’s unaged blanco is bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-flecha-azul-blanco-750ml.webp", altText: "Flecha Azul Blanco Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila110", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-111",
+      title: "Herradura Silver Tequila - 750 mL",
+      handle: "herradura-silver-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Silver tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. Silver expression rests in American white oak for 45 days.",
+      priceRange: { minVariantPrice: { amount: "40.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-herradura-silver-750ml.webp", altText: "Herradura Silver Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila111", title: "750ml Bottle", price: { amount: "40.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-112",
+      title: "G4 Blanco Fermentado de Madera Tequila - 750 mL",
+      handle: "g4-blanco-90-proof-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Wood-fermented blanco tequila",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This UPC identifies the 90-proof G4 de Madera. Adjacent item 525 carries the regular 80-proof G4 Blanco barcode and a Clover name that suggests Madera. Check the UPC and proof on both shelf bottles together.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-g4-blanco-90-750ml.webp", altText: "G4 Blanco Fermentado de Madera Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila112", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-113",
+      title: "G4 Blanco Tequila - 750 mL",
+      handle: "g4-blanco-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Iowa identifies this UPC as the standard 80-proof G4 Blanco. Clover’s wording suggests de Madera, the expression matched to #526. Check both shelf labels.",
+      priceRange: { minVariantPrice: { amount: "66.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-g4-blanco-80-750ml.webp", altText: "G4 Blanco Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila113", title: "750ml Bottle", price: { amount: "66.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-114",
+      title: "G4 Reposado Tequila - 750 mL",
+      handle: "g4-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "G4 ages this expression for six months in used whiskey barrels.",
+      priceRange: { minVariantPrice: { amount: "64.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-g4-reposado-750ml.webp", altText: "G4 Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila114", title: "750ml Bottle", price: { amount: "64.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-115",
+      title: "Ghost Blanco Spicy Tequila - 750 mL",
+      handle: "ghost-blanco-spicy-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave tequila with ghost pepper",
+      type: "🌵 Spicy blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer adds ghost pepper to its Jalisco blanco tequila.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-ghost-spicy-blanco-750ml.webp", altText: "Ghost Blanco Spicy Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila115", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-116",
+      title: "Gran Centenario Añejo Tequila - 750 mL",
+      handle: "gran-centenario-anejo-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The standard amber añejo ages for approximately 16 months in new American oak barrels.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-gran-centenario-anejo-750ml.webp", altText: "Gran Centenario Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila116", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-117",
+      title: "Gran Centenario Leyenda Extra Añejo Tequila - 750 mL",
+      handle: "gran-centenario-leyenda-extra-anejo-tequila",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave",
+      type: "🌵 Extra añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The UPC identifies Gran Centenario Leyenda Extra Añejo at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "152.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-gran-centenario-leyenda.webp", altText: "Gran Centenario Leyenda Extra Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila117", title: "750ml Bottle", price: { amount: "152.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-118",
+      title: "Gran Centenario Cristalino Añejo Tequila - 750 mL",
+      handle: "gran-centenario-cristalino-anejo-tequila",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave añejo and extra añejo tequilas",
+      type: "🌵 Cristalino tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This UPC identifies Cristalino, which is finished in Calvados casks and filtered to clarity.",
+      priceRange: { minVariantPrice: { amount: "89.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-gran-centenario-cristalino.webp", altText: "Gran Centenario Cristalino Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila118", title: "750ml Bottle", price: { amount: "89.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-119",
+      title: "Hacienda Vieja Blanco Tequila - 750 mL",
+      handle: "hacienda-vieja-blanco-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "UPC identifies 750 mL. The tequila regulator lists Hacienda Vieja under NOM 1412.",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-hacienda-vieja-blanco-750ml.webp", altText: "Hacienda Vieja Blanco Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila119", title: "750ml Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-120",
+      title: "Herradura Reposado Tequila - 750 mL",
+      handle: "herradura-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Herradura rests its reposado for 11 months in American white oak.",
+      priceRange: { minVariantPrice: { amount: "43.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-herradura-reposado-750ml.webp", altText: "Herradura Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila120", title: "750ml Bottle", price: { amount: "43.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -9194,6 +10676,424 @@ const BEYOND_THE_CLASSICS_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "10.99", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/beyond-fee-brothers-cranberry-bitters-150ml.webp", altText: "Fee Brothers Cranberry Bitters - 150 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond45", title: "150ml Bottle", price: { amount: "10.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-46",
+      title: "Gallo Extra Dry Vermouth - 750 mL",
+      handle: "gallo-extra-dry-vermouth",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Grape wine fortified with spirit and flavored with herbs and spices",
+      type: "🥃 Extra dry vermouth",
+      badges: [{ label: "32 PROOF", score: "16% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL California extra dry vermouth is bottled at 16% ABV.",
+      priceRange: { minVariantPrice: { amount: "4.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-gallo-extra-dry-vermouth.webp", altText: "Gallo Extra Dry Vermouth - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond46", title: "750ml Bottle", price: { amount: "4.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-47",
+      title: "Gallo Sweet Vermouth - 750 mL",
+      handle: "gallo-sweet-vermouth",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Sweetened fortified grape wine flavored with herbs and spices",
+      type: "🥃 Sweet vermouth",
+      badges: [{ label: "32 PROOF", score: "16% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The label identifies Gallo Vineyards in Modesto as the vintner and bottler.",
+      priceRange: { minVariantPrice: { amount: "4.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-gallo-sweet-vermouth.webp", altText: "Gallo Sweet Vermouth - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond47", title: "750ml Bottle", price: { amount: "4.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-48",
+      title: "Galliano L’Autentico Herbal Liqueur - 750 mL",
+      handle: "galliano-lautentico-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇹 Italy",
+      composition: "🍇 Botanical infusions and distillates including anise, vanilla, peppermint and juniper",
+      type: "🥃 Herbal liqueur",
+      badges: [{ label: "84.6 PROOF", score: "42.3% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The reference label reads “Distilled in Italy.” A separate US 750 mL label names Holland as country of origin. Check the shelf bottle’s country statement.",
+      priceRange: { minVariantPrice: { amount: "24.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-galliano-lautentico-750ml.webp", altText: "Galliano L’Autentico Herbal Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond48", title: "750ml Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-49",
+      title: "Goldschläger Cinnamon Schnapps - 750 mL",
+      handle: "goldschlager-cinnamon-schnapps-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇨🇦 Canada",
+      composition: "🌶️ Sweetened cinnamon-flavored spirit with edible gold flakes",
+      type: "🥃 Cinnamon schnapps liqueur",
+      badges: [{ label: "87 PROOF", score: "43.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US listing identifies Canada. Québec’s liquor board identifies Italian origin and Québec bottling. Check the shelf bottle for its exact origin statement.",
+      priceRange: { minVariantPrice: { amount: "27.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-goldschlager-cinnamon-schnapps-750ml.webp", altText: "Goldschläger Cinnamon Schnapps - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond49", title: "750ml Bottle", price: { amount: "27.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-50",
+      title: "Fernet-Branca Amaro - 750 mL",
+      handle: "fernet-branca-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇹 Italy",
+      composition: "🍇 Spirit infused with 27 herbs, roots and spices",
+      type: "🥃 Italian fernet (bitter herbal liqueur)",
+      badges: [{ label: "78 PROOF", score: "39% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Fratelli Branca produces this 39% U.S. release in Milan. The full botanical recipe is proprietary.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-fernet-branca-750ml.webp", altText: "Fernet-Branca Amaro - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond50", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-51",
+      title: "Frangelico Hazelnut Liqueur - 750 mL",
+      handle: "frangelico-hazelnut-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇹 Italy",
+      composition: "🌰 Hazelnuts with coffee, cocoa and vanilla distillates or extracts",
+      type: "🥃 Italian hazelnut liqueur",
+      badges: [{ label: "40 PROOF", score: "20% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL U.S. bottle is 40 proof and uses Frangelico’s friar-shaped bottle and cord belt.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-frangelico-hazelnut-750ml.webp", altText: "Frangelico Hazelnut Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond51", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-52",
+      title: "Grand Marnier Cordon Rouge Orange Liqueur - 750 mL",
+      handle: "grand-marnier-cordon-rouge-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🍊 French cognac, distilled bitter orange liqueur and sugar",
+      type: "🥃 Cognac and orange liqueur",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 750 mL barcode identifies the 80-proof Cordon Rouge.",
+      priceRange: { minVariantPrice: { amount: "43.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-grand-marnier-750ml.webp", altText: "Grand Marnier Cordon Rouge Orange Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond52", title: "750ml Bottle", price: { amount: "43.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-53",
+      title: "Hard Chaw Strong Irish Whiskey Cream - 750 mL",
+      handle: "hard-chaw-strong-irish-cream-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇮🇪 Ireland",
+      composition: "🍇 Irish whiskey, Irish potcheen and dairy cream",
+      type: "🥃 Irish whiskey cream liqueur",
+      badges: [{ label: "50 PROOF", score: "25% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The brand specifies Irish production and 50 proof.",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hard-chaw-irish-cream-750ml.webp", altText: "Hard Chaw Strong Irish Whiskey Cream - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond53", title: "750ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-54",
+      title: "Grand Marnier Cordon Rouge Orange Liqueur - 375 mL",
+      handle: "grand-marnier-cordon-rouge-375ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🍊 French cognac, distilled bitter orange liqueur and sugar",
+      type: "🥃 Cognac and orange liqueur",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 375 mL barcode identifies the 80-proof Cordon Rouge.",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-grand-marnier-375ml.webp", altText: "Grand Marnier Cordon Rouge Orange Liqueur - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond54", title: "375ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-55",
+      title: "Hiram Walker Peppermint Schnapps 90 Proof - 200 mL",
+      handle: "hiram-walker-peppermint-schnapps-90-200ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🌿 Spirit flavored with distilled peppermint oil",
+      type: "🥃 Peppermint schnapps",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This 200 mL SKU is the 90-proof version. The brand also sells a 60-proof version under another UPC.",
+      priceRange: { minVariantPrice: { amount: "4.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hiram-walker-peppermint-90-200ml.webp", altText: "Hiram Walker Peppermint Schnapps 90 Proof - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond55", title: "200ml Bottle", price: { amount: "4.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-56",
+      title: "Hiram Walker Peppermint Schnapps - 50 mL",
+      handle: "hiram-walker-peppermint-schnapps-50ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🌿 Neutral grain spirit and distilled peppermint oil",
+      type: "🥃 Peppermint schnapps liqueur",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The retailer’s matching 50 mL barcode lists 60 proof.",
+      priceRange: { minVariantPrice: { amount: "1.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hiram-walker-peppermint-50ml.webp", altText: "Hiram Walker Peppermint Schnapps - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond56", title: "50ml Bottle", price: { amount: "1.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-57",
+      title: "Hennessy V.S.O.P Privilege Cognac - 750 mL",
+      handle: "hennessy-privilege-vsop-cognac",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🍇 Eaux-de-vie distilled from Ugni Blanc grape wine",
+      type: "🥃 V.S.O.P Cognac",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL Privilege V.S.O.P bottle is listed at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "89.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hennessy-privilege-vsop.webp", altText: "Hennessy V.S.O.P Privilege Cognac - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond57", title: "750ml Bottle", price: { amount: "89.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-58",
+      title: "Hiram Walker Apricot Flavored Brandy - 750 mL",
+      handle: "hiram-walker-apricot-flavored-brandy-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍑 Brandy with natural apricot flavors",
+      type: "🥃 Apricot-flavored brandy",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL apricot-flavored brandy is 60 proof.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hiram-walker-apricot-brandy-750ml.webp", altText: "Hiram Walker Apricot Flavored Brandy - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond58", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-59",
+      title: "Hiram Walker Peach Flavored Brandy - 750 mL",
+      handle: "hiram-walker-peach-flavored-brandy-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍑 Brandy with natural peach flavors",
+      type: "🥃 Peach-flavored brandy",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The matching barcode identifies 60-proof peach brandy, distinct from the lower-proof peach schnapps.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hiram-walker-peach-brandy-750ml.webp", altText: "Hiram Walker Peach Flavored Brandy - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond59", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-60",
+      title: "Hiram Walker Blackberry Flavored Brandy - 750 mL",
+      handle: "hiram-walker-blackberry-flavored-brandy-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🫐 Brandy with blackberry flavor",
+      type: "🥃 Blackberry-flavored brandy",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The matching 750 mL Blackberry Brandy is 70 proof.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hiram-walker-blackberry-brandy-750ml.webp", altText: "Hiram Walker Blackberry Flavored Brandy - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond60", title: "750ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-61",
+      title: "Hennessy VSOP Privilège Cognac - 200 mL",
+      handle: "hennessy-vsop-cognac-200ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🍇 Oak-aged grape eaux-de-vie from Cognac, principally Ugni Blanc grapes",
+      type: "🥃 VSOP Cognac",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "UPC identifies the VSOP Privilège 200 mL expression.",
+      priceRange: { minVariantPrice: { amount: "23.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hennessy-vsop-200ml.webp", altText: "Hennessy VSOP Privilège Cognac - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond61", title: "200ml Bottle", price: { amount: "23.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-62",
+      title: "Hennessy Very Special Cognac - 375 mL",
+      handle: "hennessy-very-special-cognac-375ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🍇 Eaux-de-vie distilled from Ugni Blanc grape wine",
+      type: "🥃 Very Special Cognac",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 375 mL Very Special bottle is listed at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "24.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hennessy-vs-375ml.webp", altText: "Hennessy Very Special Cognac - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond62", title: "375ml Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-63",
+      title: "Fee Brothers Grapefruit Bitters - 150 mL",
+      handle: "fee-brothers-grapefruit-bitters",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍊 Water, glycerin, natural and artificial flavorings",
+      type: "🥃 Grapefruit cocktail bitters",
+      badges: [{ label: "34 PROOF", score: "17% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Fee Brothers lists this 150 mL grapefruit bitters at 17% ABV.",
+      priceRange: { minVariantPrice: { amount: "10.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-fee-brothers-grapefruit-bitters.webp", altText: "Fee Brothers Grapefruit Bitters - 150 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond63", title: "150ml Bottle", price: { amount: "10.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-64",
+      title: "Fee Brothers Mint Bitters - 150 mL",
+      handle: "fee-brothers-mint-bitters-150ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🌿 Natural peppermint flavor and water",
+      type: "🥃 Peppermint cocktail bitters",
+      badges: [{ label: "71.6 PROOF", score: "35.8% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer lists 35.8% ABV for its 150 mL mint bitters. Use by the dash.",
+      priceRange: { minVariantPrice: { amount: "10.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-fee-brothers-mint-bitters-150ml.webp", altText: "Fee Brothers Mint Bitters - 150 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond64", title: "150ml Bottle", price: { amount: "10.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-65",
+      title: "Fee Brothers Peach Bitters - 150 mL",
+      handle: "fee-brothers-peach-bitters-150ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍑 Water, glycerin, peach flavor, caramel color and bitter almond oil",
+      type: "🥃 Peach cocktail bitters",
+      badges: [{ label: "3.4 PROOF", score: "1.7% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Fee Brothers lists peach flavor and bitter almond oil in its 150 mL formula.",
+      priceRange: { minVariantPrice: { amount: "10.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-fee-brothers-peach-bitters-150ml.webp", altText: "Fee Brothers Peach Bitters - 150 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond65", title: "150ml Bottle", price: { amount: "10.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-66",
+      title: "Fee Brothers Old Fashion Aromatic Bitters - 150 mL",
+      handle: "fee-brothers-aromatic-bitters",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Water, glycerin, natural flavors, clove extract and caramel color",
+      type: "🥃 Aromatic cocktail bitters",
+      badges: [{ label: "35 PROOF", score: "17.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Clove extract provides the aromatic spice. The 150 mL bottle is 17.5% ABV.",
+      priceRange: { minVariantPrice: { amount: "10.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-fee-brothers-aromatic-bitters.webp", altText: "Fee Brothers Old Fashion Aromatic Bitters - 150 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond66", title: "150ml Bottle", price: { amount: "10.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-67",
+      title: "Fee Brothers Whiskey Barrel-Aged Bitters - 150 mL",
+      handle: "fee-brothers-whiskey-barrel-aged-bitters-150ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍇 Water, glycerin, natural flavors, clove extract and caramel color",
+      type: "🥃 Barrel-aged aromatic cocktail bitters",
+      badges: [{ label: "35 PROOF", score: "17.5% ABV" }],
+      batchLabel: "B7",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Fee Brothers rests its aromatic bitters in emptied, charred whiskey barrels.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-fee-brothers-whiskey-barrel-aged-bitters-150ml.webp", altText: "Fee Brothers Whiskey Barrel-Aged Bitters - 150 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond67", title: "150ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
