@@ -4146,6 +4146,1298 @@ const WHISKEY_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/whiskey-fireball-cinnamon-750ml.webp", altText: "Fireball Cinnamon Whisky - 750 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey224", title: "750ml Bottle", price: { amount: "14.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-225",
+      title: "Kaiyō The Signature Mizunara Oak Whisky - 750 mL",
+      handle: "kaiyo-japanese-mizunara-oak-whisky-750ml",
+      category: "WHISKEY",
+      country: "🇯🇵 Japan",
+      composition: "🌾 Malt whisky from malted barley",
+      type: "🥃 Mizunara oak malt whisky",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The UPC matches the 86-proof Signature Mizunara Oak expression. Clover flags the barcode as shared, so check the bottle associated with this Clover ID.",
+      priceRange: { minVariantPrice: { amount: "66.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-kaiyo-mizunara-oak-750ml.webp", altText: "Kaiyō The Signature Mizunara Oak Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey225", title: "750ml Bottle", price: { amount: "66.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-226",
+      title: "Kentucky Owl Takumi Edition Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "kentucky-owl-takumi-edition-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Kentucky bourbons made with corn, rye or wheat, and malted barley",
+      type: "🥃 Blend of Kentucky straight bourbon whiskeys",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Kentucky Owl and Nagahama’s master blenders collaborated on this Kentucky bourbon blend.",
+      priceRange: { minVariantPrice: { amount: "169.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-kentucky-owl-takumi-edition-750ml.webp", altText: "Kentucky Owl Takumi Edition Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey226", title: "750ml Bottle", price: { amount: "169.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-227",
+      title: "Kentucky Deluxe Blended Whiskey - 1.75 L",
+      handle: "kentucky-deluxe-blended-whiskey-175l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Kentucky whiskey and neutral grain spirits",
+      type: "🥃 Blended American whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 1.75 L Heaven Hill blend is listed at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-kentucky-deluxe-175l.webp", altText: "Kentucky Deluxe Blended Whiskey - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey227", title: "1.75L Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-228",
+      title: "King's Family Distillery Straight Bourbon Whiskey - 750 mL",
+      handle: "kings-family-distillery-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇮🇳 India",
+      composition: "🌾 99% corn and 1% malted barley",
+      type: "🥃 Straight bourbon whiskey",
+      badges: [{ label: "87 PROOF", score: "43.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Clover description and first ten barcode digits match the standard King's Family bourbon. The producer confirms the 750 mL, 87-proof expression. Verify the full barcode against the store bottle.",
+      priceRange: { minVariantPrice: { amount: "44.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-kings-family-bourbon-750ml.webp", altText: "King's Family Distillery Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey228", title: "750ml Bottle", price: { amount: "44.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-229",
+      title: "John L. Sullivan Blended Irish Whiskey - 750 mL",
+      handle: "john-l-sullivan-irish-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🌾 Irish grain whiskey blend, matured in bourbon casks",
+      type: "🥃 Blended Irish whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Triple-distilled in copper pot stills. The supplier confirms Irish production, distillation and bottling.",
+      priceRange: { minVariantPrice: { amount: "24.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-john-l-sullivan-irish-750ml.webp", altText: "John L. Sullivan Blended Irish Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey229", title: "750ml Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-230",
+      title: "Kentucky Gentleman Kentucky Bourbon Whiskey A Blend - 375 mL",
+      handle: "kentucky-gentleman-bourbon-375ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Bourbon whiskey and grain neutral spirits",
+      type: "🥃 Kentucky bourbon whiskey blended with neutral spirits",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The product is labeled Kentucky Bourbon Whiskey, A Blend. The distributor confirms the 375 mL SKU at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "4.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-kentucky-gentleman-375ml.webp", altText: "Kentucky Gentleman Kentucky Bourbon Whiskey A Blend - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey230", title: "375ml Bottle", price: { amount: "4.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-231",
+      title: "Kings County Distillery Blended Bourbon Whiskey - 750 mL",
+      handle: "kings-county-blended-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 A blend of in-house mature bourbon, rye, malt and corn whiskeys",
+      type: "🥃 Blended bourbon whiskey",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode identifies the 86-proof Blended Bourbon. The component whiskeys vary by batch.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-kings-county-blended-bourbon-750ml.webp", altText: "Kings County Distillery Blended Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey231", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-232",
+      title: "Jim Beam Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "jim-beam-kentucky-straight-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "UPC identifies the standard white-label bourbon.",
+      priceRange: { minVariantPrice: { amount: "18.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-bourbon-750ml.webp", altText: "Jim Beam Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey232", title: "750ml Bottle", price: { amount: "18.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-233",
+      title: "Jim Beam Peach - 750 mL",
+      handle: "jim-beam-peach-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍑 Kentucky straight bourbon whiskey and peach liqueur",
+      type: "🥃 Peach-flavored whiskey",
+      badges: [{ label: "65 PROOF", score: "32.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The reference label and state record both show 65 proof.",
+      priceRange: { minVariantPrice: { amount: "17.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-peach-750ml.webp", altText: "Jim Beam Peach - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey233", title: "750ml Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-234",
+      title: "Jim Beam Vanilla - 750 mL",
+      handle: "jim-beam-vanilla-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Kentucky straight bourbon whiskey and vanilla liqueur",
+      type: "🥃 Vanilla-flavored whiskey",
+      badges: [{ label: "65 PROOF", score: "32.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Current label and state listing show 65 proof. The same UPC was previously listed at 70 proof.",
+      priceRange: { minVariantPrice: { amount: "17.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-vanilla-750ml.webp", altText: "Jim Beam Vanilla - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey234", title: "750ml Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-235",
+      title: "Kentucky Deluxe Blended Whiskey - 375 mL",
+      handle: "kentucky-deluxe-blended-whiskey-375ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Kentucky whiskey and neutral grain spirits",
+      type: "🥃 Blended American whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The distributor’s Oklahoma filing confirms the 375 mL Heaven Hill blend at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "4.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-kentucky-deluxe-375ml.webp", altText: "Kentucky Deluxe Blended Whiskey - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey235", title: "375ml Bottle", price: { amount: "4.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-236",
+      title: "Jim Beam Red Stag Black Cherry - 750 mL",
+      handle: "jim-beam-red-stag-cherry-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍒 Kentucky straight bourbon whiskey and black cherry liqueur",
+      type: "🥃 Black cherry-flavored whiskey",
+      badges: [{ label: "65 PROOF", score: "32.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Current label and state listing show 65 proof. The same UPC was previously listed at 70 proof.",
+      priceRange: { minVariantPrice: { amount: "17.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-red-stag-750ml.webp", altText: "Jim Beam Red Stag Black Cherry - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey236", title: "750ml Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-237",
+      title: "Kentucky Vintage Small Batch Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "kentucky-vintage-small-batch-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and barley",
+      type: "🥃 Small-batch Kentucky straight bourbon",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Willett combines two bourbon mash bills for its 90-proof Kentucky Vintage.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-kentucky-vintage-bourbon-750ml.webp", altText: "Kentucky Vintage Small Batch Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey237", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-238",
+      title: "John Barr Reserve Blend Scotch Whisky - 750 mL",
+      handle: "john-barr-reserve-blend-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt and grain Scotch whiskies from the Highlands and Speyside",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "UPC identifies the Reserve Blend.",
+      priceRange: { minVariantPrice: { amount: "18.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-john-barr-reserve-blend-750ml.webp", altText: "John Barr Reserve Blend Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey238", title: "750ml Bottle", price: { amount: "18.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-239",
+      title: "Jim Beam Red Stag Black Cherry - 1.75 L",
+      handle: "jim-beam-red-stag-cherry-175l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍒 Kentucky straight bourbon whiskey and black cherry liqueur",
+      type: "🥃 Black cherry-flavored whiskey",
+      badges: [{ label: "65 PROOF", score: "32.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Current label and state listing show 65 proof. The same UPC was previously listed at 70 proof.",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-red-stag-175l.webp", altText: "Jim Beam Red Stag Black Cherry - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey239", title: "1.75L Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-240",
+      title: "Johnnie Walker Blue Label Blended Scotch Whisky - 750 mL",
+      handle: "johnnie-walker-blue-label-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt Scotch whiskies from malted barley blended with grain Scotch whiskies",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US Blue Label bottle corresponding to this UPC is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "219.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-johnnie-walker-blue-label-750ml.webp", altText: "Johnnie Walker Blue Label Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey240", title: "750ml Bottle", price: { amount: "219.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-241",
+      title: "Johnnie Walker Green Label 15 Year Old Blended Malt Scotch Whisky - 750 mL",
+      handle: "johnnie-walker-green-label-15-year-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Single malt Scotch whiskies made from malted barley",
+      type: "🥃 15-year blended malt Scotch whisky",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Green Label contains malt whiskies aged at least 15 years. The US bottle is 86 proof.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-johnnie-walker-green-label-15yr-750ml.webp", altText: "Johnnie Walker Green Label 15 Year Old Blended Malt Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey241", title: "750ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-242",
+      title: "Johnnie Walker Gold Label Reserve Blended Scotch Whisky - 750 mL",
+      handle: "johnnie-walker-gold-label-reserve-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt Scotch whiskies from malted barley blended with grain Scotch whiskies",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US barcode identifies Gold Label Reserve at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "71.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-johnnie-walker-gold-label-reserve-750ml.webp", altText: "Johnnie Walker Gold Label Reserve Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey242", title: "750ml Bottle", price: { amount: "71.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-243",
+      title: "Johnnie Walker Double Black Blended Scotch Whisky - 750 mL",
+      handle: "johnnie-walker-double-black-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt Scotch whiskies from malted barley blended with grain Scotch whiskies",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US Double Black is 80 proof. Its blend includes peated whiskies and whiskies matured in heavily charred casks.",
+      priceRange: { minVariantPrice: { amount: "45.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-johnnie-walker-double-black-750ml.webp", altText: "Johnnie Walker Double Black Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey243", title: "750ml Bottle", price: { amount: "45.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-244",
+      title: "Johnnie Walker High Rye Blended Scotch Whisky - 750 mL",
+      handle: "johnnie-walker-high-rye-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Scotch whisky blend with a mash bill containing at least 60% rye",
+      type: "🥃 Rye-forward blended Scotch whisky",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Diageo specifies 45% ABV for the US High Rye expression.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-johnnie-walker-high-rye-750ml.webp", altText: "Johnnie Walker High Rye Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey244", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-245",
+      title: "Johnnie Walker Red Label Blended Scotch Whisky - 750 mL",
+      handle: "johnnie-walker-red-label-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt Scotch whiskies from malted barley blended with grain Scotch whiskies",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 750 mL bottle of Red Label is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "24.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-johnnie-walker-red-label-750ml.webp", altText: "Johnnie Walker Red Label Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey245", title: "750ml Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-246",
+      title: "Johnnie Walker Red Label Blended Scotch Whisky - 1.75 L",
+      handle: "johnnie-walker-red-label-scotch-175l",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt Scotch whiskies from malted barley blended with grain Scotch whiskies",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 1.75 L SKU is the recycled-PET presentation of Red Label.",
+      priceRange: { minVariantPrice: { amount: "42.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-johnnie-walker-red-label-175l.webp", altText: "Johnnie Walker Red Label Blended Scotch Whisky - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey246", title: "1.75L Bottle", price: { amount: "42.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-247",
+      title: "Johnny Drum Private Stock Kentucky Bourbon Whiskey - 750 mL",
+      handle: "johnny-drum-private-stock-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Blend of two recipes. 65% of the blend uses 72% corn, 13% rye and 15% barley. The other 35% uses 52% corn, 38% rye and 10% barley.",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "101 PROOF", score: "50.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Willett distills, ages and bottles this small-batch bourbon.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-johnny-drum-private-stock-750ml.webp", altText: "Johnny Drum Private Stock Kentucky Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey247", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-248",
+      title: "JoJo Chocolate Chip Cookie Dough Flavored Whiskey - 750 mL",
+      handle: "jojo-cookie-dough-chocolate-chip-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍫 Whiskey with chocolate chip cookie dough flavor",
+      type: "🥃 Chocolate chip cookie dough-flavored whiskey",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer lists 70 proof. The distributor confirms United States origin for this UPC.",
+      priceRange: { minVariantPrice: { amount: "27.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jojo-cookie-dough-chocolate-chip-750ml.webp", altText: "JoJo Chocolate Chip Cookie Dough Flavored Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey248", title: "750ml Bottle", price: { amount: "27.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-249",
+      title: "Journeyman Corsets, Whips & Whiskey - 750 mL",
+      handle: "journeyman-corsets-whips-and-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 100% organic Michigan-grown wheat",
+      type: "🥃 Cask-strength wheat whiskey",
+      badges: [{ label: "117 PROOF", score: "58.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bottled at cask strength. The reference bottle is 117 proof. Check the local bottle for its batch-specific strength.",
+      priceRange: { minVariantPrice: { amount: "59.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-journeyman-corsets-whips-750ml.webp", altText: "Journeyman Corsets, Whips & Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey249", title: "750ml Bottle", price: { amount: "59.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-250",
+      title: "Jura 12 Year Old Single Malt Scotch Whisky - 750 mL",
+      handle: "jura-12-year-single-malt-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malted barley",
+      type: "🥃 12-year single malt Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Iowa identifies the Clover barcode as Jura 12 Year, 750 mL, 80 proof.",
+      priceRange: { minVariantPrice: { amount: "52.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jura-12yr-scotch-750ml.webp", altText: "Jura 12 Year Old Single Malt Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey250", title: "750ml Bottle", price: { amount: "52.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-251",
+      title: "Journeyman Featherbone Bourbon Whiskey - 750 mL",
+      handle: "journeyman-featherbone-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 70% organic corn, 25% organic wheat, 5% organic rye",
+      type: "🥃 Organic bourbon whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer and UPC-specific product sheet agree on the mash bill and 90-proof bottling.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-journeyman-featherbone-bourbon-750ml.webp", altText: "Journeyman Featherbone Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey251", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-252",
+      title: "Journeyman Last Feather Rye Whiskey - 750 mL",
+      handle: "journeyman-last-feather-rye-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 60% organic rye, 40% organic wheat",
+      type: "🥃 Organic rye whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The distillery lists a single distillation and a bottling strength of 90 proof.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-journeyman-last-feather-rye-750ml.webp", altText: "Journeyman Last Feather Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey252", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-253",
+      title: "J&B Rare Blended Scotch Whisky - 750 mL",
+      handle: "jb-rare-blended-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Scottish malt and grain whiskies",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "J&B Rare combines 42 malt and grain whiskies. This is the 750 mL bottle.",
+      priceRange: { minVariantPrice: { amount: "22.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jb-rare-scotch-750ml.webp", altText: "J&B Rare Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey253", title: "750ml Bottle", price: { amount: "22.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-254",
+      title: "Jack Daniel’s Bonded Tennessee Rye Whiskey - 700 mL",
+      handle: "jack-daniels-bonded-rye-1l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 70% rye, 18% corn and 12% malted barley",
+      type: "🥃 Bottled-in-bond Tennessee rye whiskey",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The distillery identifies this 700 mL bonded rye as a 100-proof release.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-bonded-rye-1l.webp", altText: "Jack Daniel’s Bonded Tennessee Rye Whiskey - 700 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey254", title: "700ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-255",
+      title: "Islay Mist 8 Year Old Blended Scotch Whisky - 750 mL",
+      handle: "islay-mist-8-year-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Peated malt whisky blended with other malt and grain whiskies",
+      type: "🥃 8-year-old blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The barcode matches the 750 mL, eight-year-old, 80-proof blend.",
+      priceRange: { minVariantPrice: { amount: "23.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-islay-mist-8yr-scotch-750ml.webp", altText: "Islay Mist 8 Year Old Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey255", title: "750ml Bottle", price: { amount: "23.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-256",
+      title: "J&B Rare Blended Scotch Whisky - 1.75 L",
+      handle: "jb-rare-blended-scotch-175l",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Scottish malt and grain whiskies",
+      type: "🥃 Blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "J&B Rare combines 42 malt and grain whiskies. This is the 1.75 L bottle.",
+      priceRange: { minVariantPrice: { amount: "44.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jb-rare-scotch-175l.webp", altText: "J&B Rare Blended Scotch Whisky - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey256", title: "1.75L Bottle", price: { amount: "44.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-257",
+      title: "J.W. Kelly Old Milford Straight Bourbon Whiskey - 750 mL",
+      handle: "jw-kelly-old-milford-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn-based whiskey aged in new charred oak",
+      type: "🥃 Small batch straight bourbon whiskey",
+      badges: [{ label: "94 PROOF", score: "47% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Clover’s UPC is associated with the Old Milford 94-proof straight bourbon. J.W. Kelly is based in Chattanooga, Tennessee.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jw-kelly-old-milford-bourbon-750ml.webp", altText: "J.W. Kelly Old Milford Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey257", title: "750ml Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-258",
+      title: "Jack Daniel’s Bonded Tennessee Whiskey - 700 mL",
+      handle: "jack-daniels-bonded-whiskey-700ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 80% corn, 12% malted barley and 8% rye",
+      type: "🥃 Bottled-in-bond Tennessee whiskey",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 700 mL bonded whiskey comes from one distilling season and is bottled at 100 proof.",
+      priceRange: { minVariantPrice: { amount: "38.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-bonded-700ml.webp", altText: "Jack Daniel’s Bonded Tennessee Whiskey - 700 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey258", title: "700ml Bottle", price: { amount: "38.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-259",
+      title: "Jack Daniel’s Old No. 7 Tennessee Whiskey - 200 mL",
+      handle: "jack-daniels-old-no7-200ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Old No. 7 Tennessee whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Charcoal-mellowed Old No. 7, bottled at 80 proof. The packaging reference shows the 200 mL size.",
+      priceRange: { minVariantPrice: { amount: "8.59", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-old-no7-200ml.webp", altText: "Jack Daniel’s Old No. 7 Tennessee Whiskey - 200 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey259", title: "200ml Bottle", price: { amount: "8.59", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-260",
+      title: "Jack Daniel’s Old No. 7 Tennessee Whiskey - 1.75 L",
+      handle: "jack-daniels-old-no7-175l",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Old No. 7 Tennessee whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Charcoal-mellowed Old No. 7, bottled at 80 proof. The packaging reference shows the 1.75 L size.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-old-no7-175l.webp", altText: "Jack Daniel’s Old No. 7 Tennessee Whiskey - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey260", title: "1.75L Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-261",
+      title: "Jack Daniel’s Old No. 7 Tennessee Whiskey - 375 mL",
+      handle: "jack-daniels-old-no7-375ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Old No. 7 Tennessee whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Charcoal-mellowed Old No. 7, bottled at 80 proof. The packaging reference shows the 375 mL size.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-old-no7-375ml.webp", altText: "Jack Daniel’s Old No. 7 Tennessee Whiskey - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey261", title: "375ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-262",
+      title: "Jack Daniel’s Old No. 7 Tennessee Whiskey - 100 mL",
+      handle: "jack-daniels-old-no7-100ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Old No. 7 Tennessee whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Charcoal-mellowed Old No. 7, bottled at 80 proof. The packaging reference shows the 100 mL size.",
+      priceRange: { minVariantPrice: { amount: "2.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-old-no7-100ml.webp", altText: "Jack Daniel’s Old No. 7 Tennessee Whiskey - 100 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey262", title: "100ml Bottle", price: { amount: "2.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-263",
+      title: "Jack Daniel’s Single Barrel Rye Whiskey - 750 mL",
+      handle: "jack-daniels-single-barrel-rye-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 70% rye, 18% corn and 12% malted barley",
+      type: "🥃 Single barrel Tennessee rye whiskey",
+      badges: [{ label: "94 PROOF", score: "47% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This U.S. Single Barrel Rye bottling carries a fixed 94 proof.",
+      priceRange: { minVariantPrice: { amount: "53.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-single-barrel-rye-750ml.webp", altText: "Jack Daniel’s Single Barrel Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey263", title: "750ml Bottle", price: { amount: "53.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-264",
+      title: "Jack Daniel’s Single Barrel Barrel Proof Tennessee Whiskey - 750 mL",
+      handle: "jack-daniels-single-barrel-barrel-proof-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Barrel-proof single barrel Tennessee whiskey",
+      badges: [{ label: "130.9 PROOF", score: "65.45% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer gives a U.S. range of 125–140 proof. Read the shelf bottle for its exact ABV.",
+      priceRange: { minVariantPrice: { amount: "72.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-single-barrel-proof-750ml.webp", altText: "Jack Daniel’s Single Barrel Barrel Proof Tennessee Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey264", title: "750ml Bottle", price: { amount: "72.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-265",
+      title: "Jack Daniel’s Single Barrel Select Tennessee Whiskey - 750 mL",
+      handle: "jack-daniels-single-barrel-select-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Single Barrel Select Tennessee whiskey",
+      badges: [{ label: "94 PROOF", score: "47% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. Select expression is bottled at 94 proof. Barrel identification varies by bottle.",
+      priceRange: { minVariantPrice: { amount: "50.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-single-barrel-select-750ml.webp", altText: "Jack Daniel’s Single Barrel Select Tennessee Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey265", title: "750ml Bottle", price: { amount: "50.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-266",
+      title: "Jim Beam Apple - 375 mL",
+      handle: "jim-beam-apple-bourbon-375ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍏 Kentucky straight bourbon whiskey and green apple liqueur",
+      type: "🥃 Apple-flavored whiskey",
+      badges: [{ label: "65 PROOF", score: "32.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 375 mL label shows 65 proof. An older state listing gives 70 proof under the same UPC.",
+      priceRange: { minVariantPrice: { amount: "12.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-apple-375ml.webp", altText: "Jim Beam Apple - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey266", title: "375ml Bottle", price: { amount: "12.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-267",
+      title: "Jim Beam Kentucky Straight Bourbon Whiskey - 50 mL",
+      handle: "jim-beam-kentucky-straight-bourbon-50ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Original white-label bourbon, bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "1.85", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-bourbon-50ml.webp", altText: "Jim Beam Kentucky Straight Bourbon Whiskey - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey267", title: "50ml Bottle", price: { amount: "1.85", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-268",
+      title: "Jim Beam Black Extra-Aged Bourbon - 375 mL",
+      handle: "jim-beam-black-extra-aged-375ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Extra-aged Kentucky straight bourbon whiskey",
+      badges: [{ label: "86 PROOF", score: "43% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "UPC identifies the original 86-proof Extra-Aged label. The separately listed seven-year expression is 90 proof.",
+      priceRange: { minVariantPrice: { amount: "15.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-black-375ml.webp", altText: "Jim Beam Black Extra-Aged Bourbon - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey268", title: "375ml Bottle", price: { amount: "15.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-269",
+      title: "Jim Beam Kentucky Straight Bourbon Whiskey - 375 mL",
+      handle: "jim-beam-kentucky-straight-bourbon-375ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 Kentucky straight bourbon whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Original white-label bourbon, bottled at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "11.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-bourbon-375ml.webp", altText: "Jim Beam Kentucky Straight Bourbon Whiskey - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey269", title: "375ml Bottle", price: { amount: "11.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-270",
+      title: "Jefferson’s Tropics Aged in Humidity Straight Bourbon - 750 mL",
+      handle: "jeffersons-tropics-aged-in-humidity-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn-based American straight bourbon whiskeys",
+      type: "🥃 Humidity-aged straight bourbon",
+      badges: [{ label: "104 PROOF", score: "52% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Jefferson’s matured this expression in Singapore’s heat and humidity, then selected the blend in Kentucky and bottled it at 104 proof.",
+      priceRange: { minVariantPrice: { amount: "99.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jeffersons-tropics-bourbon-750ml.webp", altText: "Jefferson’s Tropics Aged in Humidity Straight Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey270", title: "750ml Bottle", price: { amount: "99.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-271",
+      title: "Jim Beam Black 7 Year Old Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "jim-beam-black-7-year-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn, rye and malted barley",
+      type: "🥃 7-year-old Kentucky straight bourbon whiskey",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The seven-year Jim Beam Black is bottled at 90 proof.",
+      priceRange: { minVariantPrice: { amount: "27.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-black-7yr-750ml.webp", altText: "Jim Beam Black 7 Year Old Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey271", title: "750ml Bottle", price: { amount: "27.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-272",
+      title: "Jim Beam Kentucky Fire Cinnamon Whiskey - 750 mL",
+      handle: "jim-beam-kentucky-fire-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌶️ Kentucky straight bourbon whiskey and cinnamon liqueur",
+      type: "🥃 Cinnamon-flavored whiskey",
+      badges: [{ label: "65 PROOF", score: "32.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The reference label and 2026 Maine listing show 65 proof. Older stock under this UPC was listed at 70 proof.",
+      priceRange: { minVariantPrice: { amount: "17.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jim-beam-kentucky-fire-750ml.webp", altText: "Jim Beam Kentucky Fire Cinnamon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey272", title: "750ml Bottle", price: { amount: "17.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-273",
+      title: "Jefferson’s Very Small Batch Straight Bourbon - 750 mL",
+      handle: "jeffersons-very-small-batch-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn-based straight bourbons of different mash bills and ages",
+      type: "🥃 Small-batch blend of straight bourbon whiskeys",
+      badges: [{ label: "82.3 PROOF", score: "41.15% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina lists 82.3 proof for this UPC, equivalent to 41.15% ABV. Jefferson’s current Small Batch specification is 88 proof. Check the store bottle.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jeffersons-bourbon-750ml.webp", altText: "Jefferson’s Very Small Batch Straight Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey273", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-274",
+      title: "Jesse James America’s Outlaw Original Bourbon - 750 mL",
+      handle: "jesse-james-americas-outlaw-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn-based bourbon grain mash (original Outlaw Bourbon candidate)",
+      type: "🥃 Bourbon whiskey (candidate)",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The photographed candidate is the original 80-proof America’s Outlaw Bourbon, listed elsewhere under UPC 089105510331. The Clover UPC is 860004756323. Confirm the expression and proof on the shelf before publishing.",
+      priceRange: { minVariantPrice: { amount: "19.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jesse-james-bourbon-750ml.webp", altText: "Jesse James America’s Outlaw Original Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey274", title: "750ml Bottle", price: { amount: "19.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-275",
+      title: "Indri Trini The Three Wood Indian Single Malt Whisky - 750 mL",
+      handle: "indri-trini-single-malt-indian-whisky-750ml",
+      category: "WHISKEY",
+      country: "🇮🇳 India",
+      composition: "🌾 Malted six-row Indian barley",
+      type: "🥃 Triple-cask Indian single malt whisky",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The state listing matches this 750 mL UPC at 92 proof. Indri matures Trini in bourbon, wine and sherry casks.",
+      priceRange: { minVariantPrice: { amount: "64.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-indri-trini-single-malt-750ml.webp", altText: "Indri Trini The Three Wood Indian Single Malt Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey275", title: "750ml Bottle", price: { amount: "64.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-276",
+      title: "Hand Barrel Small Batch Kentucky Straight Bourbon Whiskey - 750 mL",
+      handle: "hand-barrel-white-marble-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 64% corn, 24% rye and 12% malted barley",
+      type: "🥃 Small-batch Kentucky straight bourbon",
+      badges: [{ label: "105 PROOF", score: "52.5% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The white marble bottle is Hand Barrel’s 105-proof Small Batch bourbon.",
+      priceRange: { minVariantPrice: { amount: "69.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-hand-barrel-white-marble-750ml.webp", altText: "Hand Barrel Small Batch Kentucky Straight Bourbon Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey276", title: "750ml Bottle", price: { amount: "69.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-277",
+      title: "Hudson Bright Lights, Big Bourbon - 750 mL",
+      handle: "hudson-bright-lights-big-bourbon-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 New York corn and malted barley (candidate recipe)",
+      type: "🥃 New York straight bourbon (candidate)",
+      badges: [{ label: "92 PROOF", score: "46% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Bright Lights, Big Bourbon is a possible match. The supplier lists a different 750 mL UPC. Clover UPC 083664875160 and the exact expression still need a bottle check.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-hudson-bright-lights-bourbon-750ml.webp", altText: "Hudson Bright Lights, Big Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey277", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-278",
+      title: "Buchanan’s Special Reserve 18 Year Old Blended Scotch Whisky - 750 mL",
+      handle: "james-buchanans-special-reserve-18-year-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malt Scotch whiskies from malted barley blended with grain Scotch whiskies",
+      type: "🥃 18-year blended Scotch whisky",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Buchanan’s Special Reserve combines malt and grain whiskies aged at least 18 years.",
+      priceRange: { minVariantPrice: { amount: "79.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-james-buchanans-18yr-special-reserve-750ml.webp", altText: "Buchanan’s Special Reserve 18 Year Old Blended Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey278", title: "750ml Bottle", price: { amount: "79.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-279",
+      title: "Jura Seven Wood Single Malt Scotch Whisky - 750 mL",
+      handle: "jura-seven-wood-single-malt-scotch-750ml",
+      category: "WHISKEY",
+      country: "🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland",
+      composition: "🌾 Malted barley",
+      type: "🥃 Single malt Scotch whisky",
+      badges: [{ label: "84 PROOF", score: "42% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Matured in ex-bourbon casks and six kinds of French oak. The Canadian liquor board matches this 750 mL barcode.",
+      priceRange: { minVariantPrice: { amount: "63.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jura-seven-wood-scotch-750ml.webp", altText: "Jura Seven Wood Single Malt Scotch Whisky - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey279", title: "750ml Bottle", price: { amount: "63.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-280",
+      title: "Jameson Orange Irish Whiskey Spirit Drink - 750 mL",
+      handle: "jameson-orange-irish-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🍊 Triple-distilled Jameson Irish whiskey and natural orange flavor",
+      type: "🥃 Orange-flavored whiskey spirit",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US orange expression is bottled at 60 proof.",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jameson-orange-irish-750ml.webp", altText: "Jameson Orange Irish Whiskey Spirit Drink - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey280", title: "750ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-281",
+      title: "Jameson Original Irish Whiskey - 50 mL",
+      handle: "jameson-triple-distilled-irish-whiskey-50ml",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🌾 Blend of Irish pot still whiskey made with malted and unmalted barley and Irish grain whiskey",
+      type: "🥃 Blended Irish whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This US 50 mL bottle is a single miniature of Jameson Original.",
+      priceRange: { minVariantPrice: { amount: "3.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jameson-irish-50ml.webp", altText: "Jameson Original Irish Whiskey - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey281", title: "50ml Bottle", price: { amount: "3.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-282",
+      title: "Jack Daniel’s Triple Mash Blended Straight Whiskey - 700 mL",
+      handle: "jack-daniels-triple-mash-whiskey-700ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 60% Tennessee rye whiskey, 20% Tennessee whiskey and 20% American malt whiskey",
+      type: "🥃 Bottled-in-bond blended straight whiskey",
+      badges: [{ label: "100 PROOF", score: "50% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Three bonded whiskeys from one distilling season make up Triple Mash, bottled at 100 proof.",
+      priceRange: { minVariantPrice: { amount: "36.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-triple-mash-700ml.webp", altText: "Jack Daniel’s Triple Mash Blended Straight Whiskey - 700 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey282", title: "700ml Bottle", price: { amount: "36.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-283",
+      title: "Jack Daniel’s Tennessee Apple - 750 mL",
+      handle: "jack-daniels-tennessee-apple-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🍏 Old No. 7 Tennessee whiskey and apple liqueur",
+      type: "🥃 Apple-flavored whiskey specialty",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer lists Tennessee Apple at 70 proof for the U.S. market.",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-tennessee-apple-750ml.webp", altText: "Jack Daniel’s Tennessee Apple - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey283", title: "750ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-284",
+      title: "Jameson Black Barrel Irish Whiskey - 750 mL",
+      handle: "jameson-black-barrel-irish-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🌾 Blend of Irish pot still whiskey made with malted and unmalted barley and Irish grain whiskey",
+      type: "🥃 Blended Irish whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 750 mL Black Barrel is 80 proof. Its maturation includes double-charred American oak barrels.",
+      priceRange: { minVariantPrice: { amount: "45.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jameson-black-barrel-750ml.webp", altText: "Jameson Black Barrel Irish Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey284", title: "750ml Bottle", price: { amount: "45.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-285",
+      title: "Jack Daniel’s Tennessee Fire - 750 mL",
+      handle: "jack-daniels-tennessee-fire-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌶️ Old No. 7 Tennessee whiskey and cinnamon liqueur",
+      type: "🥃 Cinnamon-flavored whiskey specialty",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Tennessee Fire combines cinnamon liqueur with whiskey and is bottled at 70 proof.",
+      priceRange: { minVariantPrice: { amount: "26.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jack-daniels-tennessee-fire-750ml.webp", altText: "Jack Daniel’s Tennessee Fire - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey285", title: "750ml Bottle", price: { amount: "26.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-286",
+      title: "Jameson Original Irish Whiskey - 1.75 L",
+      handle: "jameson-triple-distilled-irish-whiskey-175l",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🌾 Blend of Irish pot still whiskey made with malted and unmalted barley and Irish grain whiskey",
+      type: "🥃 Blended Irish whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The large US 1.75 L bottle contains triple-distilled Jameson Original.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jameson-irish-175l.webp", altText: "Jameson Original Irish Whiskey - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey286", title: "1.75L Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-287",
+      title: "Jefferson’s Ocean Aged at Sea Rye Whiskey - 750 mL",
+      handle: "jeffersons-ocean-rye-voyage-26-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Rye whiskey re-barreled in charred and toasted barrels",
+      type: "🥃 Ocean-aged double-barrel rye whiskey",
+      badges: [{ label: "96 PROOF", score: "48% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina matches this UPC to 750 mL and 96 proof. Jefferson’s uses a second maturation in charred and toasted barrels.",
+      priceRange: { minVariantPrice: { amount: "86.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jeffersons-ocean-rye-voyage-26-750ml.webp", altText: "Jefferson’s Ocean Aged at Sea Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey287", title: "750ml Bottle", price: { amount: "86.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-288",
+      title: "Jameson Original Irish Whiskey - 375 mL",
+      handle: "jameson-triple-distilled-irish-whiskey-375ml",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🌾 Blend of Irish pot still whiskey made with malted and unmalted barley and Irish grain whiskey",
+      type: "🥃 Blended Irish whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This US 375 mL bottle contains the triple-distilled Jameson Original blend.",
+      priceRange: { minVariantPrice: { amount: "16.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jameson-irish-375ml.webp", altText: "Jameson Original Irish Whiskey - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey288", title: "375ml Bottle", price: { amount: "16.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-289",
+      title: "Jefferson’s Reserve Very Old Very Small Batch Bourbon - 750 mL",
+      handle: "jeffersons-reserve-very-small-batch-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn-based Kentucky straight bourbon whiskeys",
+      type: "🥃 Small-batch Kentucky straight bourbon",
+      badges: [{ label: "90.2 PROOF", score: "45.1% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Very Old, Very Small Batch package is 90.2 proof. The producer’s newer eight-year Reserve is 96 proof. Confirm which label is on the shelf.",
+      priceRange: { minVariantPrice: { amount: "49.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jeffersons-reserve-bourbon-750ml.webp", altText: "Jefferson’s Reserve Very Old Very Small Batch Bourbon - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey289", title: "750ml Bottle", price: { amount: "49.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-290",
+      title: "Jameson Triple Triple Irish Whiskey - 750 mL",
+      handle: "jameson-triple-triple-irish-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇮🇪 Ireland",
+      composition: "🌾 Blend of Irish pot still whiskey made with malted and unmalted barley and Irish grain whiskey",
+      type: "🥃 Triple-cask blended Irish whiskey",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The reference shows the US Triple Triple Chestnut Cask edition, matured using bourbon, sherry and chestnut casks.",
+      priceRange: { minVariantPrice: { amount: "29.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jameson-triple-triple-750ml.webp", altText: "Jameson Triple Triple Irish Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey290", title: "750ml Bottle", price: { amount: "29.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-291",
+      title: "Jefferson’s Ocean Aged at Sea Wheated Bourbon Barrel Selection - 750 mL",
+      handle: "jeffersons-ocean-voyage-32-wheated-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Corn-based bourbon mash with wheat as the flavor grain",
+      type: "🥃 Wheated single-barrel straight bourbon",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "This UPC identifies the 90-proof wheated barrel selection. The package reference shows Voyage 32, barrel 98. Individual barrel, bottle, and store-selection markings need a shelf check.",
+      priceRange: { minVariantPrice: { amount: "79.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jeffersons-ocean-voyage-32-wheated-750ml.webp", altText: "Jefferson’s Ocean Aged at Sea Wheated Bourbon Barrel Selection - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey291", title: "750ml Bottle", price: { amount: "79.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-whiskey-292",
+      title: "Jefferson’s Straight Rye Whiskey - 750 mL",
+      handle: "jeffersons-straight-rye-whiskey-750ml",
+      category: "WHISKEY",
+      country: "🇺🇸 United States",
+      composition: "🌾 Blend of 6-, 7- and 9-year rye whiskeys and Jefferson’s Ocean Rye",
+      type: "🥃 Blend of straight rye whiskeys",
+      badges: [{ label: "88 PROOF", score: "44% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The new US 750 mL straight rye blend is 88 proof. The producer includes its Canadian Ocean Rye in the blend.",
+      priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/whiskey-jeffersons-rye-750ml.webp", altText: "Jefferson’s Straight Rye Whiskey - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/whiskey292", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -5755,6 +7047,177 @@ const VODKA_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/vodka-grey-goose-50ml.webp", altText: "Grey Goose Vodka - 50 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka48", title: "50ml Bottle", price: { amount: "2.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-49",
+      title: "Khor Platinum Vodka - 1.75 L",
+      handle: "khor-platinum-vodka-gold-label",
+      category: "VODKA",
+      country: "🇺🇦 Ukraine",
+      composition: "🌾 Spirit distilled from corn and filtered water",
+      type: "🍸 Unflavored corn vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 1.75 L Khor Platinum bottle is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "18.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-khor-platinum-gold-label.webp", altText: "Khor Platinum Vodka - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka49", title: "1.75L Bottle", price: { amount: "18.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-50",
+      title: "Ketel One Botanical Peach & Orange Blossom - 750 mL",
+      handle: "ketel-one-botanical-peach-orange-blossom-750ml",
+      category: "VODKA",
+      country: "🇳🇱 Netherlands",
+      composition: "🍑 Wheat vodka, botanicals, peach and orange blossom essences",
+      type: "🍸 Peach and orange blossom vodka-based botanical spirit",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL U.S. Botanical Peach & Orange Blossom is 60 proof.",
+      priceRange: { minVariantPrice: { amount: "20.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ketel-one-peach-orange-blossom-750ml.webp", altText: "Ketel One Botanical Peach & Orange Blossom - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka50", title: "750ml Bottle", price: { amount: "20.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-51",
+      title: "Jorvik Vodka - 1.75 L",
+      handle: "jorvik-vodka-175l",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🌾 100% corn",
+      type: "🍸 Corn vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Clover reads 1.75 mL. The planogram matches the Clover barcode to 1.75 L, and the reference bottle shows 1.75 L and 80 proof.",
+      priceRange: { minVariantPrice: { amount: "10.59", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-jorvik-triple-distilled-175l.webp", altText: "Jorvik Vodka - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka51", title: "1.75L Bottle", price: { amount: "10.59", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-52",
+      title: "Jorvik Vodka - 750 mL",
+      handle: "jorvik-vodka-750ml",
+      category: "VODKA",
+      country: "🇺🇸 United States",
+      composition: "🌾 100% corn",
+      type: "🍸 Corn vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The distributor shows a 750 mL, 80-proof bottle with a dark-blue label and UPC 736983295255. Clover lists 5060783280872. Confirm the shelf barcode and label artwork.",
+      priceRange: { minVariantPrice: { amount: "5.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-jorvik-diamond-750ml.webp", altText: "Jorvik Vodka - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka52", title: "750ml Bottle", price: { amount: "5.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-53",
+      title: "Ketel One Botanical Cucumber & Mint - 750 mL",
+      handle: "ketel-one-botanical-cucumber-mint-750ml",
+      category: "VODKA",
+      country: "🇳🇱 Netherlands",
+      composition: "🥒 Wheat vodka, botanicals, cucumber and mint essences",
+      type: "🍸 Cucumber and mint vodka-based botanical spirit",
+      badges: [{ label: "60 PROOF", score: "30% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The 750 mL U.S. Botanical Cucumber & Mint is 60 proof.",
+      priceRange: { minVariantPrice: { amount: "20.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ketel-one-cucumber-mint-750ml.webp", altText: "Ketel One Botanical Cucumber & Mint - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka53", title: "750ml Bottle", price: { amount: "20.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-54",
+      title: "Khor Platinum Vodka - 750 mL",
+      handle: "khor-platinum-vodka-750ml",
+      category: "VODKA",
+      country: "🇺🇦 Ukraine",
+      composition: "🌾 Spirit distilled from corn and filtered water",
+      type: "🍸 Unflavored corn vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Clover and the U.S. retail locator list 750 mL, whereas Maine Spirits lists 700 mL for the same barcode. Confirm the store bottle’s volume.",
+      priceRange: { minVariantPrice: { amount: "14.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-khor-platinum-750ml.webp", altText: "Khor Platinum Vodka - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka54", title: "750ml Bottle", price: { amount: "14.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-55",
+      title: "Ketel One Vodka - 375 mL",
+      handle: "ketel-one-vodka-tall",
+      category: "VODKA",
+      country: "🇳🇱 Netherlands",
+      composition: "🌾 European wheat and water",
+      type: "🍸 Unflavored wheat vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina verifies the 375 mL bottle at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ketel-one-tall.webp", altText: "Ketel One Vodka - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka55", title: "375ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-56",
+      title: "Ketel One Vodka - 750 mL",
+      handle: "ketel-one-vodka-classic",
+      category: "VODKA",
+      country: "🇳🇱 Netherlands",
+      composition: "🌾 European wheat and water",
+      type: "🍸 Unflavored wheat vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. 750 mL bottle is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "20.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ketel-one-classic.webp", altText: "Ketel One Vodka - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka56", title: "750ml Bottle", price: { amount: "20.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-vodka-57",
+      title: "Ketel One Vodka - 1.75 L",
+      handle: "ketel-one-vodka-175l",
+      category: "VODKA",
+      country: "🇳🇱 Netherlands",
+      composition: "🌾 European wheat and water",
+      type: "🍸 Unflavored wheat vodka",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Clover says 1.75 mL. The product barcode identifies the 1.75 L bottle at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "35.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/vodka-ketel-one-175l.webp", altText: "Ketel One Vodka - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/vodka57", title: "1.75L Bottle", price: { amount: "35.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -6249,6 +7712,25 @@ const WINE_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "4.49", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/wine-boones-farm-blue-hawaiian-750ml.webp", altText: "Boone's Farm Blue Hawaiian 750ml bottle with a chilled stemmed glass of blue wine" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/wine18", title: "750ml Bottle", price: { amount: "4.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-wine-19",
+      title: "Kamara Retsina - 500 mL",
+      handle: "kamara-pure-retsina-500ml",
+      category: "WINE",
+      country: "🇬🇷 Greece",
+      composition: "🍷 50% Roditis and 50% Assyrtiko grapes, fermented with Aleppo pine resin",
+      type: "🍷 Retsina white wine",
+      badges: [{ label: "24 PROOF", score: "12% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "A published 500 mL listing gives 12% ABV, and the importer lists the 2020 vintage at 13.5%. Clover lists 500 mL, while an overseas catalog associates the barcode with 700 mL. Check shelf volume and vintage-specific ABV.",
+      priceRange: { minVariantPrice: { amount: "12.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/wine-kamara-pure-retsina-500ml.webp", altText: "Kamara Retsina - 500 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/wine19", title: "500ml Bottle", price: { amount: "12.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
@@ -6811,6 +8293,25 @@ const GIN_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "34.99", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/gin-glendalough-wild-botanical-750ml.webp", altText: "Glendalough Wild Botanical Irish Gin - 750 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin44", title: "750ml Bottle", price: { amount: "34.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-gin-45",
+      title: "Tom's Town Kansas City Chiefs Botanical Gin - 750 mL",
+      handle: "toms-town-botanical-gin-750ml",
+      category: "GIN",
+      country: "🇺🇸 United States",
+      composition: "🌿 Distilled spirit with 14 botanicals, including juniper",
+      type: "🍸 Botanical gin",
+      badges: [{ label: "90 PROOF", score: "45% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Chiefs collaboration uses Tom’s Town Botanical Gin. The packaging reference shows the 2022 World Champions commemorative bottle. Check the year or design on the store bottle.",
+      priceRange: { minVariantPrice: { amount: "30.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/gin-toms-town-botanical-gin-750ml.webp", altText: "Tom's Town Kansas City Chiefs Botanical Gin - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/gin45", title: "750ml Bottle", price: { amount: "30.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
@@ -9061,6 +10562,177 @@ const TEQUILA_PRODUCTS = [
       images: { edges: [{ node: { url: "assets/tequila-herradura-reposado-750ml.webp", altText: "Herradura Reposado Tequila - 750 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila120", title: "750ml Bottle", price: { amount: "43.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-121",
+      title: "Jose Cuervo Especial Gold Tequila - 50 mL",
+      handle: "jose-cuervo-especial-gold-tequila-50ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 Blend of silver and reposado tequilas from blue agave",
+      type: "🌵 Joven gold tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. Especial Gold bottling is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "2.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-jose-cuervo-especial-gold-50ml.webp", altText: "Jose Cuervo Especial Gold Tequila - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila121", title: "50ml Bottle", price: { amount: "2.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-122",
+      title: "Alma del Jaguar Reposado Tequila - 750 mL",
+      handle: "alma-del-jaguar-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% Blue Weber agave (Alma del Jaguar candidate)",
+      type: "🌵 Reposado tequila (candidate)",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The official Clover exports have no UPC or SKU. Alma del Jaguar Reposado 750 mL, UPC 660457640862, is a candidate based on the store’s Blanco and Añejo range. Compare the shelf barcode before publishing. The ABV and origin describe this candidate.",
+      priceRange: { minVariantPrice: { amount: "59.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-alma-del-jaguar-reposado-750ml.webp", altText: "Alma del Jaguar Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila122", title: "750ml Bottle", price: { amount: "59.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-123",
+      title: "Jose Cuervo Especial Silver Tequila - 50 mL",
+      handle: "jose-cuervo-especial-silver-tequila-50ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 Blue agave-based, double-distilled blended tequila",
+      type: "🌵 Silver tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. Especial Silver bottling is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "2.49", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-jose-cuervo-especial-silver-50ml.webp", altText: "Jose Cuervo Especial Silver Tequila - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila123", title: "50ml Bottle", price: { amount: "2.49", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-124",
+      title: "Jose Cuervo Especial Silver Tequila - 1.75 L",
+      handle: "jose-cuervo-especial-silver-tequila-175l",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 Blue agave-based, double-distilled blended tequila",
+      type: "🌵 Silver tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Clover name omits the expression. The barcode identifies Especial Silver.",
+      priceRange: { minVariantPrice: { amount: "33.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-jose-cuervo-especial-silver-175l.webp", altText: "Jose Cuervo Especial Silver Tequila - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila124", title: "1.75L Bottle", price: { amount: "33.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-125",
+      title: "INSÓLITO Blanco Tequila - 750 mL",
+      handle: "insolito-blanco-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Blanco tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The Herrera brothers bottle this unaged blanco at 80 proof.",
+      priceRange: { minVariantPrice: { amount: "44.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-insolito-blanco-750ml.webp", altText: "INSÓLITO Blanco Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila125", title: "750ml Bottle", price: { amount: "44.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-126",
+      title: "INSÓLITO Añejo Tequila - 750 mL",
+      handle: "insolito-anejo-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Añejo tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Aged 18–24 months in new American oak.",
+      priceRange: { minVariantPrice: { amount: "64.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-insolito-anejo-750ml.webp", altText: "INSÓLITO Añejo Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila126", title: "750ml Bottle", price: { amount: "64.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-127",
+      title: "Jose Cuervo Especial Gold Tequila - 100 mL",
+      handle: "jose-cuervo-especial-gold-tequila-100ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 Blend of silver and reposado tequilas from blue agave",
+      type: "🌵 Joven gold tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. Especial Gold bottling is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "3.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-jose-cuervo-especial-gold-100ml.webp", altText: "Jose Cuervo Especial Gold Tequila - 100 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila127", title: "100ml Bottle", price: { amount: "3.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-128",
+      title: "Jose Cuervo Especial Silver Tequila - 100 mL",
+      handle: "jose-cuervo-especial-silver-tequila-100ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 Blue agave-based, double-distilled blended tequila",
+      type: "🌵 Silver tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. Especial Silver bottling is 80 proof.",
+      priceRange: { minVariantPrice: { amount: "3.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-jose-cuervo-especial-silver-100ml.webp", altText: "Jose Cuervo Especial Silver Tequila - 100 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila128", title: "100ml Bottle", price: { amount: "3.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-tequila-129",
+      title: "INSÓLITO Reposado Tequila - 750 mL",
+      handle: "insolito-reposado-tequila-750ml",
+      category: "TEQUILA",
+      country: "🇲🇽 Mexico",
+      composition: "🌵 100% blue Weber agave",
+      type: "🌵 Reposado tequila",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Aged 6–10 months in new American oak.",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/tequila-insolito-reposado-750ml.webp", altText: "INSÓLITO Reposado Tequila - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/tequila129", title: "750ml Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
   }
 ];
 
@@ -9817,6 +11489,25 @@ const READY_TO_ENJOY_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "3.99", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/rtd-dailys-strawberry-daiquiri-295ml.webp", altText: "Daily’s Strawberry Daiquiri Frozen Cocktail Pouch - 295 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd40", title: "295ml Bottle", price: { amount: "3.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-rtd-41",
+      title: "Jack Daniel’s Winter Jack Tennessee Cider - 750 mL",
+      handle: "jack-daniels-winter-jack-spiced-apple-punch",
+      category: "READY_TO_ENJOY",
+      country: "🇺🇸 United States",
+      composition: "🍏 Apple cider liqueur, Old No. 7 Tennessee whiskey and seasonal spices",
+      type: "🍹 Spiced apple cider and whiskey punch",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The U.S. Winter Jack release is a 30-proof seasonal cider punch.",
+      priceRange: { minVariantPrice: { amount: "24.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/rtd-jack-daniels-winter-jack-spiced-apple-punch.webp", altText: "Jack Daniel’s Winter Jack Tennessee Cider - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/rtd41", title: "750ml Bottle", price: { amount: "24.99", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
@@ -11094,6 +12785,215 @@ const BEYOND_THE_CLASSICS_PRODUCTS = [
       priceRange: { minVariantPrice: { amount: "13.99", currencyCode: "USD" } },
       images: { edges: [{ node: { url: "assets/beyond-fee-brothers-whiskey-barrel-aged-bitters-150ml.webp", altText: "Fee Brothers Whiskey Barrel-Aged Bitters - 150 mL bottle" } }] },
       variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond67", title: "150ml Bottle", price: { amount: "13.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-68",
+      title: "Kahlúa Original Rum & Coffee Liqueur - 1.75 L",
+      handle: "kahlua-original-coffee-liqueur-175l",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇲🇽 Mexico",
+      composition: "☕ Cane rum, Arabica coffee and sugar",
+      type: "🥃 Rum and coffee liqueur",
+      badges: [{ label: "40 PROOF", score: "20% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina lists this U.S. 1.75 L bottle at 40 proof.",
+      priceRange: { minVariantPrice: { amount: "44.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-kahlua-original-175l.webp", altText: "Kahlúa Original Rum & Coffee Liqueur - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond68", title: "1.75L Bottle", price: { amount: "44.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-69",
+      title: "Kamora Dulce de Leche Cream Liqueur - 750 mL",
+      handle: "kamora-dulce-de-leche-cream-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍯 Tequila and creamy caramel flavor",
+      type: "🥃 Dulce de leche cream liqueur",
+      badges: [{ label: "34 PROOF", score: "17% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The product barcode identifies the tequila-based dulce de leche cream liqueur.",
+      priceRange: { minVariantPrice: { amount: "14.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-kamora-dulce-de-leche-750ml.webp", altText: "Kamora Dulce de Leche Cream Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond69", title: "750ml Bottle", price: { amount: "14.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-70",
+      title: "Kahlúa Original Rum & Coffee Liqueur - 375 mL",
+      handle: "kahlua-original-coffee-liqueur-375ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇲🇽 Mexico",
+      composition: "☕ Cane rum, Arabica coffee and sugar",
+      type: "🥃 Rum and coffee liqueur",
+      badges: [{ label: "40 PROOF", score: "20% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "North Carolina lists this U.S. 375 mL bottle at 40 proof.",
+      priceRange: { minVariantPrice: { amount: "15.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-kahlua-original-375ml.webp", altText: "Kahlúa Original Rum & Coffee Liqueur - 375 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond70", title: "375ml Bottle", price: { amount: "15.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-71",
+      title: "Izarra Jaune Liqueur - 700 mL",
+      handle: "izarra-jaune-liqueur-700ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🌿 Botanical distillate, Armagnac, walnut husks, prunes, almonds and sugar",
+      type: "🥃 Yellow Basque herbal liqueur",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The importer identifies this UPC as Jaune, the yellow expression. Contains walnuts and almonds.",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-izarra-jaune-700ml.webp", altText: "Izarra Jaune Liqueur - 700 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond71", title: "700ml Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-72",
+      title: "Hpnotiq Liqueur - 750 mL",
+      handle: "hpnotiq-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🌿 Tropical fruit juices, French vodka and cognac",
+      type: "🥃 French tropical fruit liqueur",
+      badges: [{ label: "34 PROOF", score: "17% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The producer lists 17% ABV for the original blue Hpnotiq liqueur.",
+      priceRange: { minVariantPrice: { amount: "23.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-hpnotiq-liqueur-750ml.webp", altText: "Hpnotiq Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond72", title: "750ml Bottle", price: { amount: "23.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-73",
+      title: "Izarra Verte Liqueur - 700 mL",
+      handle: "izarra-verte-liqueur-700ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇫🇷 France",
+      composition: "🌿 Peppermint and other botanicals, Armagnac, walnuts, prunes and sugar",
+      type: "🥃 Green Basque herbal liqueur",
+      badges: [{ label: "80 PROOF", score: "40% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The importer lists this green expression at 40% ABV for the U.S. 700 mL bottle.",
+      priceRange: { minVariantPrice: { amount: "54.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-izarra-verte-700ml.webp", altText: "Izarra Verte Liqueur - 700 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond73", title: "700ml Bottle", price: { amount: "54.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-74",
+      title: "Kahlúa Chocolate Sips Coffee & Smooth Chocolate Liqueur - 750 mL",
+      handle: "kahlua-chocolate-sips-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "☕ Rum and coffee liqueur, cocoa and milk proteins",
+      type: "🥃 Chocolate and coffee liqueur",
+      badges: [{ label: "32 PROOF", score: "16% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "UPC 089540536408 identifies Smooth Chocolate. The U.S. federal label approval lists this product as domestic under permit DSP-AR-3. The bottle code identifies the actual bottling site.",
+      priceRange: { minVariantPrice: { amount: "27.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-kahlua-chocolate-sips-750ml.webp", altText: "Kahlúa Chocolate Sips Coffee & Smooth Chocolate Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond74", title: "750ml Bottle", price: { amount: "27.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-75",
+      title: "Jackson Morgan Southern Cream Banana Pudding Cream Liqueur - 750 mL",
+      handle: "jackson-morgan-banana-pudding-cream-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "🍌 Tennessee whiskey, dairy cream and banana pudding flavor",
+      type: "🥃 Banana pudding cream liqueur",
+      badges: [{ label: "30 PROOF", score: "15% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "Jackson Morgan’s published 750 mL barcode identifies Banana Pudding Cream. The label also lists caramel color.",
+      priceRange: { minVariantPrice: { amount: "23.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-jackson-morgan-banana-pudding-750ml.webp", altText: "Jackson Morgan Southern Cream Banana Pudding Cream Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond75", title: "750ml Bottle", price: { amount: "23.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-76",
+      title: "Kahlúa Chocolate Sips Coffee & White Chocolate Liqueur - 750 mL",
+      handle: "kahlua-white-chocolate-sips-liqueur-750ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇺🇸 United States",
+      composition: "☕ Rum and coffee liqueur, real dairy cream, milk proteins and white chocolate flavor",
+      type: "🥃 White chocolate and coffee cream liqueur",
+      badges: [{ label: "32 PROOF", score: "16% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "UPC 089540536415 identifies White Chocolate. The U.S. federal label approval lists this product as domestic under permit DSP-AR-3. The bottle code identifies the actual bottling site.",
+      priceRange: { minVariantPrice: { amount: "27.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-kahlua-white-chocolate-sips-750ml.webp", altText: "Kahlúa Chocolate Sips Coffee & White Chocolate Liqueur - 750 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond76", title: "750ml Bottle", price: { amount: "27.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-77",
+      title: "Jägermeister Herbal Liqueur - 1.75 L",
+      handle: "jagermeister-herbal-liqueur-175l",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇩🇪 Germany",
+      composition: "🌿 Spirit with a maceration of 56 herbs, roots, spices and other botanicals",
+      type: "🥃 German herbal liqueur",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US 1.75 L bottle is 70 proof.",
+      priceRange: { minVariantPrice: { amount: "39.99", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-jagermeister-175l.webp", altText: "Jägermeister Herbal Liqueur - 1.75 L bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond77", title: "1.75L Bottle", price: { amount: "39.99", currencyCode: "USD" }, availableForSale: true } }] }
+    }
+  },
+  {
+    node: {
+      id: "gid://shopify/Product/custom-beyond-78",
+      title: "Jägermeister Herbal Liqueur - 50 mL",
+      handle: "jagermeister-herbal-liqueur-50ml",
+      category: "BEYOND_THE_CLASSICS",
+      country: "🇩🇪 Germany",
+      composition: "🌿 Spirit with a maceration of 56 herbs, roots, spices and other botanicals",
+      type: "🥃 German herbal liqueur",
+      badges: [{ label: "70 PROOF", score: "35% ABV" }],
+      batchLabel: "B8",
+      isBestSeller: false,
+      hasNoDetails: false,
+      description: "The US single 50 mL miniature is 70 proof.",
+      priceRange: { minVariantPrice: { amount: "2.69", currencyCode: "USD" } },
+      images: { edges: [{ node: { url: "assets/beyond-jagermeister-50ml.webp", altText: "Jägermeister Herbal Liqueur - 50 mL bottle" } }] },
+      variants: { edges: [{ node: { id: "gid://shopify/ProductVariant/beyond78", title: "50ml Bottle", price: { amount: "2.69", currencyCode: "USD" }, availableForSale: true } }] }
     }
   }
 ];
